@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "tanqory-store": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote@0.18.3",
+        "https://mcp.tanqory.com"
+      ]
+    },
+    "tanqory-partners": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote@0.18.3",
+        "https://mcp.tanqory.com/partners"
+      ]
+    }
+  }
+}
