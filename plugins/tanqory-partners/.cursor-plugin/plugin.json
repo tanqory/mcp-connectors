@@ -1,6 +1,6 @@
 {
   "name": "tanqory-partners",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Work with Tanqory partner development stores, theme versions, checks and theme submissions using OAuth.",
   "author": {
     "name": "Tanqory",
@@ -14,5 +14,7 @@
     "mcp",
     "oauth"
   ],
-  "mcpServers": "./.mcp.json"
+  "mcpServers": ".mcp.json",
+  "displayName": "Tanqory Partners",
+  "logo": "assets/icon.png"
 }

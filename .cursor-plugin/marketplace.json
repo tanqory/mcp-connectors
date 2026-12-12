@@ -1,0 +1,22 @@
+{
+  "name": "tanqory",
+  "owner": {
+    "name": "Tanqory"
+  },
+  "plugins": [
+    {
+      "name": "tanqory-store",
+      "source": "./plugins/tanqory-store",
+      "description": "Work with products, orders, customers, pages and themes in one Tanqory store with merchant-approved OAuth access."
+    },
+    {
+      "name": "tanqory-partners",
+      "source": "./plugins/tanqory-partners",
+      "description": "Work with Tanqory partner development stores, theme versions, checks and theme submissions using OAuth."
+    }
+  ],
+  "metadata": {
+    "description": "Tanqory store and partner MCP connectors",
+    "version": "1.0.0"
+  }
+}
