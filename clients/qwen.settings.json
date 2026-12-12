@@ -1,0 +1,26 @@
+{
+  "mcpServers": {
+    "tanqory-store": {
+      "httpUrl": "https://mcp.tanqory.com",
+      "trust": false,
+      "oauth": {
+        "enabled": true,
+        "scopes": [
+          "read_products",
+          "read_inventory",
+          "read_themes"
+        ]
+      }
+    },
+    "tanqory-partners": {
+      "httpUrl": "https://mcp.tanqory.com/partners",
+      "trust": false,
+      "oauth": {
+        "enabled": true,
+        "scopes": [
+          "partners"
+        ]
+      }
+    }
+  }
+}

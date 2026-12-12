@@ -1,0 +1,19 @@
+extensions:
+  tanqory-store:
+    name: Tanqory Store
+    type: streamable_http
+    uri: https://mcp.tanqory.com
+    scopes:
+    - read_products
+    - read_inventory
+    - read_themes
+    enabled: true
+    timeout: 300
+  tanqory-partners:
+    name: Tanqory Partners
+    type: streamable_http
+    uri: https://mcp.tanqory.com/partners
+    scopes:
+    - partners
+    enabled: true
+    timeout: 300
