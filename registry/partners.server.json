@@ -3,12 +3,21 @@
   "name": "com.tanqory.mcp/partners",
   "title": "Tanqory partners",
   "description": "For Tanqory partners: development stores, theme versions, checks and theme submissions.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://docs.tanqory.com/connectors/tools/",
   "remotes": [
     {
       "type": "streamable-http",
       "url": "https://mcp.tanqory.com/partners"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/tanqory/mcp-connectors/cdfb5494a4c673d6215d4054a69f328d622307e0/plugins/tanqory-partners/assets/composer-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
     }
   ]
 }

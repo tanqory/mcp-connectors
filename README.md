@@ -21,11 +21,13 @@ Read [connection instructions](https://docs.tanqory.com/connectors/) and the [to
 - Devin CLI / Devin Local: merge `clients/devin.mcp_config.json` into `.devin/mcp_config.json` or the user configuration, then run `devin mcp login tanqory-store`. Legacy Windsurf uses its own configuration destination; follow its installed version's instructions.
 - OpenCode V2: merge `clients/opencode.json` into `opencode.json` or `opencode.jsonc`; server names live under `mcp.servers`. Use `/mcps` to authenticate. This is not the V1 configuration shape.
 - AWS Kiro: see [Kiro setup](KIRO.md) and `clients/kiro.mcp.json`. The starter configuration requests product, inventory and theme reads; it does not enable automatic tool approval.
+- Zed: merge `clients/zed.settings.json` into the settings opened by `zed: open settings file`, or use AI → MCP Servers → Add Remote Server. Zed uses `context_servers` and starts OAuth when no Authorization header is supplied. Review the requested scopes; authenticated Tanqory calls in Zed are not yet qualified. The official registry is the preferred distribution route as Zed plans to deprecate MCP server extensions.
+- Cline CLI: merge `clients/cline.mcp.json` into the configuration opened by Cline, then use `cline mcp` → Authorize OAuth. The IDE extension uses the same remote configuration shape, but its Tanqory OAuth flow is not yet qualified. Keep `autoApprove` empty.
 - Portable plugins: `plugins/tanqory-store` and `plugins/tanqory-partners` each package one server. The root portable plugin contains both; OpenAI public submissions use the separate single-server packages.
 
 Configuration syntax and protocol compatibility are separate from authenticated runtime testing. No directory listing, approval, certification, or universal client compatibility is implied by this repository. Authenticated tool calls must be verified in each client. Browser-only clients need a backend MCP connection because the hosted MCP endpoints do not enable cross-origin browser calls.
 
-Current configuration references: [Copilot](https://code.visualstudio.com/docs/agents/reference/mcp-configuration), [Antigravity](https://antigravity.google/docs/mcp/), [Devin](https://docs.devin.ai/cli/extensibility/mcp/configuration), and [OpenCode](https://opencode.ai/docs/mcp-servers/).
+Current configuration references: [Copilot](https://code.visualstudio.com/docs/agents/reference/mcp-configuration), [Antigravity](https://antigravity.google/docs/mcp/), [Devin](https://docs.devin.ai/cli/extensibility/mcp/configuration), [OpenCode](https://opencode.ai/docs/mcp-servers/), [Zed](https://zed.dev/docs/ai/mcp), [Zed registry transition](https://zed.dev/docs/extensions/mcp-extensions), and [Cline](https://docs.cline.bot/mcp/mcp-overview).
 
 ## Publisher and support
 
@@ -39,6 +41,6 @@ In Claude web, store-scoped OAuth discovery returned68tools,4prompts and10resour
 
 Additional read-only Claude checks exercised stock levels, location listing, a missing product and theme listing. Expanded server responses confirmed zero stock for the synthetic fixture, a null missing-product result and six themes separated into live/draft roles. No additional records were created or published.
 
-The Official MCP Registry lists `com.tanqory.mcp/store` and `com.tanqory.mcp/partners` version1.0.0 as active. DNS verification uses `mcp.tanqory.com`; the registry contains public connection metadata. This is separate from provider directory approval and does not certify all tools or clients. Gemini CLI's manifest is indexed by GitHub Code Search; gallery appearance is still pending.
+The Official MCP Registry lists `com.tanqory.mcp/store` and `com.tanqory.mcp/partners` version1.0.1 as active, with the original Tanqory icon. DNS verification uses `mcp.tanqory.com`; the registry contains public connection metadata. This is separate from provider directory approval and does not certify all tools or clients. Gemini CLI's manifest is indexed by GitHub Code Search; gallery appearance is still pending.
 
 The Antigravity Marketplace interest application was submitted and its receipt confirmed. The package passes the official `agy plugin validate` check with zero errors; only documented warnings for files belonging to other clients remain. Antigravity review and authenticated runtime qualification are pending.

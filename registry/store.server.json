@@ -3,7 +3,7 @@
   "name": "com.tanqory.mcp/store",
   "title": "Tanqory store",
   "description": "Work with one Tanqory store: products, orders, customers, pages and theme, as the merchant approves.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://docs.tanqory.com/connectors/",
   "remotes": [
     {
@@ -20,6 +20,15 @@
     {
       "type": "streamable-http",
       "url": "https://mcp.tanqory.com"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/tanqory/mcp-connectors/cdfb5494a4c673d6215d4054a69f328d622307e0/plugins/tanqory-store/assets/composer-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
     }
   ]
 }

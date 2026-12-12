@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "tanqory-store": {
+      "type": "streamableHttp",
+      "url": "https://mcp.tanqory.com",
+      "disabled": false,
+      "autoApprove": []
+    },
+    "tanqory-partners": {
+      "type": "streamableHttp",
+      "url": "https://mcp.tanqory.com/partners",
+      "disabled": false,
+      "autoApprove": []
+    }
+  }
+}
