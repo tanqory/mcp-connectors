@@ -14,12 +14,17 @@ Read [connection instructions](https://docs.tanqory.com/connectors/) and the [to
 
 - Claude / ChatGPT / Perplexity / Mistral: add the server as a custom remote MCP connector and complete OAuth. Choose one store per connection. An account or plan that supports custom connectors is required on the client.
 - Claude Code: `claude mcp add --transport http tanqory-store https://mcp.tanqory.com`.
-- VS Code / GitHub Copilot: merge the appropriate entries from `clients/vscode.mcp.json` into `.vscode/mcp.json`.
+- VS Code / GitHub Copilot: use `clients/copilot.mcp-config.json` with the native Copilot configuration (`~/.copilot/mcp-config.json` or workspace `.mcp.json`). The older `clients/vscode.mcp.json` is retained for editor-managed Local connections; it is not the native Copilot format.
 - Cursor / other MCP clients: see `clients/cursor.mcp.json` and the client's remote MCP configuration instructions.
 - Gemini CLI: this repository provides a root `gemini-extension.json` manifest. Install from this repository after reviewing its contents, then authenticate each MCP server.
+- Google Antigravity: merge `clients/antigravity.mcp_config.json` into the MCP configuration opened from Customizations. The Store plugin also has an Antigravity manifest and `mcp_config.json` in `plugins/tanqory-store`.
+- Devin CLI / Devin Local: merge `clients/devin.mcp_config.json` into `.devin/mcp_config.json` or the user configuration, then run `devin mcp login tanqory-store`. Legacy Windsurf uses its own configuration destination; follow its installed version's instructions.
+- OpenCode V2: merge `clients/opencode.json` into `opencode.json` or `opencode.jsonc`; server names live under `mcp.servers`. Use `/mcps` to authenticate. This is not the V1 configuration shape.
 - Portable plugins: `plugins/tanqory-store` and `plugins/tanqory-partners` each package one server. The root portable plugin contains both; OpenAI public submissions use the separate single-server packages.
 
 Configuration syntax and protocol compatibility are separate from authenticated runtime testing. No directory listing, approval, certification, or universal client compatibility is implied by this repository. Authenticated tool calls must be verified in each client. Browser-only clients need a backend MCP connection because the hosted MCP endpoints do not enable cross-origin browser calls.
+
+Current configuration references: [Copilot](https://code.visualstudio.com/docs/agents/reference/mcp-configuration), [Antigravity](https://antigravity.google/docs/mcp/), [Devin](https://docs.devin.ai/cli/extensibility/mcp/configuration), and [OpenCode](https://opencode.ai/docs/mcp-servers/).
 
 ## Publisher and support
 
@@ -30,3 +35,7 @@ Tanqory Inc. is the global contracting entity. Its parent is TANQORY PTE. LTD. S
 ## Qualification status (12 December 2026)
 
 In Claude web, store-scoped OAuth discovery returned68tools,4prompts and10resources. An isolated synthetic DRAFT product was created only after its preview was approved, and the actual server read-back confirmed its persisted DRAFT state. Store identity, populated product search, product details, no-match search and collection listing were exercised. These checks do not establish all-tool coverage or compatibility in other clients. The publisher application has been received by Cursor; review and publication are pending.
+
+Additional read-only Claude checks exercised stock levels, location listing, a missing product and theme listing. Expanded server responses confirmed zero stock for the synthetic fixture, a null missing-product result and six themes separated into live/draft roles. No additional records were created or published.
+
+The Official MCP Registry lists `com.tanqory.mcp/store` and `com.tanqory.mcp/partners` version1.0.0 as active. DNS verification uses `mcp.tanqory.com`; the registry contains public connection metadata. This is separate from provider directory approval and does not certify all tools or clients. Gemini CLI's manifest is indexed by GitHub Code Search; gallery appearance is still pending.

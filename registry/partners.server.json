@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "com.tanqory/partners",
+  "name": "com.tanqory.mcp/partners",
   "title": "Tanqory partners",
   "description": "For Tanqory partners: development stores, theme versions, checks and theme submissions.",
   "version": "1.0.0",

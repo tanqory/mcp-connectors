@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "com.tanqory/store",
+  "name": "com.tanqory.mcp/store",
   "title": "Tanqory store",
   "description": "Work with one Tanqory store: products, orders, customers, pages and theme, as the merchant approves.",
   "version": "1.0.0",

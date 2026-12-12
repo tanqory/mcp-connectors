@@ -1,0 +1,17 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "tanqory-store",
+  "displayName": "Tanqory Store",
+  "version": "1.0.0",
+  "description": "Read products, inventory and themes in your Tanqory store. Prepare changes for your approval through a store-scoped OAuth connection.",
+  "logo": "assets/composer-icon.png",
+  "suggestedPrompts": [
+    "Show my connected store and its currency.",
+    "Find a product by title and show its stock levels.",
+    "Prepare one hidden draft product for my approval."
+  ],
+  "author": { "name": "Tanqory", "url": "https://tanqory.com" },
+  "homepage": "https://docs.tanqory.com/connectors/",
+  "repository": "https://github.com/tanqory/mcp-connectors",
+  "keywords": ["tanqory", "commerce", "store", "products", "inventory"]
+}

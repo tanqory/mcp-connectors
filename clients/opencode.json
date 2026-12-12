@@ -1,0 +1,9 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "servers": {
+      "tanqory-store": { "type": "remote", "url": "https://mcp.tanqory.com" },
+      "tanqory-partners": { "type": "remote", "url": "https://mcp.tanqory.com/partners" }
+    }
+  }
+}

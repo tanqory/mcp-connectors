@@ -1,0 +1,6 @@
+{
+  "mcpServers": {
+    "tanqory-store": { "serverUrl": "https://mcp.tanqory.com" },
+    "tanqory-partners": { "serverUrl": "https://mcp.tanqory.com/partners" }
+  }
+}
