@@ -30,6 +30,7 @@ Read [connection instructions](https://docs.tanqory.com/connectors/) and the [to
 - Kilo: use [Kilo setup](KILO.md) and `clients/kilo.json`; authenticate with `kilo mcp auth tanqory-store`. Inspect actual consent: CLI 7.8.40 requested broader scopes than the configured starter scopes. Authenticated Kilo execution remains unqualified.
 - JetBrains Junie / AI Assistant: see [JetBrains setup](JETBRAINS.md). Junie supports native remote OAuth; the AI Assistant configuration offers a pinned local OAuth bridge when its installed HTTP client cannot complete sign-in. Native authenticated execution remains unqualified.
 - Slackbot MCP Client: see [Slack setup](SLACK.md) and `clients/slack.app-manifest.json`. The proposed app uses native DCR and only the `mcp:connect` Slack scope; app validation, installation, authenticated runtime and Marketplace review remain pending.
+- Raycast: the built-in MCP Registry addition is submitted in [PR34991](https://github.com/raycast/extensions/pull/34991). The tested local distribution connects directly over HTTP with dynamic OAuth. Provider review and public Store distribution are pending.
 - Portable plugins: `plugins/tanqory-store` and `plugins/tanqory-partners` each package one server. The root portable plugin contains both; OpenAI public submissions use the separate single-server packages.
 
 Configuration syntax and protocol compatibility are separate from authenticated runtime testing. Registry and application outcomes are recorded below; they do not establish universal client compatibility or certification. Authenticated tool calls must be verified in each client. Browser-only clients need a backend MCP connection because the hosted MCP endpoints do not enable cross-origin browser calls.
@@ -42,7 +43,7 @@ Tanqory Inc. is the global contracting entity. Its parent is TANQORY PTE. LTD. S
 
 [Privacy](https://tanqory.com/legal/privacy) · [Terms](https://tanqory.com/legal/terms) · [Support](https://tanqory.com/contact) · [Status](https://status.tanqory.com)
 
-## Qualification status (12 December 2026)
+## Qualification status (13 December 2026)
 
 In Claude web, store-scoped OAuth discovery returned68tools,4prompts and10resources. An isolated synthetic DRAFT product was created only after its preview was approved, and the actual server read-back confirmed its persisted DRAFT state. Store identity, populated product search, product details, no-match search and collection listing were exercised. These checks do not establish all-tool coverage or compatibility in other clients. The publisher application has been received by Cursor; review and publication are pending.
 
@@ -60,4 +61,8 @@ The official Linux Docker MCP Gateway completed OAuth and bounded read checks fo
 
 Mistral Studio registered a Private Tanqory Store connector as Valid with three approved read scopes and 27 tools. Its native Debugger successfully read the Example store and the existing synthetic DRAFT product. The Debugger initially omitted the required OAuth `resource`; a fresh visible authorization request was corrected to the exact Example resource and the same approved read scopes before the native token exchange and tool calls. This is bounded qualification with that correction disclosed, not an unmodified-default Debugger pass or a public Mistral directory listing.
 
-The [Tanqory Store page on mcpservers.org](https://mcpservers.org/servers/docs-tanqory-com-connectors) is public. Glama imported both [Store](https://glama.ai/mcp/connectors/com.tanqory.mcp/store) and [Partners](https://glama.ai/mcp/connectors/com.tanqory.mcp/partners) from the Official MCP Registry. Glama's authenticated health-test profile has not been configured; its health badge currently reports Unhealthy and warns that missing test credentials can cause that result.
+The [Tanqory Store page on mcpservers.org](https://mcpservers.org/servers/docs-tanqory-com-connectors) is public. Glama imported both [Store](https://glama.ai/mcp/connectors/com.tanqory.mcp/store) and [Partners](https://glama.ai/mcp/connectors/com.tanqory.mcp/partners) from the Official MCP Registry. Both original Glama listings have been claimed through publisher-domain verification, with public first-party publisher profiles. Explicitly authorized OAuth test profiles passed health checks on 13 December (Bangkok), and both public pages showed Healthy. Prior failed checks remain in the history; this does not certify long-term uptime, token refresh or every tool.
+
+Raycast 2.16.2 completed native OAuth for the approved Example test store and Tanqory partner account. Store discovery returned 68 tools and its native `Get store details` call returned Example / THB / Asia/Bangkok. Partners discovery returned nine tools and its native organization-list call returned TANQORY INC. No data was modified. The production distribution was rebuilt after stopping the development watcher and both catalog entries, direct HTTP details and original icons were inspected in the app. The [Raycast registry PR](https://github.com/raycast/extensions/pull/34991) is open for provider review; this is not yet a public Raycast Store listing.
+
+The official Mistral Integration Partners form accepted the Tanqory Store/Partners proposal. This is a proposal receipt, separate from curated directory approval and the bounded native Debugger results above.
