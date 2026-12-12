@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "tanqory-partners": {
+      "type": "streamable-http",
+      "url": "https://mcp.tanqory.com/partners"
+    }
+  }
+}

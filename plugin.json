@@ -1,0 +1,17 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "tanqory",
+  "version": "1.0.0",
+  "description": "Connect AI assistants to Tanqory store and partner MCP servers using OAuth.",
+  "author": {
+    "name": "Tanqory",
+    "url": "https://tanqory.com"
+  },
+  "homepage": "https://docs.tanqory.com/connectors/",
+  "repository": "https://github.com/tanqory/mcp-connectors",
+  "keywords": [
+    "commerce",
+    "tanqory",
+    "mcp"
+  ]
+}

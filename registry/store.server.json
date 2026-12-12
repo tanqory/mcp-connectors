@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.tanqory/store",
+  "title": "Tanqory store",
+  "description": "Work with one Tanqory store: products, orders, customers, pages and theme, as the merchant approves.",
+  "version": "1.0.0",
+  "websiteUrl": "https://docs.tanqory.com/connectors/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.tanqory.com/stores/{handle}",
+      "variables": {
+        "handle": {
+          "description": "The store's handle: the first part of its free address, <handle>.mytanqory.com. One connector per store.",
+          "isRequired": true,
+          "placeholder": "my-store"
+        }
+      }
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.tanqory.com"
+    }
+  ]
+}

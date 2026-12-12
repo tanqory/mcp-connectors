@@ -1,0 +1,13 @@
+{
+  "name": "tanqory",
+  "version": "1.0.0",
+  "description": "Tanqory store and partner tools through merchant-approved OAuth connections.",
+  "mcpServers": {
+    "tanqory-store": {
+      "httpUrl": "https://mcp.tanqory.com"
+    },
+    "tanqory-partners": {
+      "httpUrl": "https://mcp.tanqory.com/partners"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "tanqory-partners",
+  "version": "1.0.0",
+  "description": "Work with Tanqory partner development stores, theme versions, checks and theme submissions using OAuth.",
+  "author": {
+    "name": "Tanqory",
+    "url": "https://tanqory.com"
+  },
+  "homepage": "https://docs.tanqory.com/connectors/tools/",
+  "repository": "https://github.com/tanqory/mcp-connectors",
+  "keywords": [
+    "tanqory",
+    "commerce",
+    "mcp",
+    "oauth"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Tanqory Partners",
+        "shortDescription": "Work with Tanqory partner development stores, theme versions, checks and theme submissions using OAuth.",
+        "longDescription": "Work with Tanqory partner development stores, theme versions, checks and theme submissions using OAuth.",
+        "developerName": "Tanqory",
+        "category": "Productivity",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "websiteURL": "https://tanqory.com",
+        "privacyPolicyURL": "https://tanqory.com/legal/privacy",
+        "termsOfServiceURL": "https://tanqory.com/legal/terms",
+        "supportURL": "https://support.tanqory.com",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}

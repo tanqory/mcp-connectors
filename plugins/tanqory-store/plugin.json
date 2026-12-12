@@ -1,0 +1,39 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "tanqory-store",
+  "version": "1.0.0",
+  "description": "Work with products, orders, customers, pages and themes in one Tanqory store with merchant-approved OAuth access.",
+  "author": {
+    "name": "Tanqory",
+    "url": "https://tanqory.com"
+  },
+  "homepage": "https://docs.tanqory.com/connectors/",
+  "repository": "https://github.com/tanqory/mcp-connectors",
+  "keywords": [
+    "tanqory",
+    "commerce",
+    "mcp",
+    "oauth"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Tanqory Store",
+        "shortDescription": "Work with products, orders, customers, pages and themes in one Tanqory store with merchant-approved OAuth access.",
+        "longDescription": "Work with products, orders, customers, pages and themes in one Tanqory store with merchant-approved OAuth access.",
+        "developerName": "Tanqory",
+        "category": "Productivity",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "websiteURL": "https://tanqory.com",
+        "privacyPolicyURL": "https://tanqory.com/legal/privacy",
+        "termsOfServiceURL": "https://tanqory.com/legal/terms",
+        "supportURL": "https://support.tanqory.com",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}

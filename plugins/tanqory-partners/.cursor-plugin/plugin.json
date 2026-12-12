@@ -1,0 +1,18 @@
+{
+  "name": "tanqory-partners",
+  "version": "1.0.0",
+  "description": "Work with Tanqory partner development stores, theme versions, checks and theme submissions using OAuth.",
+  "author": {
+    "name": "Tanqory",
+    "url": "https://tanqory.com"
+  },
+  "homepage": "https://docs.tanqory.com/connectors/tools/",
+  "repository": "https://github.com/tanqory/mcp-connectors",
+  "keywords": [
+    "tanqory",
+    "commerce",
+    "mcp",
+    "oauth"
+  ],
+  "mcpServers": "./.mcp.json"
+}
