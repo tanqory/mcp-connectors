@@ -1,0 +1,18 @@
+{
+  "mcp": {
+    "tanqory-store": {
+      "type": "remote",
+      "url": "https://mcp.tanqory.com",
+      "oauth": { "scope": "read_products read_inventory read_themes" },
+      "enabled": true,
+      "timeout": 30000
+    },
+    "tanqory-partners": {
+      "type": "remote",
+      "url": "https://mcp.tanqory.com/partners",
+      "oauth": { "scope": "partners" },
+      "enabled": false,
+      "timeout": 30000
+    }
+  }
+}

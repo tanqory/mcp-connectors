@@ -1,0 +1,13 @@
+{
+  "identifier": "tanqory-mcp-store",
+  "name": "Tanqory Store",
+  "version": "1.0.1",
+  "author": "Tanqory",
+  "authorUrl": "https://tanqory.com",
+  "description": "Connect an AI assistant to one Tanqory store using OAuth and Streamable HTTP. Work with products, orders, customers, content and themes within the merchant-approved scopes. Available tools depend on the granted scopes. Changes use Tanqory confirmation flows; model-backed generation may incur charges under the Tanqory plan.",
+  "homepage": "https://docs.tanqory.com/connectors/",
+  "cloudEndpoint": "https://mcp.tanqory.com",
+  "icon": "https://raw.githubusercontent.com/tanqory/mcp-connectors/cdfb5494a4c673d6215d4054a69f328d622307e0/plugins/tanqory-store/assets/composer-icon.png",
+  "tags": ["commerce", "ecommerce", "store-management", "oauth", "remote-mcp"],
+  "category": "business"
+}
