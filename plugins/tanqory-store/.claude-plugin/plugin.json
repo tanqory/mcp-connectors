@@ -1,6 +1,6 @@
 {
   "name": "tanqory-store",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Work with products, orders, customers, pages and themes in one Tanqory store with merchant-approved OAuth access.",
   "author": {
     "name": "Tanqory",

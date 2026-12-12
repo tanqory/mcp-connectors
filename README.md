@@ -40,7 +40,7 @@ Current configuration references: [Copilot](https://code.visualstudio.com/docs/a
 
 Tanqory Inc. is the global contracting entity. Its parent is TANQORY PTE. LTD. See [company governance](https://tanqory.com/investors/governance).
 
-[Privacy](https://tanqory.com/legal/privacy) · [Terms](https://tanqory.com/legal/terms) · [Support](https://support.tanqory.com) · [Status](https://status.tanqory.com)
+[Privacy](https://tanqory.com/legal/privacy) · [Terms](https://tanqory.com/legal/terms) · [Support](https://tanqory.com/contact) · [Status](https://status.tanqory.com)
 
 ## Qualification status (12 December 2026)
 
