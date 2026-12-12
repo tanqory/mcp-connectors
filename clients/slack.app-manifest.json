@@ -19,13 +19,11 @@
     "tanqory_store": {
       "url": "https://mcp.tanqory.com",
       "auth_type": "dynamic_client_registration",
-      "auth_provider_key": "mcp_dcr_tanqory_store",
       "description": "Work with one store's products, inventory, content and themes."
     },
     "tanqory_partners": {
       "url": "https://mcp.tanqory.com/partners",
       "auth_type": "dynamic_client_registration",
-      "auth_provider_key": "mcp_dcr_tanqory_partners",
       "description": "Work with partner development stores, theme versions and checks."
     }
   }
