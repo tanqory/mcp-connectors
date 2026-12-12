@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "tanqory-partners",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Work with Tanqory partner development stores, theme versions, checks and theme submissions using OAuth.",
   "author": {
     "name": "Tanqory",
@@ -31,7 +31,7 @@
         "privacyPolicyURL": "https://tanqory.com/legal/privacy",
         "termsOfServiceURL": "https://tanqory.com/legal/terms",
         "supportURL": "https://support.tanqory.com",
-        "composerIcon": "./assets/icon.png",
+        "composerIcon": "./assets/composer-icon.png",
         "logo": "./assets/icon.png"
       }
     }
