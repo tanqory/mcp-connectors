@@ -20,6 +20,7 @@ Read [connection instructions](https://docs.tanqory.com/connectors/) and the [to
 - Google Antigravity: merge `clients/antigravity.mcp_config.json` into the MCP configuration opened from Customizations. The Store plugin also has an Antigravity manifest and `mcp_config.json` in `plugins/tanqory-store`.
 - Devin CLI / Devin Local: merge `clients/devin.mcp_config.json` into `.devin/mcp_config.json` or the user configuration, then run `devin mcp login tanqory-store`. Legacy Windsurf uses its own configuration destination; follow its installed version's instructions.
 - OpenCode V2: merge `clients/opencode.json` into `opencode.json` or `opencode.jsonc`; server names live under `mcp.servers`. Use `/mcps` to authenticate. This is not the V1 configuration shape.
+- AWS Kiro: see [Kiro setup](KIRO.md) and `clients/kiro.mcp.json`. The starter configuration requests product, inventory and theme reads; it does not enable automatic tool approval.
 - Portable plugins: `plugins/tanqory-store` and `plugins/tanqory-partners` each package one server. The root portable plugin contains both; OpenAI public submissions use the separate single-server packages.
 
 Configuration syntax and protocol compatibility are separate from authenticated runtime testing. No directory listing, approval, certification, or universal client compatibility is implied by this repository. Authenticated tool calls must be verified in each client. Browser-only clients need a backend MCP connection because the hosted MCP endpoints do not enable cross-origin browser calls.
@@ -39,3 +40,5 @@ In Claude web, store-scoped OAuth discovery returned68tools,4prompts and10resour
 Additional read-only Claude checks exercised stock levels, location listing, a missing product and theme listing. Expanded server responses confirmed zero stock for the synthetic fixture, a null missing-product result and six themes separated into live/draft roles. No additional records were created or published.
 
 The Official MCP Registry lists `com.tanqory.mcp/store` and `com.tanqory.mcp/partners` version1.0.0 as active. DNS verification uses `mcp.tanqory.com`; the registry contains public connection metadata. This is separate from provider directory approval and does not certify all tools or clients. Gemini CLI's manifest is indexed by GitHub Code Search; gallery appearance is still pending.
+
+The Antigravity Marketplace interest application was submitted and its receipt confirmed. The package passes the official `agy plugin validate` check with zero errors; only documented warnings for files belonging to other clients remain. Antigravity review and authenticated runtime qualification are pending.

@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "tanqory-store": { "url": "https://mcp.tanqory.com", "transport": "http" },
-    "tanqory-partners": { "url": "https://mcp.tanqory.com/partners", "transport": "http" }
+    "tanqory-store": { "url": "https://mcp.tanqory.com", "transport": "http", "oauthScopes": ["read_products", "read_inventory", "read_themes"] },
+    "tanqory-partners": { "url": "https://mcp.tanqory.com/partners", "transport": "http", "oauthScopes": ["partners"] }
   }
 }
