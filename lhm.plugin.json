@@ -4,7 +4,7 @@
   "version": "1.0.2",
   "author": "Tanqory",
   "authorUrl": "https://tanqory.com",
-  "description": "Connect an AI assistant to one Tanqory store using OAuth and Streamable HTTP. Work with products, orders, customers, content and themes within approved scopes and roles. The requesting client can ask for broader permissions than read-only examples; review every permission at consent. Supported changes require Tanqory confirmation. Model-backed operations may incur charges under the Tanqory plan. Client support and plan requirements vary.",
+  "description": "Connect an AI assistant to one Tanqory store using OAuth and Streamable HTTP. Access is limited by the scopes and store role you approve. Supported changes require explicit confirmation; model-backed operations can incur Tanqory plan charges. Client support varies. Published schemas are a partial starter-profile snapshot captured14December2026 via official Goose CLI on synthetic Example with read_products, read_inventory and read_themes. There are62tools in this profile, including a global confirmation-protected create_store proposal. Orders, customers and other scope profiles are not represented. Metadata discovery issued0businesscalls. Five bounded owner read capabilities passed separately; native LobeHub/all-tool/write-workflow qualification is not claimed. Every connection must review the actual requested permissions.",
   "homepage": "https://docs.tanqory.com/connectors/",
   "cloudEndpoint": "https://mcp.tanqory.com",
   "icon": "https://raw.githubusercontent.com/tanqory/mcp-connectors/cdfb5494a4c673d6215d4054a69f328d622307e0/plugins/tanqory-store/assets/composer-icon.png",
@@ -15,5 +15,1510 @@
     "oauth",
     "remote-mcp"
   ],
-  "category": "business"
+  "category": "business",
+  "tools": [
+    {
+      "name": "admin_read_catalog_operations",
+      "description": "Reads catalog operations from your connected store. It changes nothing.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "document": {
+            "type": "string",
+            "description": "One Admin GraphQL query selecting only the root field catalogOperations: [ResourceOperation!]!. Root aliases and nested fragments are supported. No other root fields, mutations or schema introspection."
+          },
+          "variables": {
+            "type": "object",
+            "description": "Values for this query document’s variables, by name.",
+            "properties": {},
+            "required": []
+          }
+        },
+        "required": [
+          "document"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "admin_read_collection",
+      "description": "Reads collection from your connected store. It changes nothing.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "document": {
+            "type": "string",
+            "description": "One Admin GraphQL query selecting only the root field collection(id: ID!): Collection. Root aliases and nested fragments are supported. No other root fields, mutations or schema introspection."
+          },
+          "variables": {
+            "type": "object",
+            "description": "Values for this query document’s variables, by name.",
+            "properties": {},
+            "required": []
+          }
+        },
+        "required": [
+          "document"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "admin_read_collection_by_handle",
+      "description": "Reads collection by handle from your connected store. It changes nothing.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "document": {
+            "type": "string",
+            "description": "One Admin GraphQL query selecting only the root field collectionByHandle(handle: String!): Collection @deprecated(reason: \"Replaced by `collectionByIdentifier`.\"). Root aliases and nested fragments are supported. No other root fields, mutations or schema introspection."
+          },
+          "variables": {
+            "type": "object",
+            "description": "Values for this query document’s variables, by name.",
+            "properties": {},
+            "required": []
+          }
+        },
+        "required": [
+          "document"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "admin_read_collection_by_identifier",
+      "description": "Reads collection by identifier from your connected store. It changes nothing.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "document": {
+            "type": "string",
+            "description": "One Admin GraphQL query selecting only the root field collectionByIdentifier(identifier: CollectionIdentifierInput!): Collection. Root aliases and nested fragments are supported. No other root fields, mutations or schema introspection."
+          },
+          "variables": {
+            "type": "object",
+            "description": "Values for this query document’s variables, by name.",
+            "properties": {},
+            "required": []
+          }
+        },
+        "required": [
+          "document"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "admin_read_collection_condition_metafield_definitions",
+      "description": "Reads collection condition fields from your connected store. It changes nothing.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "document": {
+            "type": "string",
+            "description": "One Admin GraphQL query selecting only the root field collectionConditionMetafieldDefinitions: [CollectionConditionMetafieldDefinitionInterface!]!. Root aliases and nested fragments are supported. No other root fields, mutations or schema introspection."
+          },
+          "variables": {
+            "type": "object",
+            "description": "Values for this query document’s variables, by name.",
+            "properties": {},
+            "required": []
+          }
+        },
+        "required": [
+          "document"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "admin_read_collection_conditions_sources_by_app",
+      "description": "Reads collection rule sources from your connected store. It changes nothing.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "document": {
+            "type": "string",
+            "description": "One Admin GraphQL query selecting only the root field collectionConditionsSourcesByApp(first: Int, after: String, last: Int, before: String, reverse: Boolean): CollectionConditionsSourcesByAppConnection!. Root aliases and nested fragments are supported. No other root fields, mutations or schema introspection."
+          },
+          "variables": {
+            "type": "object",
+            "description": "Values for this query document’s variables, by name.",
+            "properties": {},
+            "required": []
+          }
+        },
+        "required": [
+          "document"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "admin_read_collection_conditions_sources",
+      "description": "Reads collection conditions sources from your connected store. It changes nothing.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "document": {
+            "type": "string",
+            "description": "One Admin GraphQL query selecting only the root field collectionConditionsSources(appId: ID!, first: Int, after: String, last: Int, before: String, reverse: Boolean): CollectionConditionsSourceConnection!. Root aliases and nested fragments are supported. No other root fields, mutations or schema introspection."
+          },
+          "variables": {
+            "type": "object",
+            "description": "Values for this query document’s variables, by name.",
+            "properties": {},
+            "required": []
+          }
+        },
+        "required": [
+          "document"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "admin_read_collection_saved_searches",
+      "description": "Reads collection saved searches from your connected store. It changes nothing.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "document": {
+            "type": "string",
+            "description": "One Admin GraphQL query selecting only the root field collectionSavedSearches(first: Int, after: String, last: Int, before: String, reverse: Boolean): SavedSearchConnection!. Root aliases and nested fragments are supported. No other root fields, mutations or schema introspection."
+          },
+          "variables": {
+            "type": "object",
+            "description": "Values for this query document’s variables, by name.",
+            "properties": {},
+            "required": []
+          }
+        },
+        "required": [
+          "document"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "admin_read_collections",
+      "description": "Reads collections from your connected store. It changes nothing.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "document": {
+            "type": "string",
+            "description": "One Admin GraphQL query selecting only the root field collections(first: Int, after: String, last: Int, before: String, reverse: Boolean, sortKey: CollectionSortKeys, query: String, savedSearchId: ID): CollectionConnection!. Root aliases and nested fragments are supported. No other root fields, mutations or schema introspection."
+          },
+          "variables": {
+            "type": "object",
+            "description": "Values for this query document’s variables, by name.",
+            "properties": {},
+            "required": []
+          }
+        },
+        "required": [
+          "document"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "admin_read_collections_count",
+      "description": "Reads collections count from your connected store. It changes nothing.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "document": {
+            "type": "string",
+            "description": "One Admin GraphQL query selecting only the root field collectionsCount(query: String, savedSearchId: ID, limit: Int): Count. Root aliases and nested fragments are supported. No other root fields, mutations or schema introspection."
+          },
+          "variables": {
+            "type": "object",
+            "description": "Values for this query document’s variables, by name.",
+            "properties": {},
+            "required": []
+          }
+        },
+        "required": [
+          "document"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "admin_read_file_saved_searches",
+      "description": "Reads file saved searches from your connected store. It changes nothing.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "document": {
+            "type": "string",
+            "description": "One Admin GraphQL query selecting only the root field fileSavedSearches(first: Int, after: String, last: Int, before: String, reverse: Boolean): SavedSearchConnection!. Root aliases and nested fragments are supported. No other root fields, mutations or schema introspection."
+          },
+          "variables": {
+            "type": "object",
+            "description": "Values for this query document’s variables, by name.",
+            "properties": {},
+            "required": []
+          }
+        },
+        "required": [
+          "document"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "admin_read_files",
+      "description": "Reads files from your connected store. It changes nothing.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "document": {
+            "type": "string",
+            "description": "One Admin GraphQL query selecting only the root field files(first: Int, after: String, last: Int, before: String, reverse: Boolean, sortKey: FileSortKeys, query: String, savedSearchId: ID): FileConnection!. Root aliases and nested fragments are supported. No other root fields, mutations or schema introspection."
+          },
+          "variables": {
+            "type": "object",
+            "description": "Values for this query document’s variables, by name.",
+            "properties": {},
+            "required": []
+          }
+        },
+        "required": [
+          "document"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "admin_read_inventory_item",
+      "description": "Reads inventory item from your connected store. It changes nothing.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "document": {
+            "type": "string",
+            "description": "One Admin GraphQL query selecting only the root field inventoryItem(id: ID!): InventoryItem. Root aliases and nested fragments are supported. No other root fields, mutations or schema introspection."
+          },
+          "variables": {
+            "type": "object",
+            "description": "Values for this query document’s variables, by name.",
+            "properties": {},
+            "required": []
+          }
+        },
+        "required": [
+          "document"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "admin_read_inventory_items",
+      "description": "Reads inventory items from your connected store. It changes nothing.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "document": {
+            "type": "string",
+            "description": "One Admin GraphQL query selecting only the root field inventoryItems(first: Int, after: String, last: Int, before: String, reverse: Boolean, query: String): InventoryItemConnection!. Root aliases and nested fragments are supported. No other root fields, mutations or schema introspection."
+          },
+          "variables": {
+            "type": "object",
+            "description": "Values for this query document’s variables, by name.",
+            "properties": {},
+            "required": []
+          }
+        },
+        "required": [
+          "document"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "admin_read_inventory_properties",
+      "description": "Reads inventory properties from your connected store. It changes nothing.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "document": {
+            "type": "string",
+            "description": "One Admin GraphQL query selecting only the root field inventoryProperties: InventoryProperties!. Root aliases and nested fragments are supported. No other root fields, mutations or schema introspection."
+          },
+          "variables": {
+            "type": "object",
+            "description": "Values for this query document’s variables, by name.",
+            "properties": {},
+            "required": []
+          }
+        },
+        "required": [
+          "document"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "admin_read_location",
+      "description": "Reads location from your connected store. It changes nothing.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "document": {
+            "type": "string",
+            "description": "One Admin GraphQL query selecting only the root field location(id: ID): Location. Root aliases and nested fragments are supported. No other root fields, mutations or schema introspection."
+          },
+          "variables": {
+            "type": "object",
+            "description": "Values for this query document’s variables, by name.",
+            "properties": {},
+            "required": []
+          }
+        },
+        "required": [
+          "document"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "admin_read_locations",
+      "description": "Reads locations from your connected store. It changes nothing.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "document": {
+            "type": "string",
+            "description": "One Admin GraphQL query selecting only the root field locations(includeLegacy: Boolean, includeInactive: Boolean, first: Int, after: String, last: Int, before: String, reverse: Boolean, sortKey: LocationSortKeys, query: String): LocationConnection!. Root aliases and nested fragments are supported. No other root fields, mutations or schema introspection."
+          },
+          "variables": {
+            "type": "object",
+            "description": "Values for this query document’s variables, by name.",
+            "properties": {},
+            "required": []
+          }
+        },
+        "required": [
+          "document"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "admin_read_online_store",
+      "description": "Reads online store from your connected store. It changes nothing.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "document": {
+            "type": "string",
+            "description": "One Admin GraphQL query selecting only the root field onlineStore: OnlineStore!. Root aliases and nested fragments are supported. No other root fields, mutations or schema introspection."
+          },
+          "variables": {
+            "type": "object",
+            "description": "Values for this query document’s variables, by name.",
+            "properties": {},
+            "required": []
+          }
+        },
+        "required": [
+          "document"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "admin_read_product",
+      "description": "Reads product from your connected store. It changes nothing.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "document": {
+            "type": "string",
+            "description": "One Admin GraphQL query selecting only the root field product(id: ID!): Product. Root aliases and nested fragments are supported. No other root fields, mutations or schema introspection."
+          },
+          "variables": {
+            "type": "object",
+            "description": "Values for this query document’s variables, by name.",
+            "properties": {},
+            "required": []
+          }
+        },
+        "required": [
+          "document"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "admin_read_product_by_handle",
+      "description": "Reads product by handle from your connected store. It changes nothing.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "document": {
+            "type": "string",
+            "description": "One Admin GraphQL query selecting only the root field productByHandle(handle: String!): Product @deprecated(reason: \"Replaced by `productByIdentifier`.\"). Root aliases and nested fragments are supported. No other root fields, mutations or schema introspection."
+          },
+          "variables": {
+            "type": "object",
+            "description": "Values for this query document’s variables, by name.",
+            "properties": {},
+            "required": []
+          }
+        },
+        "required": [
+          "document"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "admin_read_product_by_identifier",
+      "description": "Reads product by identifier from your connected store. It changes nothing.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "document": {
+            "type": "string",
+            "description": "One Admin GraphQL query selecting only the root field productByIdentifier(identifier: ProductIdentifierInput!): Product. Root aliases and nested fragments are supported. No other root fields, mutations or schema introspection."
+          },
+          "variables": {
+            "type": "object",
+            "description": "Values for this query document’s variables, by name.",
+            "properties": {},
+            "required": []
+          }
+        },
+        "required": [
+          "document"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "admin_read_product_saved_searches",
+      "description": "Reads product saved searches from your connected store. It changes nothing.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "document": {
+            "type": "string",
+            "description": "One Admin GraphQL query selecting only the root field productSavedSearches(first: Int, after: String, last: Int, before: String, reverse: Boolean): SavedSearchConnection!. Root aliases and nested fragments are supported. No other root fields, mutations or schema introspection."
+          },
+          "variables": {
+            "type": "object",
+            "description": "Values for this query document’s variables, by name.",
+            "properties": {},
+            "required": []
+          }
+        },
+        "required": [
+          "document"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "admin_read_product_tags",
+      "description": "Reads product tags from your connected store. It changes nothing.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "document": {
+            "type": "string",
+            "description": "One Admin GraphQL query selecting only the root field productTags(first: Int, after: String, last: Int, before: String, reverse: Boolean): StringConnection. Root aliases and nested fragments are supported. No other root fields, mutations or schema introspection."
+          },
+          "variables": {
+            "type": "object",
+            "description": "Values for this query document’s variables, by name.",
+            "properties": {},
+            "required": []
+          }
+        },
+        "required": [
+          "document"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "admin_read_product_types",
+      "description": "Reads product types from your connected store. It changes nothing.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "document": {
+            "type": "string",
+            "description": "One Admin GraphQL query selecting only the root field productTypes(first: Int, after: String, last: Int, before: String, reverse: Boolean): StringConnection. Root aliases and nested fragments are supported. No other root fields, mutations or schema introspection."
+          },
+          "variables": {
+            "type": "object",
+            "description": "Values for this query document’s variables, by name.",
+            "properties": {},
+            "required": []
+          }
+        },
+        "required": [
+          "document"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "admin_read_product_variant",
+      "description": "Reads product variant from your connected store. It changes nothing.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "document": {
+            "type": "string",
+            "description": "One Admin GraphQL query selecting only the root field productVariant(id: ID!): ProductVariant. Root aliases and nested fragments are supported. No other root fields, mutations or schema introspection."
+          },
+          "variables": {
+            "type": "object",
+            "description": "Values for this query document’s variables, by name.",
+            "properties": {},
+            "required": []
+          }
+        },
+        "required": [
+          "document"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "admin_read_product_variant_by_identifier",
+      "description": "Reads product variant by identifier from your connected store. It changes nothing.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "document": {
+            "type": "string",
+            "description": "One Admin GraphQL query selecting only the root field productVariantByIdentifier(identifier: ProductVariantIdentifierInput!): ProductVariant. Root aliases and nested fragments are supported. No other root fields, mutations or schema introspection."
+          },
+          "variables": {
+            "type": "object",
+            "description": "Values for this query document’s variables, by name.",
+            "properties": {},
+            "required": []
+          }
+        },
+        "required": [
+          "document"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "admin_read_product_variants",
+      "description": "Reads product variants from your connected store. It changes nothing.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "document": {
+            "type": "string",
+            "description": "One Admin GraphQL query selecting only the root field productVariants(first: Int, after: String, last: Int, before: String, reverse: Boolean, sortKey: ProductVariantSortKeys, query: String, savedSearchId: ID): ProductVariantConnection!. Root aliases and nested fragments are supported. No other root fields, mutations or schema introspection."
+          },
+          "variables": {
+            "type": "object",
+            "description": "Values for this query document’s variables, by name.",
+            "properties": {},
+            "required": []
+          }
+        },
+        "required": [
+          "document"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "admin_read_product_variants_count",
+      "description": "Reads product variants count from your connected store. It changes nothing.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "document": {
+            "type": "string",
+            "description": "One Admin GraphQL query selecting only the root field productVariantsCount(query: String, limit: Int): Count. Root aliases and nested fragments are supported. No other root fields, mutations or schema introspection."
+          },
+          "variables": {
+            "type": "object",
+            "description": "Values for this query document’s variables, by name.",
+            "properties": {},
+            "required": []
+          }
+        },
+        "required": [
+          "document"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "admin_read_product_vendors",
+      "description": "Reads product vendors from your connected store. It changes nothing.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "document": {
+            "type": "string",
+            "description": "One Admin GraphQL query selecting only the root field productVendors(first: Int, after: String, last: Int, before: String, reverse: Boolean): StringConnection. Root aliases and nested fragments are supported. No other root fields, mutations or schema introspection."
+          },
+          "variables": {
+            "type": "object",
+            "description": "Values for this query document’s variables, by name.",
+            "properties": {},
+            "required": []
+          }
+        },
+        "required": [
+          "document"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "admin_read_products",
+      "description": "Reads products from your connected store. It changes nothing.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "document": {
+            "type": "string",
+            "description": "One Admin GraphQL query selecting only the root field products(first: Int, after: String, last: Int, before: String, reverse: Boolean, sortKey: ProductSortKeys, query: String, savedSearchId: ID): ProductConnection!. Root aliases and nested fragments are supported. No other root fields, mutations or schema introspection."
+          },
+          "variables": {
+            "type": "object",
+            "description": "Values for this query document’s variables, by name.",
+            "properties": {},
+            "required": []
+          }
+        },
+        "required": [
+          "document"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "admin_read_products_count",
+      "description": "Reads products count from your connected store. It changes nothing.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "document": {
+            "type": "string",
+            "description": "One Admin GraphQL query selecting only the root field productsCount(query: String, savedSearchId: ID, limit: Int): Count. Root aliases and nested fragments are supported. No other root fields, mutations or schema introspection."
+          },
+          "variables": {
+            "type": "object",
+            "description": "Values for this query document’s variables, by name.",
+            "properties": {},
+            "required": []
+          }
+        },
+        "required": [
+          "document"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "admin_read_tanqory_ext_shopper_grounding",
+      "description": "Reads shopper grounding from your connected store. It changes nothing.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "document": {
+            "type": "string",
+            "description": "One Admin GraphQL query selecting only the root field tanqoryExtShopperGrounding: TanqoryExtShopperGrounding!. Root aliases and nested fragments are supported. No other root fields, mutations or schema introspection."
+          },
+          "variables": {
+            "type": "object",
+            "description": "Values for this query document’s variables, by name.",
+            "properties": {},
+            "required": []
+          }
+        },
+        "required": [
+          "document"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "admin_read_tanqory_ext_theme_purchases",
+      "description": "Reads theme purchases from your connected store. It changes nothing.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "document": {
+            "type": "string",
+            "description": "One Admin GraphQL query selecting only the root field tanqoryExtThemePurchases(first: Int, after: String, handle: String): TanqoryExtThemePurchaseConnection!. Root aliases and nested fragments are supported. No other root fields, mutations or schema introspection."
+          },
+          "variables": {
+            "type": "object",
+            "description": "Values for this query document’s variables, by name.",
+            "properties": {},
+            "required": []
+          }
+        },
+        "required": [
+          "document"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "admin_read_tanqory_ext_theme_store_theme",
+      "description": "Reads theme store theme from your connected store. It changes nothing.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "document": {
+            "type": "string",
+            "description": "One Admin GraphQL query selecting only the root field tanqoryExtThemeStoreTheme(handle: String!): TanqoryExtThemeStoreTheme. Root aliases and nested fragments are supported. No other root fields, mutations or schema introspection."
+          },
+          "variables": {
+            "type": "object",
+            "description": "Values for this query document’s variables, by name.",
+            "properties": {},
+            "required": []
+          }
+        },
+        "required": [
+          "document"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "admin_read_tanqory_ext_theme_store_themes",
+      "description": "Reads theme store themes from your connected store. It changes nothing.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "document": {
+            "type": "string",
+            "description": "One Admin GraphQL query selecting only the root field tanqoryExtThemeStoreThemes(first: Int, after: String, query: String): TanqoryExtThemeStoreThemeConnection!. Root aliases and nested fragments are supported. No other root fields, mutations or schema introspection."
+          },
+          "variables": {
+            "type": "object",
+            "description": "Values for this query document’s variables, by name.",
+            "properties": {},
+            "required": []
+          }
+        },
+        "required": [
+          "document"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "admin_read_theme",
+      "description": "Reads theme from your connected store. It changes nothing.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "document": {
+            "type": "string",
+            "description": "One Admin GraphQL query selecting only the root field theme(id: ID!): OnlineStoreTheme. Root aliases and nested fragments are supported. No other root fields, mutations or schema introspection."
+          },
+          "variables": {
+            "type": "object",
+            "description": "Values for this query document’s variables, by name.",
+            "properties": {},
+            "required": []
+          }
+        },
+        "required": [
+          "document"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "admin_read_themes",
+      "description": "Reads themes from your connected store. It changes nothing.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "document": {
+            "type": "string",
+            "description": "One Admin GraphQL query selecting only the root field themes(roles: [ThemeRole!], names: [String!], first: Int, after: String, last: Int, before: String, reverse: Boolean): OnlineStoreThemeConnection. Root aliases and nested fragments are supported. No other root fields, mutations or schema introspection."
+          },
+          "variables": {
+            "type": "object",
+            "description": "Values for this query document’s variables, by name.",
+            "properties": {},
+            "required": []
+          }
+        },
+        "required": [
+          "document"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "create_store",
+      "description": "Opens a new, empty store in your Tanqory account. You approve it first.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 255,
+            "description": "The store name customers see, as the merchant wants it, e.g. \"Baan Rim Nam\". It can be changed later."
+          },
+          "country": {
+            "type": "string",
+            "pattern": "^[A-Za-z]{2}$",
+            "description": "Where the business is based, as an ISO 3166-1 alpha-2 code (\"TH\", \"US\"). It sets the currency the store sells in; ask the merchant when it is not clear."
+          },
+          "language": {
+            "type": "string",
+            "maxLength": 35,
+            "description": "The store language, e.g. \"th\" or \"en\"; by default the language the merchant writes in."
+          },
+          "timezone": {
+            "type": "string",
+            "maxLength": 64,
+            "description": "An IANA time zone, e.g. \"Asia/Bangkok\"; by default the country's."
+          },
+          "confirmationToken": {
+            "type": "string",
+            "description": "Leave out on the first call: it changes nothing and returns the store that would open with a confirmationToken. After the merchant approves it, call again with this token (alone, or with the same arguments) to open it."
+          }
+        },
+        "required": [
+          "name",
+          "country"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "generate_product_description",
+      "description": "Writes a new description for a product from its details and your notes. Nothing is saved until you approve it.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "The product id, from search_products. The answer is HTML and is not saved: call update_product_description with it after the merchant agrees."
+          },
+          "notes": {
+            "type": "string",
+            "description": "The merchant's instruction and notes: what to say, stress or leave out, and any length or format (\"one sentence\", \"3 bullets\"); it comes before the default of a paragraph and bullet points."
+          },
+          "tone": {
+            "type": "string",
+            "description": "The voice, e.g. \"premium\", \"playful\"; by default friendly and clear."
+          },
+          "language": {
+            "type": "string",
+            "description": "The language to write in, e.g. \"English\", \"Thai\"; by default the language of the product title."
+          }
+        },
+        "required": [
+          "id"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "get_inventory",
+      "description": "Shows how much stock a product or SKU has at each location: available, on hand, committed and incoming. A location that is not listed does not stock it.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "productId": {
+            "type": "string",
+            "description": "The product, from search_products: the stock of each of its variants. Give productId or sku. This tool only reads: set_inventory_quantities stocks variants at a location or changes quantities."
+          },
+          "sku": {
+            "type": "string",
+            "description": "An exact SKU: the stock of the items with it. Give productId or sku."
+          }
+        },
+        "required": [],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "get_online_store",
+      "description": "Shows your published theme, whether the store is password protected and its web address.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "get_product",
+      "description": "Shows one product with its description and every variant: price, compare-at price, SKU, barcode, stock policy and weight.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "The product id, from search_products."
+          }
+        },
+        "required": [
+          "id"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "get_shop",
+      "description": "Shows your store's name, contact email, currency and time zone.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "get_store_build",
+      "description": "Shows how far a store build has got: what was made, what failed and what is left.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "buildId": {
+            "type": "string",
+            "description": "The buildId build_store answered."
+          },
+          "wait": {
+            "type": "boolean",
+            "description": "true waits up to 25 seconds (less where the server's tool timeout is shorter) for the build to finish, then answers its progress; call again while it is running."
+          }
+        },
+        "required": [
+          "buildId"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "get_store_readiness",
+      "description": "Checks products, collections, pages, menus, shipping, tax, policies, checkout and a passed test order, and says what is left. Connecting how you get paid is the one step only you can do.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "list_collections",
+      "description": "Lists your collections (groups of products), recently updated first, with how many products each holds.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "Admin API search syntax, e.g. \"title:summer\", \"collection_type:smart\". This tool only reads: save_collections creates collections or changes their rules, products and online store."
+          },
+          "first": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 50,
+            "description": "How many to return, 1 to 50 (default 10)."
+          }
+        },
+        "required": [],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "list_locations",
+      "description": "Lists your shops and warehouses with their address, whether they are active and whether they fulfill online orders.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "first": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 50,
+            "description": "How many locations (1-50)."
+          }
+        },
+        "required": [],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "match_themes",
+      "description": "Finds up to three checked Theme Store themes that fit your store, each in a different style, with why it fits.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "description": {
+            "type": "string",
+            "minLength": 2,
+            "maxLength": 2000,
+            "description": "What the store sells and how it should feel, in the merchant's words (any language)."
+          },
+          "exclude": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "maxItems": 20,
+            "description": "Theme keys already shown, to get other looks (\"Try another look\")."
+          },
+          "language": {
+            "type": "string",
+            "maxLength": 35,
+            "description": "The language of the reasons, e.g. \"th\" or \"en\"."
+          }
+        },
+        "required": [
+          "description"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "review_product_images",
+      "description": "Shows each product photo next to the product name, so a photo that shows something else can be replaced.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "Which products, in the Admin API search syntax, e.g. \"tag:sample\" for the ones a build just made; the newest when left out."
+          },
+          "first": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 12,
+            "description": "How many products, 1 to 12 (default 12); call again with a narrower query for more."
+          }
+        },
+        "required": [],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "search_products",
+      "description": "Finds products in your store by name, status, vendor or other details, newest first.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "Admin API search syntax, e.g. \"title:shirt\", \"status:active\", \"vendor:Acme\". Leave out for the newest products."
+          },
+          "first": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 50,
+            "description": "How many to return, 1 to 50 (default 10)."
+          }
+        },
+        "required": [],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "theme_build_status",
+      "description": "Advanced mode: shows whether a custom theme build is still running, what to fix, or that it is ready to preview, and which files wait for the next build.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "handle": {
+            "type": "string",
+            "description": "The custom theme, as given to theme_code_push and theme_code_commit."
+          },
+          "buildId": {
+            "type": "string",
+            "description": "The buildId theme_code_commit answered. Leave out for the theme's latest build and the files staged for its next build."
+          },
+          "wait": {
+            "type": "boolean",
+            "description": "Wait up to 30 seconds for the build to finish before answering."
+          }
+        },
+        "required": [
+          "handle"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "theme_code_files",
+      "description": "Advanced mode: reads the code of one of your store's custom themes, so changes continue from the real theme, whichever AI tool built it. It changes nothing.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "handle": {
+            "type": "string",
+            "description": "The custom theme (theme_get lists them as custom.handle)."
+          },
+          "buildId": {
+            "type": "string",
+            "description": "One build of it (history lists them); leave out for its latest build."
+          },
+          "paths": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "maxItems": 200,
+            "description": "Only these files in full; leave out for every file (as much as fits in one answer, the rest named in more)."
+          }
+        },
+        "required": [
+          "handle"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "theme_files",
+      "description": "Reads the content of one of your themes: its settings, header, footer and page templates.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "themeId": {
+            "type": "string",
+            "description": "The theme, from theme_get."
+          },
+          "paths": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "maxItems": 60,
+            "description": "Only these files, e.g. templates/index.json; leave out for config/settings.json, groups/header.json, groups/footer.json and every template, each as its full text."
+          }
+        },
+        "required": [
+          "themeId"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "theme_get",
+      "description": "Lists your store's themes and shows which one is live and which are drafts.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "themeId": {
+            "type": "string",
+            "description": "One theme; leave out to list them all. Each answers id, name, role (live, draft, unpublished), last change, aiDraft (a Nova AI draft of this store: any AI tool the store connected may change it with theme_push_draft) and madeByThisConnection. A custom theme (Advanced mode) answers custom.handle instead: it is the store's, and any AI tool the store connected may change it with theme_code_push and theme_code_commit."
+          }
+        },
+        "additionalProperties": false,
+        "required": []
+      }
+    },
+    {
+      "name": "theme_guide",
+      "description": "Explains, step by step and with examples, how to build or restyle your store theme with AI. It changes nothing.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false,
+        "required": []
+      }
+    },
+    {
+      "name": "theme_init",
+      "description": "Gives the starter files of the Nova base theme to build a new theme from. It changes nothing in your store.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "paths": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "maxItems": 40,
+            "description": "The starter files to return in full (by default config/settings.json, groups/header.json, groups/footer.json, templates/index.json); every path comes back with its size."
+          }
+        },
+        "additionalProperties": false,
+        "required": []
+      }
+    },
+    {
+      "name": "theme_preview_screenshot",
+      "description": "Takes desktop and mobile pictures of a draft theme, so the AI can check its work before you see it. It changes nothing.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "themeId": {
+            "type": "string",
+            "description": "An AI draft of this store (theme_push_draft answers it; theme_get marks it aiDraft), a custom theme's draft of this store (theme_build_status answers it), or the store's live theme (role live in theme_get), shown through a tokened preview even while the store password is on. The answer holds images of the page, desktop 1440 wide and mobile 390 wide unless widths says otherwise, rendered on Tanqory's servers. Call this after every theme_push_draft, compare the images with what the merchant asked for, fix what differs and push again with the same themeId, then give the merchant previewLink."
+          },
+          "template": {
+            "type": "string",
+            "enum": [
+              "404",
+              "index",
+              "collection",
+              "list-collections",
+              "cart",
+              "search",
+              "account",
+              "product",
+              "page",
+              "blog",
+              "article",
+              "policy",
+              "password"
+            ],
+            "description": "The page of a template; default index (the home page). product, page, blog and article open the store's first one of that kind; policy opens the privacy policy; account the account page. password is Tanqory's own lock screen, not part of a theme, so it answers a note instead of an image."
+          },
+          "path": {
+            "type": "string",
+            "description": "Any other page by its address on the store, starting with \"/\", e.g. \"/products/<handle>\" or \"/pages/<handle>\", with an optional \"#anchor\" the page scrolls to. Instead of template."
+          },
+          "viewports": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "desktop",
+                "mobile"
+              ]
+            },
+            "minItems": 1,
+            "maxItems": 2,
+            "description": "Default both, unless widths is given."
+          },
+          "widths": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "minimum": 320,
+              "maximum": 2560
+            },
+            "minItems": 1,
+            "maxItems": 3,
+            "description": "Custom widths in CSS pixels, 320 to 2560, instead of or beside viewports (at most 3 images a call). Below 768 the page is shown as a phone (touch, 844 high); from 768 as a desktop (900 high)."
+          },
+          "fullPage": {
+            "type": "boolean",
+            "description": "The whole page instead of the first screen; lazy images are loaded first. Default false; a very long page is cut at 16000 pixels."
+          },
+          "steps": {
+            "type": "array",
+            "maxItems": 10,
+            "description": "What to do on the page before the picture, in order, e.g. open a menu or a drawer, hover a card, scroll to a section. Each is {action:\"click\"|\"hover\", selector}, {action:\"scroll\", selector | y}, or {action:\"wait\", ms | selector}; selectors are CSS selectors. Waits total at most 15 s. A step that finds nothing fails that picture and says which step.",
+            "items": {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "click",
+                    "hover",
+                    "scroll",
+                    "wait"
+                  ]
+                },
+                "selector": {
+                  "type": "string",
+                  "maxLength": 200
+                },
+                "y": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 100000
+                },
+                "ms": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 10000
+                }
+              },
+              "required": [
+                "action"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "themeId"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "theme_preview_url",
+      "description": "Gives a private link to preview a draft theme before it goes live. The link stays the same when the draft changes.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "themeId": {
+            "type": "string",
+            "description": "A theme from theme_get: a draft, or the live theme (liveTheme: true in the answer; url then opens what is live without the store password, read-only, with sign-in and payment off). While the preview is being prepared the answer has status \"pending\": ask again after a few seconds. Give the merchant previewLink: it stays the same after every push and opens the latest version once they are signed in. url opens this version only, for about two hours, without signing in."
+          }
+        },
+        "required": [
+          "themeId"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "theme_reference",
+      "description": "Reads one reference of the theme rules, such as every section and setting a theme can use.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "enum": [
+              "theme-schema",
+              "theme-setting-types",
+              "theme-limits",
+              "theme-assets",
+              "nova-v3-catalogue",
+              "nova-v3-settings",
+              "nova-v3-templates",
+              "theme-guide",
+              "custom-headless-api",
+              "custom-starter"
+            ],
+            "description": "theme-schema (JSON Schema of the files), theme-setting-types, theme-limits, theme-assets (image rules and licences), nova-v3-catalogue (every section and block with its settings and presets), nova-v3-settings (theme settings), nova-v3-templates (page types) or theme-guide. The same documents are MCP resources."
+          }
+        },
+        "required": [
+          "name"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "theme_sample_test",
+      "description": "Reads an existing custom-theme test on three sample stores (small, large, right-to-left), including checks and pictures. It starts no test and changes nothing.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "handle": {
+            "type": "string",
+            "description": "The custom theme, as given to theme_code_commit."
+          },
+          "buildId": {
+            "type": "string",
+            "description": "The build whose results to read; default the theme's latest build."
+          },
+          "stores": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "small",
+                "large",
+                "rtl"
+              ]
+            },
+            "minItems": 1,
+            "maxItems": 3,
+            "description": "Which sample stores' pictures to answer; default all three."
+          },
+          "pages": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "home",
+                "product",
+                "collection"
+              ]
+            },
+            "minItems": 1,
+            "maxItems": 3,
+            "description": "Which pages' pictures; default home and product."
+          },
+          "viewports": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "desktop",
+                "mobile"
+              ]
+            },
+            "minItems": 1,
+            "maxItems": 2,
+            "description": "Default desktop."
+          }
+        },
+        "required": [
+          "handle"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "theme_scaffold",
+      "description": "Advanced mode: gives a plain starter for building a completely new theme with its own layout and styles, not Nova. It changes nothing in your store.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "paths": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "maxItems": 60,
+            "description": "Only these starter files in full; leave out for all of them."
+          }
+        },
+        "additionalProperties": false,
+        "required": []
+      }
+    },
+    {
+      "name": "theme_validate",
+      "description": "Checks theme changes for problems and says how to fix each one, before anything is saved. It changes nothing.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "files": {
+            "type": "object",
+            "description": "The theme files by path, each the full text of the file: templates/<name>.json, groups/<name>.json, config/settings.json. Every problem comes back with its file, line, column and fix: unknown sections or settings, nesting not allowed, more than 25 sections in a template, blocks deeper than 8 levels, inline images, empty images or links, unsafe markup. Run it after every edit: a theme that does not pass cannot be pushed or published. An Advanced mode theme (files under src/) gets the checks theme_code_commit makes before a build, editability included: every word, image and link a setting, every list blocks, a preset on every section (packages/theme-standard EDITABILITY.md); the answer has editability.percent.",
+            "additionalProperties": {
+              "type": [
+                "string",
+                "object"
+              ]
+            },
+            "maxProperties": 160,
+            "properties": {},
+            "required": []
+          },
+          "themeId": {
+            "type": "string",
+            "description": "The draft the files are for (theme_get); leave out for a new draft, which is made over the live theme. With access to the store's themes the check uses the Nova build the store installed (this draft's, else the live theme's), the same check theme_push_draft makes, so a clean result means the push passes; without it, the packaged Nova (the answer's checkedAgainst says which)."
+          }
+        },
+        "required": [
+          "files"
+        ],
+        "additionalProperties": false
+      }
+    }
+  ]
 }
