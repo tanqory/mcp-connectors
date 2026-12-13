@@ -1,19 +1,22 @@
+# Configure dedicated public OAuth client IDs first. See ../GOOSE.md.
 extensions:
   tanqory-store:
     name: Tanqory Store
     type: streamable_http
     uri: https://mcp.tanqory.com
+    client_id: ${TANQORY_GOOSE_STORE_CLIENT_ID}
     scopes:
     - read_products
     - read_inventory
     - read_themes
-    enabled: true
+    enabled: false
     timeout: 300
   tanqory-partners:
     name: Tanqory Partners
     type: streamable_http
     uri: https://mcp.tanqory.com/partners
+    client_id: ${TANQORY_GOOSE_PARTNERS_CLIENT_ID}
     scopes:
     - partners
-    enabled: true
+    enabled: false
     timeout: 300
