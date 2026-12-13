@@ -8,6 +8,279 @@
   "homepage": "https://docs.tanqory.com/connectors/tools/",
   "cloudEndpoint": "https://mcp.tanqory.com/partners",
   "icon": "https://raw.githubusercontent.com/tanqory/mcp-connectors/cdfb5494a4c673d6215d4054a69f328d622307e0/plugins/tanqory-partners/assets/composer-icon.png",
-  "tags": ["partner-tools", "theme-development", "development-stores", "oauth", "remote-mcp"],
-  "category": "developer"
+  "tags": [
+    "partner-tools",
+    "theme-development",
+    "development-stores",
+    "oauth",
+    "remote-mcp"
+  ],
+  "category": "developer",
+  "tools": [
+    {
+      "name": "partner_organizations",
+      "title": "List your partner organizations",
+      "description": "Lists the partner organizations you belong to and what your role in each may do.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "title": "List your partner organizations",
+        "readOnlyHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "partner_theme_list",
+      "title": "List partner themes",
+      "description": "Lists an organization's themes with their latest version and review.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "organizationId": {
+            "description": "The partner organization, from partner_organizations.",
+            "type": "string"
+          }
+        },
+        "required": [
+          "organizationId"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "title": "List partner themes",
+        "readOnlyHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "partner_theme_version_checks",
+      "title": "Read a theme version and its checks",
+      "description": "Reads a theme version's 15 check lines, each failed one with what to fix, and where it is installed.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "organizationId": {
+            "description": "The partner organization, from partner_organizations.",
+            "type": "string"
+          },
+          "versionId": {
+            "description": "The version, from partner_theme_list (latestVersion.id) or partner_theme_versions.",
+            "type": "string"
+          }
+        },
+        "required": [
+          "organizationId",
+          "versionId"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "title": "Read a theme version and its checks",
+        "readOnlyHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "partner_theme_versions",
+      "title": "List a theme's versions",
+      "description": "Lists a theme's versions, newest first, with their status.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "organizationId": {
+            "description": "The partner organization, from partner_organizations.",
+            "type": "string"
+          },
+          "themeId": {
+            "description": "The theme, from partner_theme_list.",
+            "type": "string"
+          }
+        },
+        "required": [
+          "organizationId",
+          "themeId"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "title": "List a theme's versions",
+        "readOnlyHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "partner_development_stores",
+      "title": "List development stores",
+      "description": "Lists the organization's development stores a theme version can be installed on, how many it may hold open (limit) and the sample sets a new one can start with.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "organizationId": {
+            "description": "The partner organization, from partner_organizations.",
+            "type": "string"
+          }
+        },
+        "required": [
+          "organizationId"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "title": "List development stores",
+        "readOnlyHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "partner_development_store_create",
+      "title": "Create a development store",
+      "description": "Creates a development store of the organization, optionally started with a sample set (one industry: products, pictures, pages and menus). You approve it first.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "confirmationToken": {
+            "description": "Leave out on the first call: it changes nothing and answers what will change with a confirmationToken. Show that to the partner; only after they approve, call again with the token (alone, or with the same arguments).",
+            "type": "string"
+          },
+          "country": {
+            "description": "The store country (ISO 3166-1 alpha-2), e.g. TH or US.",
+            "type": "string"
+          },
+          "name": {
+            "description": "The store name.",
+            "type": "string"
+          },
+          "organizationId": {
+            "description": "The partner organization, from partner_organizations.",
+            "type": "string"
+          },
+          "sampleSet": {
+            "description": "A sample set id from partner_development_stores (sampleSets), e.g. beauty. Left out: an empty store.",
+            "type": "string"
+          },
+          "subdomain": {
+            "description": "The store address: <subdomain>.<the storefront domain>.",
+            "type": "string"
+          }
+        },
+        "required": [
+          "organizationId",
+          "name",
+          "subdomain",
+          "country"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "title": "Create a development store",
+        "destructiveHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "partner_theme_install",
+      "title": "Install a version on a development store",
+      "description": "Builds a theme version in the sandbox, runs every check and installs it on a development store as a draft. You approve it first.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "confirmationToken": {
+            "description": "Leave out on the first call: it changes nothing and answers what will change with a confirmationToken. Show that to the partner; only after they approve, call again with the token (alone, or with the same arguments).",
+            "type": "string"
+          },
+          "organizationId": {
+            "description": "The partner organization, from partner_organizations.",
+            "type": "string"
+          },
+          "storeId": {
+            "description": "A development store from partner_development_stores (installable).",
+            "type": "string"
+          },
+          "versionId": {
+            "description": "The version to install.",
+            "type": "string"
+          }
+        },
+        "required": [
+          "organizationId",
+          "versionId",
+          "storeId"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "title": "Install a version on a development store",
+        "destructiveHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "partner_theme_submit",
+      "title": "Submit a version for review",
+      "description": "Sends a theme version whose 15 checks all passed to Tanqory review, with the listing as it is now. You approve it first.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "confirmationToken": {
+            "description": "Leave out on the first call: it changes nothing and answers what will change with a confirmationToken. Show that to the partner; only after they approve, call again with the token (alone, or with the same arguments).",
+            "type": "string"
+          },
+          "organizationId": {
+            "description": "The partner organization, from partner_organizations.",
+            "type": "string"
+          },
+          "versionId": {
+            "description": "A version whose checks all passed (status CHECKS_PASSED).",
+            "type": "string"
+          }
+        },
+        "required": [
+          "organizationId",
+          "versionId"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "title": "Submit a version for review",
+        "destructiveHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "partner_theme_withdraw",
+      "title": "Withdraw a submission",
+      "description": "Takes a submitted theme version back from review; it can be submitted again. You approve it first.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "confirmationToken": {
+            "description": "Leave out on the first call: it changes nothing and answers what will change with a confirmationToken. Show that to the partner; only after they approve, call again with the token (alone, or with the same arguments).",
+            "type": "string"
+          },
+          "organizationId": {
+            "description": "The partner organization, from partner_organizations.",
+            "type": "string"
+          },
+          "submissionId": {
+            "description": "The submission, from partner_theme_list (latestSubmission.id).",
+            "type": "string"
+          }
+        },
+        "required": [
+          "organizationId",
+          "submissionId"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "title": "Withdraw a submission",
+        "destructiveHint": true,
+        "openWorldHint": false
+      }
+    }
+  ]
 }
