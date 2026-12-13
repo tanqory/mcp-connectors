@@ -1,5 +1,7 @@
 # Tanqory MCP connectors
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-tanqory-mcp-connectors-11c06690/badge.svg)](https://www.tensorblock.co/mcp/servers/github-tanqory-mcp-connectors-11c06690)
+
 Public connection manifests for Tanqory's hosted MCP servers. The hosted service requires OAuth; these files contain no credentials and do not authorize access by themselves.
 
 | Server | Streamable HTTP endpoint | Use |
