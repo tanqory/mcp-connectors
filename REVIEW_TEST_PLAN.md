@@ -1,6 +1,6 @@
 # Tanqory MCP reviewer test plan
 
-Status: proposed evaluation cases. Authenticated runs and synthetic fixtures have not yet been completed for this submission. This document is a test specification, not a passing test report.
+Status: evaluation specification. Bounded authenticated client runs with an existing synthetic Example fixture are recorded in the [qualification report](README.md#qualification-status-13-december-2026). The additional fixtures, roles and cases below remain pending unless a row explicitly states otherwise; this specification is not an all-client or all-tool passing report.
 
 Use an isolated reviewer store with synthetic records. Do not use live customer data, authorize a production merchant store, make payments, or invoke billable generation for these checks. Arrange access through Tanqory's submission contact and the provider's secure review channel. Never put tokens or reviewer credentials in a public issue or repository.
 
