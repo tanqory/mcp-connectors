@@ -9,7 +9,10 @@
           "read_products",
           "read_inventory",
           "read_themes"
-        ]
+        ],
+        "authorizationUrl": "https://api.tanqory.com/v1/oauth/authorize",
+        "tokenUrl": "https://api.tanqory.com/v1/oauth/token",
+        "registrationUrl": "https://api.tanqory.com/v1/oauth/register"
       }
     },
     "tanqory-partners": {
@@ -19,7 +22,10 @@
         "enabled": true,
         "scopes": [
           "partners"
-        ]
+        ],
+        "authorizationUrl": "https://api.tanqory.com/v1/oauth/authorize",
+        "tokenUrl": "https://api.tanqory.com/v1/oauth/token",
+        "registrationUrl": "https://api.tanqory.com/v1/oauth/register"
       }
     }
   }
