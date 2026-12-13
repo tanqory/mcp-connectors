@@ -1,0 +1,13 @@
+{
+  "identifier": "tanqory-mcp-partners",
+  "name": "Tanqory Partners",
+  "version": "1.0.1",
+  "author": "Tanqory",
+  "authorUrl": "https://tanqory.com",
+  "description": "Connect to Tanqory partner organizations, development stores, theme versions, validation checks and theme submission workflows through a separate OAuth connection. Access follows the signed-in member's organization roles. Creating development stores, installing themes and submitting or withdrawing versions require Tanqory confirmation.",
+  "homepage": "https://docs.tanqory.com/connectors/tools/",
+  "cloudEndpoint": "https://mcp.tanqory.com/partners",
+  "icon": "https://raw.githubusercontent.com/tanqory/mcp-connectors/cdfb5494a4c673d6215d4054a69f328d622307e0/plugins/tanqory-partners/assets/composer-icon.png",
+  "tags": ["partner-tools", "theme-development", "development-stores", "oauth", "remote-mcp"],
+  "category": "developer"
+}
