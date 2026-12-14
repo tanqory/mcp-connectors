@@ -37,6 +37,7 @@ These pages list Tanqory connectors. A directory can show a listing before it te
 | mcp.tc | [Store](https://mcp.tc/i/tanqory) | — |
 | MCP Harbor | [Store](https://mcpharbor.app/tools/registry-com-tanqory-mcp-store/) | [Partners](https://mcpharbor.app/tools/registry-com-tanqory-mcp-partners/) |
 | MCP Marketing | [Store](https://mcpmarketing.ai/servers/tanqory-store-mcp) | — |
+| MCP Servers Atlas | [Store](https://mcpserversatlas.com/mcp-server/tanqory-store-mcp) | [Partners](https://mcpserversatlas.com/mcp-server/tanqory-partners-mcp) |
 | MCP Toplist | [Store](https://mcptoplist.com/server/com.tanqory.mcp%2Fstore) | [Partners](https://mcptoplist.com/server/com.tanqory.mcp%2Fpartners) |
 | MCPBundles | [Store](https://www.mcpbundles.com/skills/tanqory-mcp-d391e0f13e) | [Partners](https://www.mcpbundles.com/skills/tanqory-mcp-33aaf3059c) |
 | MCPServers.org | [Store](https://mcpservers.org/servers/docs-tanqory-com-connectors) | [Partners](https://mcpservers.org/servers/github-com-tanqory-mcp-connectors-tree-main-plugins-tanqory-partners) |
@@ -44,5 +45,7 @@ These pages list Tanqory connectors. A directory can show a listing before it te
 | ProtocolProbe | [Store](https://protocolprobe.com/mcp/servers/com.tanqory.mcp/store) | [Partners](https://protocolprobe.com/mcp/servers/com.tanqory.mcp/partners) |
 | PublicMCPs | [Store](https://publicmcps.com/servers/tanqory-store) | [Partners](https://publicmcps.com/servers/tanqory-partners) |
 | Stork.AI | [Store](https://www.stork.ai/mcp/tanqory-store) | [Partners](https://www.stork.ai/mcp/tanqory-partners) |
+
+For the combined Store and Partners package, see [Tanqory MCP on HOL](https://hol.org/registry/plugins/tanqory%2Fmcp-connectors). Check that the publisher is `tanqory` and the repository is `tanqory/mcp-connectors` before installing.
 
 Links checked on 14 December 2026. A dash means we could not verify a searchable entry for that service.
