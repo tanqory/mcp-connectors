@@ -8,4 +8,4 @@ Documentation: https://docs.tanqory.com/connectors/
 
 OAuth sign-in is required. Installing the configuration does not authorize access to an account. Review the store, permissions and actions before approving them.
 
-Package version 1.0.0 describes these connection files, not a new hosted server release. Directory acceptance and authenticated runtime compatibility must be verified separately.
+The [package version](plugin.json) tracks these connection files. Tanqory updates the hosted MCP server separately. Directory acceptance and authenticated runtime compatibility must be verified separately.
