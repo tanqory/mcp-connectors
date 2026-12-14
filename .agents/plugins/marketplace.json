@@ -1,0 +1,17 @@
+{
+  "name": "tanqory",
+  "plugins": [
+    {
+      "name": "tanqory-store",
+      "source": { "source": "local", "path": "./plugins/tanqory-store" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    },
+    {
+      "name": "tanqory-partners",
+      "source": { "source": "local", "path": "./plugins/tanqory-partners" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}
