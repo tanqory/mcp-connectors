@@ -6,7 +6,7 @@ Choose **Store** to work with one shop or **Partners** to work with development 
 
 | Client | Where to start |
 | --- | --- |
-| Claude | Open [Tanqory Store](https://claude.ai/directory/tanqory-store) from TANQORY PTE. LTD. For Partners, use the custom connector URL below. |
+| Claude | Open [Tanqory Store](https://claude.ai/directory/tanqory-store) from TANQORY PTE. LTD. For Partners, use the [custom connector setup](README.md#set-up-the-tanqory-partners-mcp-server). |
 | Codex CLI | [Configure either connector](CODEX.md) with a single read tool per connection. |
 | Cursor | Add [Store](https://cursor.com/install-mcp?name=tanqory-store&config=eyJ1cmwiOiJodHRwczovL21jcC50YW5xb3J5LmNvbSJ9) or [Partners](https://cursor.com/install-mcp?name=tanqory-partners&config=eyJ1cmwiOiJodHRwczovL21jcC50YW5xb3J5LmNvbS9wYXJ0bmVycyJ9) directly. Store sign-in is currently blocked in Cursor CLI. Review the server URL and requested access before connecting. |
 | Gemini CLI | Search the [extension directory](https://geminicli.com/extensions/) for `tanqory`. The `@tanqory/mcp-connectors` extension contains both servers. |
@@ -25,12 +25,13 @@ These pages list Tanqory connectors. A directory can show a listing before it te
 | --- | --- | --- |
 | Official MCP Registry (JSON) | [Store](https://registry.modelcontextprotocol.io/v0.1/servers?search=com.tanqory.mcp/store&version=latest) | [Partners](https://registry.modelcontextprotocol.io/v0.1/servers?search=com.tanqory.mcp/partners&version=latest) |
 | AgentCaliper | [Store](https://agentcaliper.com/registry/com.tanqory.mcp/store) | [Partners](https://agentcaliper.com/registry/com.tanqory.mcp/partners) |
+| AI Models Info | [Store](https://ai.tn/mcp/com-tanqory-mcp--store) | [Partners](https://ai.tn/mcp/com-tanqory-mcp--partners) |
 | AllMCPs | — | [Partners](https://allmcps.com/mcp/tanqory-partners) |
 | cosmic-mcp | [Store](https://cosmic-mcp.app/servers/com-tanqory-mcp-store) | [Partners](https://cosmic-mcp.app/servers/com-tanqory-mcp-partners) |
 | Glama | [Store](https://glama.ai/mcp/connectors/com.tanqory.mcp/store) | [Partners](https://glama.ai/mcp/connectors/com.tanqory.mcp/partners) |
 | HOL Registry | [Store](https://hol.org/registry/plugins/com.tanqory.mcp%2Fstore) | [Partners](https://hol.org/registry/plugins/com.tanqory.mcp%2Fpartners) |
 | LobeHub | [Store](https://lobehub.com/mcp/tanqory-mcp-store) | [Partners](https://lobehub.com/mcp/tanqory-mcp-partners) |
-| MCP Channel | — | [Partners](https://www.mcpchannel.ai/discover/tanqory-partners) |
+| MCP Channel | [Store](https://www.mcpchannel.ai/discover/tanqory-store) | [Partners](https://www.mcpchannel.ai/discover/tanqory-partners) |
 | mcp.tc | [Store](https://mcp.tc/i/tanqory) | — |
 | MCP Harbor | [Store](https://mcpharbor.app/tools/registry-com-tanqory-mcp-store/) | [Partners](https://mcpharbor.app/tools/registry-com-tanqory-mcp-partners/) |
 | MCP Toplist | [Store](https://mcptoplist.com/server/com.tanqory.mcp%2Fstore) | [Partners](https://mcptoplist.com/server/com.tanqory.mcp%2Fpartners) |
