@@ -1,5 +1,6 @@
 {
   "name": "tanqory",
+  "description": "Connect Claude Code to one Tanqory store or a partner organization with separate OAuth permissions.",
   "owner": {
     "name": "Tanqory"
   },
