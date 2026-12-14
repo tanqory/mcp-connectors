@@ -1,6 +1,22 @@
-# Tanqory MCP connectors
+# Tanqory Store and Partners MCP servers
 
-Connect an MCP client to a Tanqory store or partner organization. Choose one endpoint below, then sign in with OAuth. Configuration files contain no credentials and grant no access by themselves.
+**Tanqory Store** is a remote MCP server for managing products, orders and themes in one store. **Tanqory Partners** is a separate MCP server for development stores and theme reviews. Tanqory hosts both Model Context Protocol (MCP) servers. This repository provides client configurations and plugins. The server implementation runs on Tanqory’s infrastructure.
+
+## Set up the Tanqory Store MCP server
+
+1. In an MCP client that supports Streamable HTTP and OAuth 2.1, add a remote server named `tanqory-store` with the URL `https://mcp.tanqory.com`. No local server installation is required.
+2. Connect and sign in to Tanqory. Select one store, review the requested permissions and approve the connection.
+3. To check the connection, use `get_shop` with the `read_products` scope and confirm the store name.
+
+In Claude Code, run this command for step 1, then open `/mcp` to authenticate.
+
+```sh
+claude mcp add --transport http tanqory-store https://mcp.tanqory.com
+```
+
+## Choose a server
+
+Use the Store URL above for one store at a time. For multiple stores, add a separate connection for each handle. For Partners, add `tanqory-partners` with the Partners URL and sign in with your partner account.
 
 | Server | Streamable HTTP endpoint | Use |
 | --- | --- | --- |
@@ -26,7 +42,7 @@ In Claude, check that **TANQORY PTE. LTD.** is the publisher and review the perm
 ## Client setup
 
 - ChatGPT, Perplexity and Mistral support custom connections on eligible plans. Add the URL for the service you need, complete OAuth and check the requested permissions.
-- Claude Code: `claude mcp add --transport http tanqory-store https://mcp.tanqory.com`.
+- Claude Code: follow the [Store setup steps](#set-up-the-tanqory-store-mcp-server) or use the [configuration for both servers](clients/claude-code.mcp.json).
 - **VS Code (editor-managed)** — Open [Tanqory Store](https://vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522tanqory-store%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fmcp.tanqory.com%2522%257D) or [Tanqory Partners](https://vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522tanqory-partners%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fmcp.tanqory.com%252Fpartners%2522%257D) to review the server before installing. For manual setup, use the [VS Code configuration](clients/vscode.mcp.json). Check the requested permissions when you sign in with Tanqory.
 - **GitHub Copilot (native)** — Merge the server you need from the [Copilot configuration](clients/copilot.mcp-config.json) into `~/.copilot/mcp-config.json` or a trusted workspace’s `.mcp.json`. The template exposes all tools allowed by your grant.
 - **Codex CLI** — Follow the [Codex setup guide](CODEX.md). The starter configuration limits available tools to reading shop details or listing partner organizations. Check the requested OAuth permissions separately.
