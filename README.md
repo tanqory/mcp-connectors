@@ -1,28 +1,38 @@
 # Tanqory MCP connectors
 
-Public connection manifests for Tanqory's hosted MCP servers. The hosted service requires OAuth; these files contain no credentials and do not authorize access by themselves.
+Connect an MCP client to a Tanqory store or partner organization. Choose one endpoint below, then sign in with OAuth. Configuration files contain no credentials and grant no access by themselves.
 
 | Server | Streamable HTTP endpoint | Use |
 | --- | --- | --- |
 | Store | https://mcp.tanqory.com | Select one store during OAuth |
-| Store by handle | https://mcp.tanqory.com/stores/<handle> | One named connection per store |
+| Store by handle | `https://mcp.tanqory.com/stores/<handle>` | One named connection per store |
 | Partners | https://mcp.tanqory.com/partners | Partner account, scope `partners` |
 
 Read [connection instructions](https://docs.tanqory.com/connectors/) and the [tool catalog](https://docs.tanqory.com/connectors/tools/). The selected store and approved scopes limit each connection. Read-only users receive read access. State-changing operations have Tanqory's confirmation flow; inspect and approve the actual action before it runs. Some tools, such as model-backed generation, may incur charges under your Tanqory plan.
 
+## Find a connector
+
+| Directory | Store | Partners |
+| --- | --- | --- |
+| Glama | [Store](https://glama.ai/mcp/connectors/com.tanqory.mcp/store) | [Partners](https://glama.ai/mcp/connectors/com.tanqory.mcp/partners) |
+| LobeHub | [Store](https://lobehub.com/mcp/tanqory-mcp-store) | [Partners](https://lobehub.com/mcp/tanqory-mcp-partners) |
+| MCP Harbor | [Store](https://mcpharbor.app/tools/registry-com-tanqory-mcp-store/) | [Partners](https://mcpharbor.app/tools/registry-com-tanqory-mcp-partners/) |
+
+In Claude, look for **Tanqory Store** by **TANQORY PTE. LTD.** in the Directory. If the listing is not yet visible in your workspace, add the Store URL above as a custom connector where your plan permits it. For Partners, use the separate Partners URL.
+
 ## Client setup
 
-- Claude / ChatGPT / Perplexity / Mistral: add the server as a custom remote MCP connector and complete OAuth. Choose one store per connection. An account or plan that supports custom connectors is required on the client.
+- ChatGPT, Perplexity and Mistral support custom connections on eligible plans. Add the URL for the service you need, complete OAuth and check the requested permissions.
 - Claude Code: `claude mcp add --transport http tanqory-store https://mcp.tanqory.com`.
 - VS Code / GitHub Copilot: use `clients/copilot.mcp-config.json` with the native Copilot configuration (`~/.copilot/mcp-config.json` or workspace `.mcp.json`). The older `clients/vscode.mcp.json` is retained for editor-managed Local connections; it is not the native Copilot format.
 - Cursor / other MCP clients: see `clients/cursor.mcp.json` and the client's remote MCP configuration instructions.
 - Gemini CLI: this repository provides a root `gemini-extension.json` manifest. Install from this repository after reviewing its contents, then authenticate each MCP server.
 - Google Antigravity: merge `clients/antigravity.mcp_config.json` into the MCP configuration opened from Customizations. The Store plugin also has an Antigravity manifest and `mcp_config.json` in `plugins/tanqory-store`.
-- Devin CLI / Devin Local: merge `clients/devin.mcp_config.json` into `.devin/mcp_config.json` or the user configuration, then run `devin mcp login tanqory-store`. Legacy Windsurf uses its own configuration destination; follow its installed version's instructions.
+- Devin CLI / Devin Local: follow [Devin setup](DEVIN.md) and copy only the required entry from `clients/devin.mcp_config.json`. Check the actual consent screen. Devin CLI 3000.17.16 requested additional permissions in a Store test. Cancel if the request exceeds the access you intend to grant.
 - OpenCode V2: see the [OpenCode setup and bounded native qualification](OPENCODE.md). Merge `clients/opencode.json` into `opencode.json` or `opencode.jsonc`; server names live under `mcp.servers`. Official2.5.1 completed approved Example OAuth and one native `get_shop` read using a local deterministic model fixture. Partners and other tools remain unqualified.
 - AWS Kiro: see [Kiro setup](KIRO.md) and `clients/kiro.mcp.json`. The starter configuration requests product, inventory and theme reads; it does not enable automatic tool approval.
 - Zed: merge `clients/zed.settings.json` into the settings opened by `zed: open settings file`, or use AI → MCP Servers → Add Remote Server. Zed uses `context_servers` and starts OAuth when no Authorization header is supplied. Review the requested scopes; authenticated Tanqory calls in Zed are not yet qualified. The official registry is the preferred distribution route as Zed plans to deprecate MCP server extensions.
-- Cline CLI: merge `clients/cline.mcp.json` into the configuration opened by Cline, then use `cline mcp` → Authorize OAuth. Official CLI 3.0.76 completed OAuth and two bounded read tests in Example; see qualification below. The IDE extension remains unqualified. Keep `autoApprove` empty.
+- For Cline CLI, merge the server you need from [the Cline configuration](clients/cline.mcp.json), then run `cline mcp` and select **Authorize OAuth**. Keep `autoApprove` empty. For Partners, you can instead run `cline mcp install tanqory-partners --transport http https://mcp.tanqory.com/partners`.
 - Qwen Code: use the [Qwen setup guide](QWEN.md). Merge `clients/qwen.settings.json` into the project `.qwen/settings.json` or the settings file opened by Qwen. HTTP uses `httpUrl`; OAuth is enabled with explicit starter read scopes, and `trust` remains false. Authenticate from `/mcp` and review the selected store and scopes. The public extension can also be installed through the native extension installer.
 - goose: follow [Goose setup](GOOSE.md) before enabling `clients/goose.config.yaml`. In Goose1.63.0, explicit narrow scopes require a dedicated public `client_id`; the template stays disabled until configured. Official native OAuth and one Example `get_shop` read passed with a local deterministic model fixture. Partners and other tools remain unqualified; no client secret or bearer token is bundled.
 - Replit Agent: use the [Tanqory install links and setup](REPLIT.md), or add a custom personal MCP server from Integrations. Replit guides you through OAuth; authenticated Replit runtime remains unqualified.
@@ -37,25 +47,48 @@ Configuration syntax and protocol compatibility are separate from authenticated 
 
 Current configuration references: [Copilot](https://code.visualstudio.com/docs/agents/reference/mcp-configuration), [Antigravity](https://antigravity.google/docs/mcp/), [Devin](https://docs.devin.ai/cli/extensibility/mcp/configuration), [OpenCode](https://opencode.ai/docs/mcp-servers/), [Zed](https://zed.dev/docs/ai/mcp), [Zed registry transition](https://zed.dev/docs/extensions/mcp-extensions), [Cline](https://docs.cline.bot/mcp/mcp-overview), [Qwen Code](https://github.com/QwenLM/qwen-code/blob/main/docs/users/features/mcp.md), and [goose](https://github.com/aaif-goose/goose/blob/main/documentation/docs/getting-started/using-extensions.md).
 
+## Continue
+
+Create `.continue/mcpServers/tanqory.yaml` in your workspace. Keep only the server entries you need. Store and Partners require separate OAuth connections. Review the requested permissions before approving each connection.
+
+```yaml
+name: Tanqory
+version: 1.0.1
+schema: v1
+mcpServers:
+  - name: Tanqory Store
+    type: streamable-http
+    url: https://mcp.tanqory.com
+  - name: Tanqory Partners
+    type: streamable-http
+    url: https://mcp.tanqory.com/partners
+```
+
+This example follows [Continue’s MCP configuration guide](https://docs.continue.dev/customize/deep-dives/mcp). We validated the YAML and endpoint URLs. OAuth and tool execution in Continue remain untested.
+
 ## Publisher and support
 
 Tanqory Inc. is the global contracting entity. Its parent is TANQORY PTE. LTD. See [company governance](https://tanqory.com/investors/governance).
 
 [Privacy](https://tanqory.com/legal/privacy) · [Terms](https://tanqory.com/legal/terms) · [Support](https://tanqory.com/contact) · [Status](https://status.tanqory.com)
 
-## Qualification status (13 December 2026)
+## Connection checks and listing status (14 December 2026)
 
-In Claude web, store-scoped OAuth discovery returned68tools,4prompts and10resources. An isolated synthetic DRAFT product was created only after its preview was approved, and the actual server read-back confirmed its persisted DRAFT state. Store identity, populated product search, product details, no-match search and collection listing were exercised. These checks do not establish all-tool coverage or compatibility in other clients. The publisher application has been received by Cursor; review and publication are pending.
+In Claude web, store-scoped OAuth discovery returned 68 tools, 4 prompts and 10 resources. An isolated synthetic DRAFT product was created only after its preview was approved, and the actual server read-back confirmed its persisted DRAFT state. Store identity, populated product search, product details, no-match search and collection listing were exercised. These checks do not establish all-tool coverage or compatibility in other clients. The publisher application has been received by Cursor; review and publication are pending.
 
 Additional read-only Claude checks exercised stock levels, location listing, a missing product, theme listing, content listing, online-store status and selling-readiness checks. Expanded server responses confirmed zero stock for the synthetic fixture, a null missing-product result and six themes separated into live/draft roles. No additional records were created or published.
 
-The Official MCP Registry lists `com.tanqory.mcp/store` and `com.tanqory.mcp/partners` version1.0.1 as active, with the original Tanqory icon. DNS verification uses `mcp.tanqory.com`; the registry contains public connection metadata. This is separate from provider directory approval and does not certify all tools or clients. Gemini CLI's manifest is indexed by GitHub Code Search; gallery appearance is still pending. Official Gemini CLI 0.73.0 installed the unchanged extension 1.0.1, completed native OAuth in the approved Example test store and loaded 68 tools, four prompts and ten resources. Its native `get_shop` execution returned Example / THB / Asia/Bangkok. A deterministic loopback model seam selected that exact read; the CLI MCP executor and hosted response were real. This is bounded transport/execution qualification, not live Gemini model or all-tool coverage. Gemini CLI Partners qualification remains pending.
+The Official MCP Registry lists `com.tanqory.mcp/store` and `com.tanqory.mcp/partners` version 1.0.1 as active, with the original Tanqory icon. DNS verification uses `mcp.tanqory.com`; the registry contains public connection metadata. This is separate from provider directory approval and does not certify all tools or clients. Gemini CLI's manifest is indexed by GitHub Code Search; gallery appearance is still pending. Official Gemini CLI 0.73.0 installed the unchanged extension 1.0.1, completed native OAuth in the approved Example test store and loaded 68 tools, four prompts and ten resources. Its native `get_shop` execution returned Example / THB / Asia/Bangkok. A deterministic loopback model seam selected that exact read; the CLI MCP executor and hosted response were real. This is bounded transport/execution qualification, not live Gemini model or all-tool coverage. Gemini CLI Partners qualification remains pending.
 
 The Antigravity Marketplace interest application was submitted and its receipt confirmed. The package passes the official `agy plugin validate` check with zero errors; only documented warnings for files belonging to other clients remain. Antigravity review and authenticated runtime qualification are pending.
 
-Official Cline CLI 3.0.76 completed the exact HTTP installation command and browser OAuth in an isolated configuration, discovered 68 Tanqory tools, and successfully called `get_shop` and a title-filtered `search_products` with `first: 1` against the existing Example fixture. Automatic approval remained disabled and each read was approved. A deterministic model fixture on loopback selected the exact calls; the Cline MCP executor and hosted responses were real. This tests transport and execution, not model reasoning or all-tool coverage. The [Cline catalog PR](https://github.com/cline/marketplace/pull/697) is open for review; its verified flag remains false.
+On 12 December 2026, Cline CLI 3.0.76 installed Store and completed OAuth in an isolated profile. It discovered 68 tools and ran two approved reads on the synthetic Example store, `get_shop` and `search_products` with a title filter and `first: 1`. A deterministic local fixture selected the calls. Automatic approval was off.
 
-The [Tanqory Store](https://www.mcpbundles.com/skills/tanqory-mcp-d391e0f13e) and [Tanqory Partners](https://www.mcpbundles.com/skills/tanqory-mcp-33aaf3059c) directory pages on MCPBundles are public with verified maintainer ownership and OAuth required. Public tool inventories remain gated by sign-in; no upstream merchant or partner credential was supplied for publication. LobeHub now publishes the claimed [Tanqory Store](https://lobehub.com/mcp/tanqory-mcp-store) metadata version1.0.2 and [Tanqory Partners](https://lobehub.com/mcp/tanqory-mcp-partners) version1.0.1. Owner read-back and both public pages were checked on13December2026. Both pages currently have a GradeF metadata score; authenticated LobeHub runtime and complete tool/install metadata remain unqualified. Metadata versions describe listing files, not a new hosted service release.
+On 14 December 2026, Cline CLI 3.0.76 installed Partners in a separate profile with no warnings. We have not tested Partners sign-in or tool calls in Cline, or either connector in the IDE extension. Both marketplace submissions await review ([Store #697](https://github.com/cline/marketplace/pull/697), [Partners #715](https://github.com/cline/marketplace/pull/715)).
+
+MCPBundles lists [Store](https://www.mcpbundles.com/skills/tanqory-mcp-d391e0f13e) and [Partners](https://www.mcpbundles.com/skills/tanqory-mcp-33aaf3059c) with verified maintainer ownership. Both require OAuth.
+
+On 14 December 2026, LobeHub showed 62 tools for Store (listing 1.0.2) and nine for Partners (listing 1.0.1). Both listings showed B / Good. The Store inventory is a snapshot of a profile with product, inventory and theme read permissions. Actual access varies by role and scope. These checks cover directory metadata only.
 
 The official Linux Docker MCP Gateway completed OAuth and bounded read checks for both servers on 12 December at 14:02 UTC. Store discovery returned 27 Tanqory tools for three read scopes; store identity and the existing DRAFT product were read successfully, and ungranted order tools were absent. Partners discovery returned nine tools and its organization read succeeded. The [Docker catalog PR](https://github.com/docker/mcp-registry/pull/8708) is ready for review. Earlier runs observed transient backend failures; the current pass does not establish all-tool coverage or uptime certification.
 
