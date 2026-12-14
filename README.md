@@ -12,6 +12,8 @@ Read [connection instructions](https://docs.tanqory.com/connectors/) and the [to
 
 ## Find a connector
 
+[Find Tanqory in more directories](DIRECTORIES.md) for direct links to Store and Partners, including the Official MCP Registry, Gemini CLI and Stork.
+
 | Directory | Store | Partners |
 | --- | --- | --- |
 | Claude Directory | [Tanqory Store](https://claude.ai/directory/tanqory-store) | Use the Partners URL above as a custom connector |
@@ -51,22 +53,12 @@ Current configuration references: [Copilot](https://code.visualstudio.com/docs/a
 
 ## Continue
 
-Create `.continue/mcpServers/tanqory.yaml` in your workspace. Keep only the server entries you need. Store and Partners require separate OAuth connections. Review the requested permissions before approving each connection.
+In your workspace, create the folder `.continue/mcpServers/`. Copy one or both of these files into it, keeping each server in its own file.
 
-```yaml
-name: Tanqory
-version: 1.0.1
-schema: v1
-mcpServers:
-  - name: Tanqory Store
-    type: streamable-http
-    url: https://mcp.tanqory.com
-  - name: Tanqory Partners
-    type: streamable-http
-    url: https://mcp.tanqory.com/partners
-```
+- [tanqory-store.yaml](clients/continue/.continue/mcpServers/tanqory-store.yaml) for one store selected during sign-in.
+- [tanqory-partners.yaml](clients/continue/.continue/mcpServers/tanqory-partners.yaml) for partner organizations and theme review.
 
-This example follows [Continue’s MCP configuration guide](https://docs.continue.dev/customize/deep-dives/mcp). We validated the YAML and endpoint URLs. OAuth and tool execution in Continue remain untested.
+Use Agent mode and review each OAuth request separately. See [Continue’s MCP configuration guide](https://docs.continue.dev/customize/deep-dives/mcp). Both files passed the standalone block schema in `@continuedev/config-yaml` 1.42.0. OAuth and tool calls in Continue remain untested.
 
 ## Publisher and support
 
@@ -80,7 +72,7 @@ In Claude web, store-scoped OAuth discovery returned 68 tools, 4 prompts and 10 
 
 Additional read-only Claude checks exercised stock levels, location listing, a missing product, theme listing, content listing, online-store status and selling-readiness checks. Expanded server responses confirmed zero stock for the synthetic fixture, a null missing-product result and six themes separated into live/draft roles. No additional records were created or published.
 
-The Official MCP Registry lists `com.tanqory.mcp/store` and `com.tanqory.mcp/partners` version 1.0.1 as active, with the original Tanqory icon. DNS verification uses `mcp.tanqory.com`; the registry contains public connection metadata. This is separate from provider directory approval and does not certify all tools or clients. Gemini CLI's manifest is indexed by GitHub Code Search; gallery appearance is still pending. Official Gemini CLI 0.73.0 installed the unchanged extension 1.0.1, completed native OAuth in the approved Example test store and loaded 68 tools, four prompts and ten resources. Its native `get_shop` execution returned Example / THB / Asia/Bangkok. A deterministic loopback model seam selected that exact read; the CLI MCP executor and hosted response were real. This is bounded transport/execution qualification, not live Gemini model or all-tool coverage. Gemini CLI Partners qualification remains pending.
+The Official MCP Registry lists `com.tanqory.mcp/store` and `com.tanqory.mcp/partners` version 1.0.1 as active, with the original Tanqory icon. DNS verification uses `mcp.tanqory.com`; the registry contains public connection metadata. This is separate from provider directory approval and does not certify all tools or clients. Search the [Gemini CLI extension directory](https://geminicli.com/extensions/) for `tanqory` to find the extension containing both servers. Official Gemini CLI 0.73.0 installed the unchanged extension 1.0.1, completed native OAuth in the approved Example test store and loaded 68 tools, four prompts and ten resources. Its native `get_shop` execution returned Example / THB / Asia/Bangkok. A deterministic loopback model seam selected that exact read; the CLI MCP executor and hosted response were real. This is bounded transport/execution qualification, not live Gemini model or all-tool coverage. Gemini CLI Partners qualification remains pending.
 
 The Antigravity Marketplace interest application was submitted and its receipt confirmed. The package passes the official `agy plugin validate` check with zero errors; only documented warnings for files belonging to other clients remain. Antigravity review and authenticated runtime qualification are pending.
 

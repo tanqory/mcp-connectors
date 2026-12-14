@@ -31,10 +31,16 @@ Use Ask permissions mode while testing. A successful first read is a useful conn
 
 Official Qwen Code 0.29.10 installed the public repository at commit `ba656b1b09cddfa8be04af89b608a44a7f4d4114` in an isolated configuration. Its native extension list reported Tanqory enabled with both MCP endpoint names. The native MCP manager reached the Tanqory OAuth consent page for the Example test store using DCR and S256.
 
-On13December2026, the owner approved Qwen Code MCP Client for the synthetic Example store with `read_products`, `read_inventory` and `read_themes`. The official0.29.10 client completed OAuth/DCR/S256, discovered the allowlisted `get_shop` tool plus four prompts and ten resources, and executed one approved `get_shop` read through its native `tool_search`/`tool_call` dispatcher. The hosted server returned Example, THB and Asia/Bangkok. No write or new-store operation was invoked.
+On 13 December 2026, the owner approved Qwen Code MCP Client for the synthetic Example store with `read_products`, `read_inventory` and `read_themes`. The official 0.29.10 client completed OAuth/DCR/S256, discovered the allowlisted `get_shop` tool plus four prompts and ten resources, and executed one approved `get_shop` read through its native `tool_search`/`tool_call` dispatcher. The hosted server returned Example, THB and Asia/Bangkok. No write or new-store operation was invoked.
 
-The model side was a deterministic local loopback fixture selecting this exact read; the official Qwen MCP executor and hosted Tanqory response were real. This is bounded Store transport/executor qualification, not live Qwen model reasoning, every-tool compatibility, Partners execution or curated marketplace approval. The CLI and fixture exited after the test. The portable plugin display version1.0.0 and root/converted manifest version1.0.1 are separate version formats.
+A local test fixture selected the read. The official Qwen MCP executor connected to the hosted Tanqory server. This check covered the Store connection and a single tool call. The CLI and fixture exited after the test. The portable plugin display version 1.0.0 and root/converted manifest version 1.0.1 are separate version formats.
 
-The bounded test used the same explicit OAuth fields as the starter configuration and the named resource `https://mcp.tanqory.com/stores/example`, with `includeTools: ["get_shop"]`. For your own named store use its actual handle; never assume the Example grant applies to it.
+The Store test used the same explicit OAuth fields as the starter configuration and the named resource `https://mcp.tanqory.com/stores/example`, with `includeTools: ["get_shop"]`. Use the actual handle of your store and authorize it separately.
 
-References: [Qwen extensions](https://github.com/QwenLM/qwen-code-docs/blob/main/website/content/en/users/extension/introduction.md), [Qwen MCP setup](https://github.com/QwenLM/qwen-code/blob/main/docs/users/features/mcp.md).
+## Partners connection check
+
+On 14 December 2026, the MCP client bundled with Qwen Code 0.29.10 connected to `https://mcp.tanqory.com/partners` using the `partners` scope. It discovered nine tools. One read of `partner_organizations` returned the expected organizations. The test made no changes and sent no requests to a model.
+
+The `partners` scope follows your organization roles and can allow changes. Check the organizations listed on the consent screen before accepting. Limiting which tools your client can call does not reduce the OAuth permissions granted to the client.
+
+[Qwen extensions](https://github.com/QwenLM/qwen-code-docs/blob/main/website/content/en/users/extension/introduction.md), [Qwen MCP setup](https://github.com/QwenLM/qwen-code/blob/main/docs/users/features/mcp.md).
