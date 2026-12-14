@@ -81,6 +81,8 @@ Use Agent mode and review each OAuth request separately. See [Continue’s MCP c
 
 Tanqory Inc. is the global contracting entity. Its parent is TANQORY PTE. LTD. See [company governance](https://tanqory.com/investors/governance).
 
+For help with Tanqory Store or Tanqory Partners, email [support@tanqory.com](mailto:support@tanqory.com). Include the client name and the error message. Omit access tokens, passwords and customer data.
+
 [Privacy](https://tanqory.com/legal/privacy) · [Terms](https://tanqory.com/legal/terms) · [Support](https://tanqory.com/contact) · [Status](https://status.tanqory.com)
 
 ## Connection checks and listing status (14 December 2026)
