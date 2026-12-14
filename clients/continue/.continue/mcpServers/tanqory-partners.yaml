@@ -1,0 +1,7 @@
+name: Tanqory Partners
+version: 1.0.1
+schema: v1
+mcpServers:
+  - name: Tanqory Partners
+    type: streamable-http
+    url: https://mcp.tanqory.com/partners

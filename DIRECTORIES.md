@@ -1,0 +1,40 @@
+# Find Tanqory in your MCP client
+
+Choose **Store** to work with one shop or **Partners** to work with development stores and theme versions. Each uses its own OAuth connection. Review the requested access before approving. If your client requests more access than you want to give, cancel the connection.
+
+## Connect directly
+
+| Client | Where to start |
+| --- | --- |
+| Claude | Open [Tanqory Store](https://claude.ai/directory/tanqory-store) from TANQORY PTE. LTD. For Partners, use the custom connector URL below. |
+| Gemini CLI | Search the [extension directory](https://geminicli.com/extensions/) for `tanqory`. The `@tanqory/mcp-connectors` extension contains both servers. |
+| VS Code and other MCP clients | Choose the matching [client setup](README.md#client-setup) or copy one of the URLs below. |
+
+| Account | Streamable HTTP URL | First read to try |
+| --- | --- | --- |
+| Merchant | `https://mcp.tanqory.com` | Ask for the name of the connected store. |
+| Partner | `https://mcp.tanqory.com/partners` | Ask which partner organizations you can access. |
+
+## Directory listings
+
+These pages list Tanqory connectors. A directory can show a listing before it tests the connection. Both servers require OAuth. If a directory shows a URL containing `{handle}` or `<handle>`, replace the placeholder with your store handle or use the Store URL above to choose a store during sign-in. Check the URL against the table above and use the [setup guide](https://docs.tanqory.com/connectors/) if your client needs manual configuration.
+
+| Directory | Merchant | Partner |
+| --- | --- | --- |
+| Official MCP Registry (JSON) | [Store](https://registry.modelcontextprotocol.io/v0.1/servers?search=com.tanqory.mcp/store&version=latest) | [Partners](https://registry.modelcontextprotocol.io/v0.1/servers?search=com.tanqory.mcp/partners&version=latest) |
+| AgentCaliper | [Store](https://agentcaliper.com/registry/com.tanqory.mcp/store) | [Partners](https://agentcaliper.com/registry/com.tanqory.mcp/partners) |
+| AllMCPs | — | [Partners](https://allmcps.com/mcp/tanqory-partners) |
+| cosmic-mcp | [Store](https://cosmic-mcp.app/servers/com-tanqory-mcp-store) | [Partners](https://cosmic-mcp.app/servers/com-tanqory-mcp-partners) |
+| Glama | [Store](https://glama.ai/mcp/connectors/com.tanqory.mcp/store) | [Partners](https://glama.ai/mcp/connectors/com.tanqory.mcp/partners) |
+| HOL Registry | [Store](https://hol.org/registry/plugins/com.tanqory.mcp%2Fstore) | [Partners](https://hol.org/registry/plugins/com.tanqory.mcp%2Fpartners) |
+| LobeHub | [Store](https://lobehub.com/mcp/tanqory-mcp-store) | [Partners](https://lobehub.com/mcp/tanqory-mcp-partners) |
+| MCP Harbor | [Store](https://mcpharbor.app/tools/registry-com-tanqory-mcp-store/) | [Partners](https://mcpharbor.app/tools/registry-com-tanqory-mcp-partners/) |
+| MCP Toplist | [Store](https://mcptoplist.com/server/com.tanqory.mcp%2Fstore) | [Partners](https://mcptoplist.com/server/com.tanqory.mcp%2Fpartners) |
+| MCPBundles | [Store](https://www.mcpbundles.com/skills/tanqory-mcp-d391e0f13e) | [Partners](https://www.mcpbundles.com/skills/tanqory-mcp-33aaf3059c) |
+| MCPServers.org | [Store](https://mcpservers.org/servers/docs-tanqory-com-connectors) | [Partners](https://mcpservers.org/servers/github-com-tanqory-mcp-connectors-tree-main-plugins-tanqory-partners) |
+| mcptry | [Store](https://mcptry.com/servers/com.tanqory.mcp/store) | [Partners](https://mcptry.com/servers/com.tanqory.mcp/partners) |
+| ProtocolProbe | [Store](https://protocolprobe.com/mcp/servers/com.tanqory.mcp/store) | [Partners](https://protocolprobe.com/mcp/servers/com.tanqory.mcp/partners) |
+| PublicMCPs | [Store](https://publicmcps.com/servers/tanqory-store) | [Partners](https://publicmcps.com/servers/tanqory-partners) |
+| Stork.AI | [Store](https://www.stork.ai/mcp/tanqory-store) | [Partners](https://www.stork.ai/mcp/tanqory-partners) |
+
+Links checked on 14 December 2026. A dash means we could not verify a searchable entry for that service.
