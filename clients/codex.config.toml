@@ -1,0 +1,7 @@
+[mcp_servers."tanqory-store"]
+url = "https://mcp.tanqory.com"
+enabled_tools = ["get_shop"]
+
+[mcp_servers."tanqory-partners"]
+url = "https://mcp.tanqory.com/partners"
+enabled_tools = ["partner_organizations"]
