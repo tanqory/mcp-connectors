@@ -1,5 +1,43 @@
 # Tanqory in Codex CLI
 
+Choose one setup method per connector. The marketplace installs a plugin with its bundled MCP server. The manual starter below limits Codex to one tool per connector. Avoid configuring the same connector both ways.
+
+## Install from the Tanqory marketplace
+
+Add the public GitHub repository once and inspect the available plugins.
+
+```sh
+codex plugin marketplace add tanqory/mcp-connectors
+codex plugin list --marketplace tanqory --available --json
+```
+
+For one store, install **Tanqory Store**.
+
+```sh
+codex plugin add tanqory-store@tanqory
+```
+
+For development stores and theme reviews, install **Tanqory Partners**.
+
+```sh
+codex plugin add tanqory-partners@tanqory
+```
+
+Check the installed plugins and server URLs.
+
+```sh
+codex plugin list --marketplace tanqory
+codex mcp list
+```
+
+Store connects to `https://mcp.tanqory.com`. Partners connects to `https://mcp.tanqory.com/partners`. The plugins use separate OAuth connections. Review the account and requested access before approving either connection. The plugins do not apply the manual starter’s tool filters.
+
+To uninstall one plugin, use `codex plugin remove tanqory-store@tanqory` or `codex plugin remove tanqory-partners@tanqory`.
+
+Codex CLI 0.172.0 installed both version 1.0.2 plugins in a clean local profile and listed their expected URLs. This check covered installation only. See [OpenAI’s plugin packaging guide](https://developers.openai.com/plugins/build/plugins) for repository marketplace details.
+
+## Configure individual tools manually
+
 Use either connector or both. In this configuration, **Store** reads shop details and **Partners** lists the partner organizations available to the signed-in account. The starter configuration exposes one tool per connector.
 
 1. Open your Codex configuration at `~/.codex/config.toml`, or `$CODEX_HOME/config.toml` if you use a custom home. Copy the desired blocks from [clients/codex.config.toml](clients/codex.config.toml). Keep your other settings and avoid duplicate server names.
