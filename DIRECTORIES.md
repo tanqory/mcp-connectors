@@ -10,7 +10,9 @@ Choose **Store** to work with one shop or **Partners** to work with development 
 | Codex CLI | [Configure either connector](CODEX.md) with a single read tool per connection. |
 | Cursor | Add [Store](https://cursor.com/install-mcp?name=tanqory-store&config=eyJ1cmwiOiJodHRwczovL21jcC50YW5xb3J5LmNvbSJ9) or [Partners](https://cursor.com/install-mcp?name=tanqory-partners&config=eyJ1cmwiOiJodHRwczovL21jcC50YW5xb3J5LmNvbS9wYXJ0bmVycyJ9) directly. Store sign-in is currently blocked in Cursor CLI. Review the server URL and requested access before connecting. |
 | Gemini CLI | Search the [extension directory](https://geminicli.com/extensions/) for `tanqory`. The `@tanqory/mcp-connectors` extension contains both servers. |
-| VS Code and other MCP clients | Choose the matching [client setup](README.md#client-setup) or copy one of the URLs below. |
+| VS Code | If Tanqory is missing from the gallery and your organization permits local manifests, download the raw JSON for [Store](registry/store.server.json) or [Partners](registry/partners.server.json). In the Command Palette, run [MCP: Install Server from Manifest](https://code.visualstudio.com/docs/agents/reference/mcp-configuration), select one file and review the destination. If asked for a store handle, enter the part before `.mytanqory.com`. |
+| Zed | In [Settings → AI → MCP Servers](https://zed.dev/docs/ai/mcp), select **Add Remote Server** and enter the matching URL below. You can also use the [Zed settings example](clients/zed.settings.json). Choose one method per server to avoid duplicates. |
+| Other MCP clients | Choose the matching [client setup](README.md#client-setup) or copy one of the URLs below. |
 
 | Account | Streamable HTTP URL | First read to try |
 | --- | --- | --- |
@@ -34,6 +36,7 @@ These pages list Tanqory connectors. A directory can show a listing before it te
 | MCP Channel | [Store](https://www.mcpchannel.ai/discover/tanqory-store) | [Partners](https://www.mcpchannel.ai/discover/tanqory-partners) |
 | mcp.tc | [Store](https://mcp.tc/i/tanqory) | — |
 | MCP Harbor | [Store](https://mcpharbor.app/tools/registry-com-tanqory-mcp-store/) | [Partners](https://mcpharbor.app/tools/registry-com-tanqory-mcp-partners/) |
+| MCP Marketing | [Store](https://mcpmarketing.ai/servers/tanqory-store-mcp) | — |
 | MCP Toplist | [Store](https://mcptoplist.com/server/com.tanqory.mcp%2Fstore) | [Partners](https://mcptoplist.com/server/com.tanqory.mcp%2Fpartners) |
 | MCPBundles | [Store](https://www.mcpbundles.com/skills/tanqory-mcp-d391e0f13e) | [Partners](https://www.mcpbundles.com/skills/tanqory-mcp-33aaf3059c) |
 | MCPServers.org | [Store](https://mcpservers.org/servers/docs-tanqory-com-connectors) | [Partners](https://mcpservers.org/servers/github-com-tanqory-mcp-connectors-tree-main-plugins-tanqory-partners) |
