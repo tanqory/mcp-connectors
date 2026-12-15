@@ -4,6 +4,8 @@ Choose **Store** to work with one shop or **Partners** to work with development 
 
 ## Connect directly
 
+[Install a plugin](PLUGINS.md) for VS Code, Claude Code, GitHub Copilot CLI or Codex CLI, or add a [Cursor connection](PLUGINS.md#cursor). Choose one setup method per connector.
+
 | Client | Where to start |
 | --- | --- |
 | Claude | Open [Tanqory Store](https://claude.ai/directory/tanqory-store) from TANQORY PTE. LTD. For Partners, use the [custom connector setup](README.md#set-up-the-tanqory-partners-mcp-server). |

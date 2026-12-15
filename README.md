@@ -55,6 +55,8 @@ In Claude, check that **TANQORY PTE. LTD.** is the publisher and review the perm
 
 ## Client setup
 
+[Install a plugin](PLUGINS.md) for VS Code, Claude Code, GitHub Copilot CLI or Codex CLI, or add a [Cursor connection](PLUGINS.md#cursor). Choose one setup method per connector.
+
 - ChatGPT, Perplexity and Mistral support custom connections on eligible plans. Add the URL for the service you need, complete OAuth and check the requested permissions.
 - Claude Code: follow the setup steps for [Store](#set-up-the-tanqory-store-mcp-server) or [Partners](#set-up-the-tanqory-partners-mcp-server), or use the [configuration for both servers](clients/claude-code.mcp.json).
 - **VS Code (editor-managed)** — Open [Tanqory Store](https://vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522tanqory-store%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fmcp.tanqory.com%2522%257D) or [Tanqory Partners](https://vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522tanqory-partners%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fmcp.tanqory.com%252Fpartners%2522%257D) to review the server before installing. For manual setup, use the [VS Code configuration](clients/vscode.mcp.json). Check the requested permissions when you sign in with Tanqory.
