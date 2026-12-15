@@ -21,7 +21,9 @@ Choose **Store** to work with one shop or **Partners** to work with development 
 
 ## Directory listings
 
-These pages list Tanqory connectors. A directory can show a listing before it tests the connection. Both servers require OAuth. If a directory shows a URL containing `{handle}` or `<handle>`, replace the placeholder with your store handle or use the Store URL above to choose a store during sign-in. Check the URL against the table above and use the [setup guide](https://docs.tanqory.com/connectors/) if your client needs manual configuration.
+Search for `Tanqory` first. If a client asks for the exact registry name, use `com.tanqory.mcp/store` for a merchant account or `com.tanqory.mcp/partners` for a partner account. These are the names to enter in AgentCaliper.
+
+These pages list Tanqory connectors. A directory can show a listing before it tests the connection. Both servers require OAuth, even if a directory says “No auth”. Sign in through Tanqory when your client prompts you. If a directory shows a URL containing `{handle}` or `<handle>`, replace the placeholder with your store handle or use the Store URL above to choose a store during sign-in. Check the URL against the table above and use the [setup guide](https://docs.tanqory.com/connectors/) if your client needs manual configuration.
 
 | Directory | Merchant | Partner |
 | --- | --- | --- |
@@ -48,4 +50,10 @@ These pages list Tanqory connectors. A directory can show a listing before it te
 
 For the combined Store and Partners package, see [Tanqory MCP on HOL](https://hol.org/registry/plugins/tanqory%2Fmcp-connectors). Check that the publisher is `tanqory` and the repository is `tanqory/mcp-connectors` before installing.
 
-Links checked on 14 December 2026. A dash means we could not verify a searchable entry for that service.
+[TensorBlock](https://www.tensorblock.co/mcp/servers/github-tanqory-mcp-connectors-11c06690) lists both services in one profile. Use the direct setup instructions above to connect each one separately.
+
+Links checked on 15 December 2026. A dash means we could not verify a searchable entry for that service.
+
+## Get help
+
+For help with either connector, contact [Tanqory Support](mailto:support@tanqory.com). Include the client name, which connector you chose and any error message. Remove passwords, tokens and customer data before sending.
