@@ -1,0 +1,25 @@
+{
+  "name": "tanqory",
+  "owner": {
+    "name": "Tanqory",
+    "email": "support@tanqory.com"
+  },
+  "metadata": {
+    "description": "Connect GitHub Copilot to a Tanqory store or partner organization with separate OAuth permissions.",
+    "version": "1.0.2"
+  },
+  "plugins": [
+    {
+      "name": "tanqory-store",
+      "description": "Work with products, orders, customers, pages and themes in one Tanqory store with merchant-approved OAuth access.",
+      "version": "1.0.2",
+      "source": "./plugins/tanqory-store"
+    },
+    {
+      "name": "tanqory-partners",
+      "description": "Work with Tanqory partner development stores, theme versions, checks and theme submissions using OAuth.",
+      "version": "1.0.2",
+      "source": "./plugins/tanqory-partners"
+    }
+  ]
+}

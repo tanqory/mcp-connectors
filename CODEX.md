@@ -34,7 +34,7 @@ Store connects to `https://mcp.tanqory.com`. Partners connects to `https://mcp.t
 
 To uninstall one plugin, use `codex plugin remove tanqory-store@tanqory` or `codex plugin remove tanqory-partners@tanqory`.
 
-Codex CLI 0.172.0 installed both version 1.0.2 plugins in a clean local profile and listed their expected URLs. This check covered installation only. See [OpenAI’s plugin packaging guide](https://developers.openai.com/plugins/build/plugins) for repository marketplace details.
+Codex CLI 0.172.0 installed both version 1.0.2 plugins in a clean local profile and listed their expected URLs. A separate check used the unmodified Store plugin with a test shop, three read scopes and a single successful `get_shop` call. The client listed more tools than the test called. The check did not exercise writes or a live Partners connection. See [OpenAI’s plugin packaging guide](https://developers.openai.com/plugins/build/plugins) for repository marketplace details.
 
 ## Configure individual tools manually
 
@@ -58,6 +58,6 @@ codex mcp login tanqory-partners --scopes partners
 
 The `enabled_tools` list filters tools in Codex. OAuth scopes and your Tanqory role determine account access. The `partners` scope can cover multiple organizations according to your role. Keep credentials out of the configuration file.
 
-Codex CLI 0.172.0 loaded both entries locally and reported the expected HTTP endpoints and tool filters. The CLI advertises the `--scopes` option for login. Sign-in and tool execution were not tested in this check.
+Codex CLI 0.172.0 loaded both entries locally and reported the expected HTTP endpoints and tool filters. The CLI advertises the `--scopes` option for login. A separate test with a shop-specific Store URL and the three read scopes above completed sign-in and returned the expected test shop from `get_shop`.
 
 [Codex MCP configuration](https://developers.openai.com/codex/mcp/) · [Public connector documentation](https://docs.tanqory.com/connectors/)

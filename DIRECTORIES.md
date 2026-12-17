@@ -10,13 +10,15 @@ Choose **Store** to work with one shop or **Partners** to work with development 
 | --- | --- |
 | Claude | Open [Tanqory Store](https://claude.ai/directory/tanqory-store) from TANQORY PTE. LTD. Search for the full name `Tanqory Store` if a saved custom connector appears first. For Partners, use the [custom connector setup](README.md#set-up-the-tanqory-partners-mcp-server). |
 | Claude Code | [Install from the Tanqory marketplace](PLUGINS.md#claude-code) and check the server in `/mcp`. |
+| GitHub Copilot app | [Add the Tanqory catalog](PLUGINS.md#github-copilot-app) under Customize and browse for the plugin. |
+| Google Antigravity | [Install the local package](PLUGINS.md#google-antigravity) for your account. |
 | GitHub Copilot CLI | [Add the Tanqory marketplace](PLUGINS.md#github-copilot-cli) to install Store or Partners. This option works independently of a curated listing. |
 | Factory Droid | [Register a local marketplace](PLUGINS.md#factory-droid) and choose the plugin for your account. |
 | Kiro | [Install a custom Power](powers/README.md) from a local folder. |
 | Qwen Code | [Install a project extension](QWEN.md#install-a-project-extension) for the selected workspace. |
 | Codex CLI | [Configure either connector](CODEX.md) with a single read tool per connection. |
 | Cursor | Add [Store](https://cursor.com/install-mcp?name=tanqory-store&config=eyJ1cmwiOiJodHRwczovL21jcC50YW5xb3J5LmNvbSJ9) or [Partners](https://cursor.com/install-mcp?name=tanqory-partners&config=eyJ1cmwiOiJodHRwczovL21jcC50YW5xb3J5LmNvbS9wYXJ0bmVycyJ9) directly. Store sign-in is currently blocked in Cursor CLI. Review the server URL and requested access before connecting. |
-| Gemini CLI | Search the [extension directory](https://geminicli.com/extensions/) for `tanqory`. The `@tanqory/mcp-connectors` extension contains both servers. |
+| Gemini CLI | Open the [Tanqory extension](https://geminicli.com/extensions/?name=tanqorymcp-connectors) or search the directory for `tanqory`. The `@tanqory/mcp-connectors` extension contains both servers. |
 | VS Code | If Tanqory is missing from the gallery and your organization permits local manifests, download the raw JSON for [Store](registry/store.server.json) or [Partners](registry/partners.server.json). In the Command Palette, run [MCP: Install Server from Manifest](https://code.visualstudio.com/docs/agents/reference/mcp-configuration), select one file and review the destination. If asked for a store handle, enter the part before `.mytanqory.com`. |
 | Zed | In [Settings → AI → MCP Servers](https://zed.dev/docs/ai/mcp), select **Add Remote Server** and enter the matching URL below. You can also use the [Zed settings example](clients/zed.settings.json). Choose one method per server to avoid duplicates. |
 | Other MCP clients | Choose the matching [client setup](README.md#client-setup) or copy one of the URLs below. |
