@@ -26,6 +26,14 @@ In a Claude Code session on version 2.1.275 or later, run **one** of these comma
 
 To install from a terminal, add the marketplace once with `claude plugin marketplace add tanqory/mcp-connectors`. Then run `claude plugin install tanqory-store@tanqory` or `claude plugin install tanqory-partners@tanqory`. Run `claude plugin list` to check the installation. See [Claude Code plugin installation](https://code.claude.com/docs/en/plugins/install).
 
+## GitHub Copilot app
+
+1. Open **Customize** and select marketplace settings beside the marketplace list.
+2. Add the repository `tanqory/mcp-connectors` or its URL `https://github.com/tanqory/mcp-connectors`.
+3. In **Browse**, search for `tanqory-store` or `tanqory-partners`. Check the source and select **Install** for the plugin you need.
+
+This adds [Tanqory’s catalog](.github/plugin/marketplace.json) to your app. Availability depends on your client and organization policy. See [GitHub’s marketplace instructions](https://docs.github.com/en/copilot/how-tos/github-copilot-app/customize-github-copilot-app#adding-a-plugin-marketplace).
+
 ## GitHub Copilot CLI
 
 Add the Tanqory marketplace once, then browse its two plugins.
@@ -56,6 +64,15 @@ Use the marketplace name from the first column of the list. With the folder name
 - Partners — `droid plugin install tanqory-partners@mcp-connectors --scope user`
 
 Check `droid plugin list --scope user` for the enabled plugin. This verifies installation only. The plugins use the server's OAuth defaults. For explicit starter scopes, use the [Factory MCP configuration](FACTORY.md) instead. Review the requested permissions before authorizing access.
+
+## Google Antigravity
+
+Download or clone [the repository](https://github.com/tanqory/mcp-connectors). From its root, choose a command.
+
+- For one shop, run `agy plugin install ./plugins/tanqory-store`.
+- For partner organizations, run `agy plugin install ./plugins/tanqory-partners`.
+
+Run `agy plugin list --json` to check the plugin name and enabled state. In version 1.5.30 the Store server appears as `tanqory-store` and the Partners server as `api`. Review the [Antigravity plugin guide](https://antigravity.google/docs/plugins/) and the requested OAuth permissions before connecting. Local installation was tested for both packages. Authenticated reads in Antigravity have yet to be verified.
 
 ## Kiro
 

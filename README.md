@@ -55,7 +55,7 @@ In Claude, check that **TANQORY PTE. LTD.** is the publisher and review the perm
 
 ## Client setup
 
-[Install a plugin](PLUGINS.md) for VS Code, Claude Code, GitHub Copilot CLI, Codex CLI or [Factory Droid](PLUGINS.md#factory-droid). You can also use a [Qwen Code extension](QWEN.md#install-a-project-extension) or add a [Cursor connection](PLUGINS.md#cursor). Choose one setup method per connector.
+[Install a plugin](PLUGINS.md) for VS Code, Claude Code, [GitHub Copilot app](PLUGINS.md#github-copilot-app), GitHub Copilot CLI, [Google Antigravity](PLUGINS.md#google-antigravity), Codex CLI or [Factory Droid](PLUGINS.md#factory-droid). You can also use a [Qwen Code extension](QWEN.md#install-a-project-extension) or add a [Cursor connection](PLUGINS.md#cursor). Choose one setup method per connector.
 
 - ChatGPT, Perplexity and Mistral support custom connections on eligible plans. Add the URL for the service you need, complete OAuth and check the requested permissions.
 - Claude Code: follow the setup steps for [Store](#set-up-the-tanqory-store-mcp-server) or [Partners](#set-up-the-tanqory-partners-mcp-server), or use the [configuration for both servers](clients/claude-code.mcp.json).
@@ -111,7 +111,7 @@ Additional read-only Claude checks exercised stock levels, location listing, a m
 
 The Official MCP Registry lists `com.tanqory.mcp/store` and `com.tanqory.mcp/partners` version 1.0.1 as active, with the original Tanqory icon. DNS verification uses `mcp.tanqory.com`; the registry contains public connection metadata. This is separate from provider directory approval and does not certify all tools or clients.
 
-Search the [Gemini CLI extension directory](https://geminicli.com/extensions/) for `tanqory`. The extension contains both servers. Gemini CLI 0.73.0 completed two read checks with Tanqory OAuth.
+Open [Tanqory in the Gemini CLI extension directory](https://geminicli.com/extensions/?name=tanqorymcp-connectors) or search for `tanqory`. The extension contains both servers. Gemini CLI 0.73.0 completed two read checks with Tanqory OAuth.
 
 - **Store** — With extension 1.0.1, the CLI discovered 68 tools, four prompts and ten resources in the Example test store. The `get_shop` call returned the expected store identity.
 - **Partners** — In a separate CLI profile configured directly for the hosted Partners URL, we allowed only `partner_organizations`. One call returned the accessible organizations.
