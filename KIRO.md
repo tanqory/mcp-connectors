@@ -2,6 +2,10 @@
 
 Connect Kiro to Tanqory’s hosted Streamable HTTP servers with OAuth and PKCE. A Tanqory account and membership of the selected store, or the partner account for Partners, are required. No local server, API key or copied bearer token is needed.
 
+## Choose a setup method
+
+[Install the Store or Partners Power](powers/README.md) from a local copy of this repository, or use the direct connection below. Choose one method for each server to avoid duplicate tools. A Power bundles a remote MCP connection with usage instructions. Kiro CLI 3.11.1 installed and removed both Powers in a clean profile. Sign-in and tool access require separate verification.
+
 ## Add a connection
 
 Choose the connection you need, inspect its configuration in Kiro, then complete Tanqory sign-in and consent:
