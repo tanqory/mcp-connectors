@@ -1,0 +1,21 @@
+{
+  "name": "tanqory-store",
+  "version": "1.0.0",
+  "mcpServers": {
+    "tanqory-store": {
+      "httpUrl": "https://mcp.tanqory.com",
+      "trust": false,
+      "oauth": {
+        "enabled": true,
+        "scopes": [
+          "read_products",
+          "read_inventory",
+          "read_themes"
+        ],
+        "authorizationUrl": "https://api.tanqory.com/v1/oauth/authorize",
+        "tokenUrl": "https://api.tanqory.com/v1/oauth/token",
+        "registrationUrl": "https://api.tanqory.com/v1/oauth/register"
+      }
+    }
+  }
+}

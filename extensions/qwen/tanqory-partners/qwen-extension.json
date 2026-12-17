@@ -1,0 +1,19 @@
+{
+  "name": "tanqory-partners",
+  "version": "1.0.0",
+  "mcpServers": {
+    "tanqory-partners": {
+      "httpUrl": "https://mcp.tanqory.com/partners",
+      "trust": false,
+      "oauth": {
+        "enabled": true,
+        "scopes": [
+          "partners"
+        ],
+        "authorizationUrl": "https://api.tanqory.com/v1/oauth/authorize",
+        "tokenUrl": "https://api.tanqory.com/v1/oauth/token",
+        "registrationUrl": "https://api.tanqory.com/v1/oauth/register"
+      }
+    }
+  }
+}
