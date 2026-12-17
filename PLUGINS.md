@@ -41,6 +41,26 @@ Choose `copilot plugin install tanqory-store@tanqory` or `copilot plugin install
 
 Add the Tanqory marketplace once with `codex plugin marketplace add tanqory/mcp-connectors`. Then run `codex plugin add tanqory-store@tanqory` or `codex plugin add tanqory-partners@tanqory`. Run `codex plugin list` to confirm installation. The [Codex guide](CODEX.md) also offers a manual setup limited to one tool per connector.
 
+## Factory Droid
+
+Download or clone [this repository](https://github.com/tanqory/mcp-connectors) into a folder named `mcp-connectors`. From that folder, register the local catalog once.
+
+```sh
+droid plugin marketplace add "$PWD"
+droid plugin marketplace list
+```
+
+Use the marketplace name from the first column of the list. With the folder name above, Droid 1.33.0 uses `mcp-connectors`. Choose the plugin you need. User scope applies across projects.
+
+- Store — `droid plugin install tanqory-store@mcp-connectors --scope user`
+- Partners — `droid plugin install tanqory-partners@mcp-connectors --scope user`
+
+Check `droid plugin list --scope user` for the enabled plugin. This verifies installation only. The plugins use the server's OAuth defaults. For explicit starter scopes, use the [Factory MCP configuration](FACTORY.md) instead. Review the requested permissions before authorizing access.
+
+## Qwen Code
+
+Choose the [Store or Partners extension](QWEN.md#install-a-project-extension). Each extension includes one remote server and requests its own OAuth scopes. The project installation keeps the extension disabled in other projects on a fresh profile.
+
 ## Cursor
 
 Add [Store](https://cursor.com/install-mcp?name=tanqory-store&config=eyJ1cmwiOiJodHRwczovL21jcC50YW5xb3J5LmNvbSJ9) or [Partners](https://cursor.com/install-mcp?name=tanqory-partners&config=eyJ1cmwiOiJodHRwczovL21jcC50YW5xb3J5LmNvbS9wYXJ0bmVycyJ9) as a remote MCP server. Check the name and URL in Cursor. If registration fails, see the [current connection notes](DIRECTORIES.md#connect-directly).

@@ -5,6 +5,30 @@ Tanqory provides two remote MCP endpoints:
 - Store: `https://mcp.tanqory.com`
 - Partners: `https://mcp.tanqory.com/partners`
 
+## Install a project extension
+
+Use one setup method per server. If you already configured the same server in settings, skip that extension. Qwen Code gives a matching settings entry precedence.
+
+Download or clone [this repository](https://github.com/tanqory/mcp-connectors). From its root, save the source path with `SOURCE="$PWD"`. In the same terminal, change to the project where you want to use Qwen Code. Inspect the [Store manifest](extensions/qwen/tanqory-store/qwen-extension.json) or [Partners manifest](extensions/qwen/tanqory-partners/qwen-extension.json) before running the corresponding command.
+
+**Store** requests product, inventory and theme reads.
+
+```sh
+qwen extensions install "$SOURCE/extensions/qwen/tanqory-store" --scope project --local-only
+```
+
+**Partners** requests the `partners` scope. This can cover multiple organizations and allow changes according to your roles.
+
+```sh
+qwen extensions install "$SOURCE/extensions/qwen/tanqory-partners" --scope project --local-only
+```
+
+Run `qwen extensions list` in the target project to check workspace activation. Start Qwen Code and choose Authenticate in `/mcp`. Verify the URL, account and requested permissions. Cancel if the access exceeds what you intend. These extensions set `trust` to `false` and do not filter tools. Review every proposed change. See [Qwen's MCP guide](https://qwenlm.github.io/qwen-code-docs/en/users/features/mcp/) for encrypted credential storage before signing in.
+
+To remove an extension, run `qwen extensions uninstall tanqory-store` or `qwen extensions uninstall tanqory-partners`. This may affect other projects using that extension. Revoke any OAuth grant separately.
+
+Qwen Code 0.29.10 loaded both extensions in an isolated workspace. The test checked server URLs, requested scopes, activation, isolation and removal. It made no OAuth or model calls. The connection tests below used manual configuration.
+
 ## Configure starter read access
 
 Merge [the Qwen configuration](clients/qwen.settings.json) into your project's `.qwen/settings.json`, or into the settings file opened by Qwen Code. Preserve unrelated settings. This configuration requests starter Store read scopes and the Partners scope, with `trust: false`. It pins the public Tanqory OAuth authorization, token and registration endpoints: in Qwen Code0.29.10, automatic discovery replaced configured starter scopes with the broader advertised scope list. The explicit endpoints preserved the configured three Store read scopes in the observed native consent. Keep the public URLs synchronized with Tanqory discovery; they are not secrets.

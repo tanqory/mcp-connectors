@@ -55,7 +55,7 @@ In Claude, check that **TANQORY PTE. LTD.** is the publisher and review the perm
 
 ## Client setup
 
-[Install a plugin](PLUGINS.md) for VS Code, Claude Code, GitHub Copilot CLI or Codex CLI, or add a [Cursor connection](PLUGINS.md#cursor). Choose one setup method per connector.
+[Install a plugin](PLUGINS.md) for VS Code, Claude Code, GitHub Copilot CLI, Codex CLI or [Factory Droid](PLUGINS.md#factory-droid). You can also use a [Qwen Code extension](QWEN.md#install-a-project-extension) or add a [Cursor connection](PLUGINS.md#cursor). Choose one setup method per connector.
 
 - ChatGPT, Perplexity and Mistral support custom connections on eligible plans. Add the URL for the service you need, complete OAuth and check the requested permissions.
 - Claude Code: follow the setup steps for [Store](#set-up-the-tanqory-store-mcp-server) or [Partners](#set-up-the-tanqory-partners-mcp-server), or use the [configuration for both servers](clients/claude-code.mcp.json).
