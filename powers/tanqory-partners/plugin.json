@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "tanqory-partners",
+  "displayName": "Tanqory Partners",
+  "version": "1.0.0",
+  "description": "Inspect Tanqory partner organizations, development stores and theme reviews with role-based OAuth access.",
+  "author": {
+    "name": "Tanqory",
+    "email": "support@tanqory.com",
+    "url": "https://tanqory.com"
+  },
+  "homepage": "https://docs.tanqory.com/connectors/tools/",
+  "repository": "https://github.com/tanqory/mcp-connectors",
+  "keywords": [
+    "tanqory-partners",
+    "Tanqory Partners",
+    "Tanqory theme review",
+    "Tanqory partner organization"
+  ],
+  "privacyPolicyUrl": "https://tanqory.com/legal/privacy",
+  "termsOfServiceUrl": "https://tanqory.com/legal/terms"
+}

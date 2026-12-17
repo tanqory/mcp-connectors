@@ -57,6 +57,10 @@ Use the marketplace name from the first column of the list. With the folder name
 
 Check `droid plugin list --scope user` for the enabled plugin. This verifies installation only. The plugins use the server's OAuth defaults. For explicit starter scopes, use the [Factory MCP configuration](FACTORY.md) instead. Review the requested permissions before authorizing access.
 
+## Kiro
+
+From the repository root, run `kiro-cli powers install ./powers/tanqory-store` for a shop or `kiro-cli powers install ./powers/tanqory-partners` for partner organizations. See the [Power guide](powers/README.md) for the IDE steps, requested permissions and removal.
+
 ## Qwen Code
 
 Choose the [Store or Partners extension](QWEN.md#install-a-project-extension). Each extension includes one remote server and requests its own OAuth scopes. The project installation keeps the extension disabled in other projects on a fresh profile.
