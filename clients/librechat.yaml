@@ -1,0 +1,11 @@
+mcpServers:
+  tanqory-store:
+    type: streamable-http
+    url: https://mcp.tanqory.com
+    oauth:
+      scope: read_products
+  tanqory-partners:
+    type: streamable-http
+    url: https://mcp.tanqory.com/partners
+    oauth:
+      scope: partners
