@@ -2,12 +2,12 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "tanqory-store",
   "displayName": "Tanqory Store",
-  "version": "1.0.0",
-  "description": "Read products, inventory and themes in your Tanqory store. Prepare changes for your approval through a store-scoped OAuth connection.",
+  "version": "1.1.0",
+  "description": "Read products, inventory and themes in your Tanqory store. Prepare changes for your approval through a store-scoped OAuth connection. Audit a storefront catalog contract with product, variant, price and inventory checks.",
   "logo": "assets/composer-icon.png",
   "suggestedPrompts": [
     "Show my connected store and its currency.",
-    "Find a product by title and show its stock levels.",
+    "Audit my test fixture against the selected store for SKU, price and available inventory.",
     "Prepare one hidden draft product for my approval."
   ],
   "author": { "name": "Tanqory", "url": "https://tanqory.com" },

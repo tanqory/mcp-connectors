@@ -2,6 +2,13 @@
 
 Choose **Store** for one shop or **Partners** for development stores and theme reviews. Use one setup method per connector in each client. Skip the plugin if you have already added the same MCP URL manually.
 
+Version 1.1.0 also includes a workflow skill in each plugin:
+
+- **Store — Catalog contract audit:** compare a developer's expected product and variant IDs, SKUs, prices, currency and availability with the selected store. Ask the plugin to audit an approved test fixture and report mismatches with evidence. [Workflow](plugins/tanqory-store/skills/tanqory-catalog-contract/SKILL.md) · [Synthetic example](plugins/tanqory-store/skills/tanqory-catalog-contract/references/contract-example.md)
+- **Partners — Theme review readiness:** assess a specified theme version against the stored checks, review state and development-store constraints. Ask the plugin to summarize release blockers and the evidence needed before submission. [Workflow](plugins/tanqory-partners/skills/tanqory-theme-review-readiness/SKILL.md) · [Synthetic example](plugins/tanqory-partners/skills/tanqory-theme-review-readiness/references/release-example.md)
+
+Each workflow reads only within the authorized connection. Review the requested OAuth scopes and select the intended store or partner organization. The examples contain synthetic data and can be used to examine the expected report before signing in.
+
 ## VS Code
 
 [Install Store](https://vscode.dev/redirect?url=vscode%3A%2F%2Fchat-plugin%2Finstall%3Fsource%3Dtanqory%252Fmcp-connectors%26plugin%3Dtanqory-store) · [Install Partners](https://vscode.dev/redirect?url=vscode%3A%2F%2Fchat-plugin%2Finstall%3Fsource%3Dtanqory%252Fmcp-connectors%26plugin%3Dtanqory-partners) · [Browse the Tanqory marketplace](https://vscode.dev/redirect?url=vscode%3A%2F%2Fchat-plugin%2Fadd-marketplace%3Fref%3Dtanqory%252Fmcp-connectors)

@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "tanqory-partners",
-  "version": "1.0.2",
-  "description": "Work with Tanqory partner development stores, theme versions, checks and theme submissions using OAuth.",
+  "version": "1.1.0",
+  "description": "Work with Tanqory partner development stores, theme versions, checks and theme submissions using OAuth. Assess the review readiness of an exact theme version using stored validation checks.",
   "author": {
     "name": "Tanqory",
     "url": "https://tanqory.com"
@@ -20,7 +20,7 @@
       "interface": {
         "displayName": "Tanqory Partners",
         "shortDescription": "Work with Tanqory partner development stores, theme versions, checks and theme submissions using OAuth.",
-        "longDescription": "Work with Tanqory partner development stores, theme versions, checks and theme submissions using OAuth.",
+        "longDescription": "Work with Tanqory partner development stores, theme versions, checks and theme submissions using OAuth. Assess the review readiness of an exact theme version using stored validation checks.",
         "developerName": "Tanqory",
         "category": "Productivity",
         "capabilities": [
@@ -35,5 +35,6 @@
         "logo": "./assets/icon.png"
       }
     }
-  }
+  },
+  "license": "Proprietary"
 }

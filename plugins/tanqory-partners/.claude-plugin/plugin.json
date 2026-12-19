@@ -1,13 +1,19 @@
 {
   "name": "tanqory-partners",
-  "version": "1.0.2",
-  "description": "Work with Tanqory partner development stores, theme versions, checks and theme submissions using OAuth.",
+  "displayName": "Tanqory Partners",
+  "version": "1.1.0",
+  "description": "Work with Tanqory partner development stores, theme versions, checks and theme submissions using OAuth. Assess the review readiness of an exact theme version using stored validation checks.",
   "author": {
     "name": "Tanqory",
     "url": "https://tanqory.com"
   },
   "homepage": "https://docs.tanqory.com/connectors/tools/",
   "repository": "https://github.com/tanqory/mcp-connectors",
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://docs.tanqory.com/connectors/tools/",
+  "supportUrl": "https://tanqory.com/contact",
+  "privacyPolicyUrl": "https://tanqory.com/legal/privacy",
+  "termsOfServiceUrl": "https://tanqory.com/legal/terms",
   "keywords": [
     "tanqory",
     "commerce",
