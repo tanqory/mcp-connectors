@@ -4,7 +4,7 @@ Choose **Store** to work with one shop or **Partners** to work with development 
 
 ## Connect directly
 
-[Install a plugin](PLUGINS.md) for VS Code, Claude Code, GitHub Copilot CLI or Codex CLI, or add a [Cursor connection](PLUGINS.md#cursor). Choose one setup method per connector.
+[Install a plugin](PLUGINS.md) for VS Code, Claude Code, GitHub Copilot CLI or Codex CLI, or add a [Cursor connection](PLUGINS.md#cursor). You can also [download the plugin bundles](PLUGINS.md#download-the-plugin-bundles). Choose one setup method per connector.
 
 | Client | Where to start |
 | --- | --- |
@@ -14,13 +14,14 @@ Choose **Store** to work with one shop or **Partners** to work with development 
 | Google Antigravity | [Install the local package](PLUGINS.md#google-antigravity) for your account. |
 | GitHub Copilot CLI | [Add the Tanqory marketplace](PLUGINS.md#github-copilot-cli) to install Store or Partners. This option works independently of a curated listing. |
 | Factory Droid | [Register a local marketplace](PLUGINS.md#factory-droid) and choose the plugin for your account. |
-| Kiro | [Install a custom Power](powers/README.md) from a local folder. |
+| Kiro | Import [Store](https://github.com/tanqory/kiro-tanqory-store) or [Partners](https://github.com/tanqory/kiro-tanqory-partners) from GitHub, or [install a local Power](powers/README.md). |
 | Qwen Code | [Install a project extension](QWEN.md#install-a-project-extension) for the selected workspace. |
 | Codex CLI | [Configure either connector](CODEX.md) with a single read tool per connection. |
-| Cursor | Add [Store](https://cursor.com/install-mcp?name=tanqory-store&config=eyJ1cmwiOiJodHRwczovL21jcC50YW5xb3J5LmNvbSJ9) or [Partners](https://cursor.com/install-mcp?name=tanqory-partners&config=eyJ1cmwiOiJodHRwczovL21jcC50YW5xb3J5LmNvbS9wYXJ0bmVycyJ9) directly. Store sign-in is currently blocked in Cursor CLI. Review the server URL and requested access before connecting. |
+| Cursor | Add [Store](https://cursor.com/install-mcp?name=tanqory-store&config=eyJ1cmwiOiJodHRwczovL21jcC50YW5xb3J5LmNvbSJ9) or [Partners](https://cursor.com/install-mcp?name=tanqory-partners&config=eyJ1cmwiOiJodHRwczovL21jcC50YW5xb3J5LmNvbS9wYXJ0bmVycyJ9) directly. The hosted Store registration now accepts its full advertised scope list; a new native Cursor consent check is pending. Review the server URL and requested access before connecting. |
 | Gemini CLI | Open the [Tanqory extension](https://geminicli.com/extensions/?name=tanqorymcp-connectors) or search the directory for `tanqory`. The `@tanqory/mcp-connectors` extension contains both servers. |
 | VS Code | If Tanqory is missing from the gallery and your organization permits local manifests, download the raw JSON for [Store](registry/store.server.json) or [Partners](registry/partners.server.json). In the Command Palette, run [MCP: Install Server from Manifest](https://code.visualstudio.com/docs/agents/reference/mcp-configuration), select one file and review the destination. If asked for a store handle, enter the part before `.mytanqory.com`. |
 | Zed | In [Settings → AI → MCP Servers](https://zed.dev/docs/ai/mcp), select **Add Remote Server** and enter the matching URL below. You can also use the [Zed settings example](clients/zed.settings.json). Choose one method per server to avoid duplicates. |
+| OpenClaw | Install [Store](https://clawhub.ai/tanqory/plugins/tanqory-store) or [Partners](https://clawhub.ai/tanqory/plugins/tanqory-partners) from ClawHub. See the [scoped setup guide](OPENCLAW.md). |
 | Other MCP clients | Choose the matching [client setup](README.md#client-setup) or copy one of the URLs below. |
 
 | Account | Streamable HTTP URL | First read to try |
@@ -48,6 +49,7 @@ These pages list Tanqory connectors. A directory can show a listing before it te
 | mcp.tc | [Store](https://mcp.tc/i/tanqory) | — |
 | MCP Harbor | [Store](https://mcpharbor.app/tools/registry-com-tanqory-mcp-store/) | [Partners](https://mcpharbor.app/tools/registry-com-tanqory-mcp-partners/) |
 | mcpHQ | [Store](https://mcphq.org/servers/tanqory-store/) | [Partners](https://mcphq.org/servers/tanqory-partners/) |
+| ClawHub / OpenClaw | [Store](https://clawhub.ai/tanqory/plugins/tanqory-store) | [Partners](https://clawhub.ai/tanqory/plugins/tanqory-partners) |
 | MCP Marketing | [Store](https://mcpmarketing.ai/servers/tanqory-store-mcp) | — |
 | MCP Servers Atlas | [Store](https://mcpserversatlas.com/mcp-server/tanqory-store-mcp) | [Partners](https://mcpserversatlas.com/mcp-server/tanqory-partners-mcp) |
 | MCP Toplist | [Store](https://mcptoplist.com/server/com.tanqory.mcp%2Fstore) | [Partners](https://mcptoplist.com/server/com.tanqory.mcp%2Fpartners) |
@@ -62,7 +64,11 @@ For the combined Store and Partners package, see [Tanqory MCP on HOL](https://ho
 
 [TensorBlock](https://www.tensorblock.co/mcp/servers/github-tanqory-mcp-connectors-11c06690) lists both services in one profile. Use the direct setup instructions above to connect each one separately.
 
-Links checked on 15 December 2026, with mcpHQ confirmed on 19 December. A dash means we could not verify a searchable entry for that service.
+Links checked on 15 December 2026, with mcpHQ and ClawHub confirmed on 19 December. A dash means we could not verify a searchable entry for that service.
+
+## Workflow skills
+
+Read the public [Store catalog contract skill](https://www.skills.sh/tanqory/mcp-connectors/tanqory-catalog-contract) or [Partners theme review readiness skill](https://www.skills.sh/tanqory/mcp-connectors/tanqory-theme-review-readiness) on skills.sh, or install them from the [Tanqory repository](PLUGINS.md#agent-skills-cli). Each workflow needs the corresponding MCP connection.
 
 ## Get help
 

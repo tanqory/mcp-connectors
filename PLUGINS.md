@@ -11,6 +11,13 @@ Each workflow reads only within the authorized connection. Review the requested 
 
 The shared source packages from 1.1.1 onward contain only the Claude Directory listing icon to comply with the directory's security scan. The separate [composer branding asset](branding/composer-icon.png) is available for provider-specific upload packages. The [Partners LobeHub manifest](lobehub-partners.plugin.json) is maintained separately from the shared plugin source. Starting with 1.1.2, Claude Code and Cursor use the standard root MCP configuration without an explicit manifest path.
 
+## Download the plugin bundles
+
+- [Tanqory Store 1.1.2 ZIP](https://github.com/tanqory/mcp-connectors/releases/download/plugins-v1.1.2/tanqory-store-plugin-1.1.2.zip)
+- [Tanqory Partners 1.1.2 ZIP](https://github.com/tanqory/mcp-connectors/releases/download/plugins-v1.1.2/tanqory-partners-plugin-1.1.2.zip)
+
+The [release page](https://github.com/tanqory/mcp-connectors/releases/tag/plugins-v1.1.2) includes checksums and standalone Qwen Code extensions. These archives contain the original package files, including their manifests, skills and license. For a client that installs from a local folder, extract the selected ZIP to a folder and follow its setup steps below. For a client that installs from a repository marketplace, follow that client’s repository instructions. Sign in to Tanqory and review access when you connect.
+
 ## VS Code
 
 [Install Store](https://vscode.dev/redirect?url=vscode%3A%2F%2Fchat-plugin%2Finstall%3Fsource%3Dtanqory%252Fmcp-connectors%26plugin%3Dtanqory-store) · [Install Partners](https://vscode.dev/redirect?url=vscode%3A%2F%2Fchat-plugin%2Finstall%3Fsource%3Dtanqory%252Fmcp-connectors%26plugin%3Dtanqory-partners) · [Browse the Tanqory marketplace](https://vscode.dev/redirect?url=vscode%3A%2F%2Fchat-plugin%2Fadd-marketplace%3Fref%3Dtanqory%252Fmcp-connectors)
@@ -113,6 +120,8 @@ npx skills add tanqory/mcp-connectors --skill tanqory-theme-review-readiness
 ```
 
 Use `npx skills add tanqory/mcp-connectors --list` to preview the two skills. Both were discovered and installed from the public repository into an isolated Codex project on 19 December 2026. Each skill requires the matching Tanqory MCP connection and your separate OAuth consent. Use the matching [client setup](README.md#client-setup) unless you have already configured the connector.
+
+Read the public skill pages for [Store catalog contract](https://www.skills.sh/tanqory/mcp-connectors/tanqory-catalog-contract) and [Partners theme review readiness](https://www.skills.sh/tanqory/mcp-connectors/tanqory-theme-review-readiness).
 
 See [Vercel's Agent Skills guide](https://vercel.com/kb/guide/agent-skills-creating-installing-and-sharing-reusable-agent-context) for supported agents and installation scope. Discovery on skills.sh is driven by genuine installs. The commands above use the public source repository directly.
 
