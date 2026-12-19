@@ -11,6 +11,13 @@ Each workflow reads only within the authorized connection. Review the requested 
 
 The shared source packages from 1.1.1 onward contain only the Claude Directory listing icon to comply with the directory's security scan. The separate [composer branding asset](branding/composer-icon.png) is available for provider-specific upload packages. The [Partners LobeHub manifest](lobehub-partners.plugin.json) is maintained separately from the shared plugin source. Starting with 1.1.2, Claude Code and Cursor use the standard root MCP configuration without an explicit manifest path.
 
+## Download the plugin bundles
+
+- [Tanqory Store 1.1.2 ZIP](https://github.com/tanqory/mcp-connectors/releases/download/plugins-v1.1.2/tanqory-store-plugin-1.1.2.zip)
+- [Tanqory Partners 1.1.2 ZIP](https://github.com/tanqory/mcp-connectors/releases/download/plugins-v1.1.2/tanqory-partners-plugin-1.1.2.zip)
+
+The [release page](https://github.com/tanqory/mcp-connectors/releases/tag/plugins-v1.1.2) includes checksums and standalone Qwen Code extensions. These archives contain the original package files, including their manifests, skills and license. For a client that installs from a local folder, extract the selected ZIP to a folder and follow its setup steps below. For a client that installs from a repository marketplace, follow that client’s repository instructions. Sign in to Tanqory and review access when you connect.
+
 ## VS Code
 
 [Install Store](https://vscode.dev/redirect?url=vscode%3A%2F%2Fchat-plugin%2Finstall%3Fsource%3Dtanqory%252Fmcp-connectors%26plugin%3Dtanqory-store) · [Install Partners](https://vscode.dev/redirect?url=vscode%3A%2F%2Fchat-plugin%2Finstall%3Fsource%3Dtanqory%252Fmcp-connectors%26plugin%3Dtanqory-partners) · [Browse the Tanqory marketplace](https://vscode.dev/redirect?url=vscode%3A%2F%2Fchat-plugin%2Fadd-marketplace%3Fref%3Dtanqory%252Fmcp-connectors)

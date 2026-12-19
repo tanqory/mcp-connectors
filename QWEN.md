@@ -11,6 +11,8 @@ Use one setup method per server. If you already configured the same server in se
 
 Download or clone [this repository](https://github.com/tanqory/mcp-connectors). From its root, save the source path with `SOURCE="$PWD"`. In the same terminal, change to the project where you want to use Qwen Code. Inspect the [Store manifest](extensions/qwen/tanqory-store/qwen-extension.json) or [Partners manifest](extensions/qwen/tanqory-partners/qwen-extension.json) before running the corresponding command.
 
+Alternatively, download the [Store extension ZIP](https://github.com/tanqory/mcp-connectors/releases/download/plugins-v1.1.2/tanqory-store-qwen-extension-1.0.0.zip) or [Partners extension ZIP](https://github.com/tanqory/mcp-connectors/releases/download/plugins-v1.1.2/tanqory-partners-qwen-extension-1.0.0.zip) and extract it to a dedicated folder. From the destination project, run `qwen extensions install "/path/to/extracted-folder" --scope project --local-only`, using the actual extracted path.
+
 **Store** requests product, inventory and theme reads.
 
 ```sh

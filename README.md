@@ -2,7 +2,7 @@
 
 **Tanqory Store** is a remote MCP server for managing products, orders and themes in one store. **Tanqory Partners** is a separate MCP server for development stores and theme reviews. Tanqory hosts both Model Context Protocol (MCP) servers. This repository provides client configurations and plugins. The server implementation runs on Tanqory’s infrastructure.
 
-[Set up Store](#set-up-the-tanqory-store-mcp-server) · [Set up Partners](#set-up-the-tanqory-partners-mcp-server) · [Find a connector](#find-a-connector) · [Choose your client](#client-setup)
+[Set up Store](#set-up-the-tanqory-store-mcp-server) · [Set up Partners](#set-up-the-tanqory-partners-mcp-server) · [Find a connector](#find-a-connector) · [Choose your client](#client-setup) · [Download plugin bundles](https://github.com/tanqory/mcp-connectors/releases/tag/plugins-v1.1.2)
 
 ## Set up the Tanqory Store MCP server
 
@@ -51,6 +51,7 @@ Read [connection instructions](https://docs.tanqory.com/connectors/) and the [to
 | LobeHub | [Store](https://lobehub.com/mcp/tanqory-mcp-store) | [Partners](https://lobehub.com/mcp/tanqory-mcp-partners) |
 | MCP Harbor | [Store](https://mcpharbor.app/tools/registry-com-tanqory-mcp-store/) | [Partners](https://mcpharbor.app/tools/registry-com-tanqory-mcp-partners/) |
 | mcpHQ | [Store](https://mcphq.org/servers/tanqory-store/) | [Partners](https://mcphq.org/servers/tanqory-partners/) |
+| ClawHub / OpenClaw | [Store](https://clawhub.ai/tanqory/plugins/tanqory-store) | [Partners](https://clawhub.ai/tanqory/plugins/tanqory-partners) |
 
 In Claude, check that **TANQORY PTE. LTD.** is the publisher and review the permissions before connecting. If the listing is not yet visible in your workspace, add the Store URL above as a custom connector where your plan permits it.
 
