@@ -2,14 +2,14 @@
 
 Choose **Store** for one shop or **Partners** for development stores and theme reviews. Use one setup method per connector in each client. Skip the plugin if you have already added the same MCP URL manually.
 
-Version 1.1.0 also includes a workflow skill in each plugin:
+Starting with version 1.1.0, each plugin includes a workflow skill:
 
 - **Store — Catalog contract audit:** compare a developer's expected product and variant IDs, SKUs, prices, currency and availability with the selected store. Ask the plugin to audit an approved test fixture and report mismatches with evidence. [Workflow](plugins/tanqory-store/skills/tanqory-catalog-contract/SKILL.md) · [Synthetic example](plugins/tanqory-store/skills/tanqory-catalog-contract/references/contract-example.md)
 - **Partners — Theme review readiness:** assess a specified theme version against the stored checks, review state and development-store constraints. Ask the plugin to summarize release blockers and the evidence needed before submission. [Workflow](plugins/tanqory-partners/skills/tanqory-theme-review-readiness/SKILL.md) · [Synthetic example](plugins/tanqory-partners/skills/tanqory-theme-review-readiness/references/release-example.md)
 
 Each workflow reads only within the authorized connection. Review the requested OAuth scopes and select the intended store or partner organization. The examples contain synthetic data and can be used to examine the expected report before signing in.
 
-The shared 1.1.1 source packages contain only the Claude Directory listing icon to comply with the directory's security scan. The separate [composer branding asset](branding/composer-icon.png) is available for provider-specific upload packages. The [Partners LobeHub manifest](lobehub-partners.plugin.json) is maintained separately from the shared plugin source.
+The shared source packages from 1.1.1 onward contain only the Claude Directory listing icon to comply with the directory's security scan. The separate [composer branding asset](branding/composer-icon.png) is available for provider-specific upload packages. The [Partners LobeHub manifest](lobehub-partners.plugin.json) is maintained separately from the shared plugin source. Starting with 1.1.2, Claude Code and Cursor use the standard root MCP configuration without an explicit manifest path.
 
 ## VS Code
 

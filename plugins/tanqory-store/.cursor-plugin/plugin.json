@@ -1,6 +1,6 @@
 {
   "name": "tanqory-store",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "Work with products, orders, customers, pages and themes in one Tanqory store with merchant-approved OAuth access. Audit a storefront catalog contract with product, variant, price and inventory checks.",
   "author": {
     "name": "Tanqory",
@@ -14,6 +14,5 @@
     "mcp",
     "oauth"
   ],
-  "mcpServers": ".mcp.json",
   "displayName": "Tanqory Store"
 }
