@@ -2,9 +2,8 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "tanqory-partners",
   "displayName": "Tanqory Partners",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Connect a Tanqory partner account with OAuth to inspect development stores, review theme versions and check validation results before submission. Assess the review readiness of an exact theme version using stored validation checks.",
-  "logo": "assets/composer-icon.png",
   "suggestedPrompts": [
     "Which partner organizations can I access?",
     "List the development stores for my selected organization.",

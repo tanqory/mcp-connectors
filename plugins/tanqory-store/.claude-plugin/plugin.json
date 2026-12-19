@@ -1,7 +1,7 @@
 {
   "name": "tanqory-store",
   "displayName": "Tanqory Store",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Work with products, orders, customers, pages and themes in one Tanqory store with merchant-approved OAuth access. Audit a storefront catalog contract with product, variant, price and inventory checks.",
   "author": {
     "name": "Tanqory",
@@ -9,7 +9,7 @@
   },
   "homepage": "https://docs.tanqory.com/connectors/",
   "repository": "https://github.com/tanqory/mcp-connectors",
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://docs.tanqory.com/connectors/",
   "supportUrl": "https://tanqory.com/contact",
   "privacyPolicyUrl": "https://tanqory.com/legal/privacy",

@@ -9,6 +9,8 @@ Version 1.1.0 also includes a workflow skill in each plugin:
 
 Each workflow reads only within the authorized connection. Review the requested OAuth scopes and select the intended store or partner organization. The examples contain synthetic data and can be used to examine the expected report before signing in.
 
+The shared 1.1.1 source packages contain only the Claude Directory listing icon to comply with the directory's security scan. The separate [composer branding asset](branding/composer-icon.png) is available for provider-specific upload packages. The [Partners LobeHub manifest](lobehub-partners.plugin.json) is maintained separately from the shared plugin source.
+
 ## VS Code
 
 [Install Store](https://vscode.dev/redirect?url=vscode%3A%2F%2Fchat-plugin%2Finstall%3Fsource%3Dtanqory%252Fmcp-connectors%26plugin%3Dtanqory-store) · [Install Partners](https://vscode.dev/redirect?url=vscode%3A%2F%2Fchat-plugin%2Finstall%3Fsource%3Dtanqory%252Fmcp-connectors%26plugin%3Dtanqory-partners) · [Browse the Tanqory marketplace](https://vscode.dev/redirect?url=vscode%3A%2F%2Fchat-plugin%2Fadd-marketplace%3Fref%3Dtanqory%252Fmcp-connectors)
