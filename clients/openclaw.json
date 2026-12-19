@@ -1,0 +1,28 @@
+{
+  "mcp": {
+    "servers": {
+      "tanqory-store": {
+        "url": "https://mcp.tanqory.com",
+        "transport": "streamable-http",
+        "auth": "oauth",
+        "oauth": {
+          "scope": "read_products"
+        },
+        "toolFilter": {
+          "include": ["get_shop"]
+        }
+      },
+      "tanqory-partners": {
+        "url": "https://mcp.tanqory.com/partners",
+        "transport": "streamable-http",
+        "auth": "oauth",
+        "oauth": {
+          "scope": "partners"
+        },
+        "toolFilter": {
+          "include": ["partner_organizations"]
+        }
+      }
+    }
+  }
+}

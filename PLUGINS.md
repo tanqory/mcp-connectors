@@ -99,6 +99,10 @@ Add [Store](https://cursor.com/install-mcp?name=tanqory-store&config=eyJ1cmwiOiJ
 
 An operator can deploy either of the existing portable Agent Plugins to a LibreChat instance that supports the experimental Agent Plugins 1.0.0 format. Follow the [LibreChat setup](REMOTE_CLIENTS.md#librechat-agent-plugins) to make the server and its workflow skill available to authorized users.
 
+## OpenClaw
+
+Choose a Store or Partners bundle and follow the [OpenClaw setup](OPENCLAW.md) to enable the native OAuth connection with a limited first-read tool filter.
+
 ## Agent Skills CLI
 
 Install either workflow into a coding agent from your project directory. The CLI prompts you to choose supported agents and an installation scope. Read the selected workflow before installing it.

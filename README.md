@@ -60,6 +60,7 @@ In Claude, check that **TANQORY PTE. LTD.** is the publisher and review the perm
 
 - **LM Studio**, **LibreChat** and **Open WebUI** — use the [remote OAuth client setup](REMOTE_CLIENTS.md). LibreChat also supports deploying the portable Store and Partners plugins together with their workflow skills.
 - **Agent Skills CLI** — install the [Store catalog audit or Partners theme review workflow](PLUGINS.md#agent-skills-cli) directly into supported coding agents, alongside a configured MCP connection.
+- **OpenClaw** — see the [native MCP OAuth setup and bundle instructions](OPENCLAW.md) for a first read with an explicit tool filter.
 
 - ChatGPT, Perplexity and Mistral support custom connections on eligible plans. Add the URL for the service you need, complete OAuth and check the requested permissions.
 - Claude Code: follow the setup steps for [Store](#set-up-the-tanqory-store-mcp-server) or [Partners](#set-up-the-tanqory-partners-mcp-server), or use the [configuration for both servers](clients/claude-code.mcp.json).
