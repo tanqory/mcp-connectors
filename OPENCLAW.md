@@ -26,7 +26,14 @@ OpenClaw's default MCP OAuth credentials are shared at the gateway level. In a g
 
 ## Install the workflow plugin
 
-OpenClaw can install the existing Tanqory plugins from their repository directories. Clone [tanqory/mcp-connectors](https://github.com/tanqory/mcp-connectors), enter its root and install the package you need.
+Choose one of the published ClawHub bundles from the `tanqory` publisher. [Tanqory Store](https://clawhub.ai/tanqory/plugins/tanqory-store) and [Tanqory Partners](https://clawhub.ai/tanqory/plugins/tanqory-partners) both reached publication at version 1.1.2 on 19 December 2026.
+
+```sh
+openclaw plugins install clawhub:@tanqory/tanqory-store
+openclaw plugins install clawhub:@tanqory/tanqory-partners
+```
+
+Alternatively, clone [tanqory/mcp-connectors](https://github.com/tanqory/mcp-connectors), enter its root and install the package you need directly from its repository directory.
 
 ```sh
 openclaw plugins install ./plugins/tanqory-store
