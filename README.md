@@ -61,6 +61,7 @@ In Claude, check that **TANQORY PTE. LTD.** is the publisher and review the perm
 
 - **LM Studio**, **LibreChat** and **Open WebUI** — use the [remote OAuth client setup](REMOTE_CLIENTS.md). LibreChat also supports deploying the portable Store and Partners plugins together with their workflow skills.
 - **Agent Skills CLI** — install the [Store catalog audit or Partners theme review workflow](PLUGINS.md#agent-skills-cli) directly into supported coding agents, alongside a configured MCP connection.
+- **Grok Build** — use the [Tanqory marketplace or direct package install](PLUGINS.md#grok-build) for either workflow and matching MCP server.
 - **OpenClaw** — see the [native MCP OAuth setup and bundle instructions](OPENCLAW.md) for a first read with an explicit tool filter.
 - **Docker MCP Toolkit** — use the [local profile definitions and installation guide](DOCKER.md) for either service.
 - **Raycast** — follow [native HTTP and Dynamic OAuth setup](RAYCAST.md) to add Store or Partners directly.

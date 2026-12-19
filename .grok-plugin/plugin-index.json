@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "plugins": {
+    "tanqory-store": {
+      "components": {
+        "skills": [
+          {
+            "name": "tanqory-catalog-contract",
+            "description": "Audit the selected store against a catalog contract."
+          }
+        ]
+      }
+    },
+    "tanqory-partners": {
+      "components": {
+        "skills": [
+          {
+            "name": "tanqory-theme-review-readiness",
+            "description": "Review validation results for an exact partner theme version."
+          }
+        ]
+      }
+    }
+  }
+}
