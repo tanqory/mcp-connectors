@@ -24,6 +24,7 @@ Choose **Store** to work with one shop or **Partners** to work with development 
 | OpenClaw | Install [Store](https://clawhub.ai/tanqory/plugins/tanqory-store) or [Partners](https://clawhub.ai/tanqory/plugins/tanqory-partners) from ClawHub. See the [scoped setup guide](OPENCLAW.md). |
 | Docker MCP Toolkit | [Add a local remote OAuth server definition](DOCKER.md) to the matching profile. |
 | Raycast | [Use Install MCP Server](RAYCAST.md) for Store or Partners with Dynamic OAuth. |
+| Grok Build | [Add the first-party Tanqory marketplace or install directly](PLUGINS.md#grok-build) for either service. |
 | Other MCP clients | Choose the matching [client setup](README.md#client-setup) or copy one of the URLs below. |
 
 | Account | Streamable HTTP URL | First read to try |

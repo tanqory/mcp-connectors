@@ -1,0 +1,49 @@
+{
+  "name": "tanqory",
+  "description": "Tanqory Store and Partners plugins for Grok Build with separate OAuth connections.",
+  "owner": {
+    "name": "Tanqory"
+  },
+  "plugins": [
+    {
+      "name": "tanqory-store",
+      "description": "Work with products, orders, customers, pages and themes in one Tanqory store with merchant-approved OAuth access. Audit a storefront catalog contract with product, variant, price and inventory checks.",
+      "category": "productivity",
+      "version": "1.1.2",
+      "author": {
+        "name": "Tanqory",
+        "url": "https://tanqory.com"
+      },
+      "homepage": "https://docs.tanqory.com/connectors/",
+      "source": {
+        "type": "local",
+        "path": "./plugins/tanqory-store"
+      },
+      "keywords": [
+        "tanqory",
+        "commerce",
+        "mcp"
+      ]
+    },
+    {
+      "name": "tanqory-partners",
+      "description": "Work with Tanqory partner development stores, theme versions, checks and theme submissions using OAuth. Assess the review readiness of an exact theme version using stored validation checks.",
+      "category": "productivity",
+      "version": "1.1.2",
+      "author": {
+        "name": "Tanqory",
+        "url": "https://tanqory.com"
+      },
+      "homepage": "https://docs.tanqory.com/connectors/tools/",
+      "source": {
+        "type": "local",
+        "path": "./plugins/tanqory-partners"
+      },
+      "keywords": [
+        "tanqory",
+        "commerce",
+        "mcp"
+      ]
+    }
+  ]
+}

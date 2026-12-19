@@ -65,6 +65,23 @@ Choose `copilot plugin install tanqory-store@tanqory` or `copilot plugin install
 
 Add the Tanqory marketplace once with `codex plugin marketplace add tanqory/mcp-connectors`. Then run `codex plugin add tanqory-store@tanqory` or `codex plugin add tanqory-partners@tanqory`. Run `codex plugin list` to confirm installation. The [Codex guide](CODEX.md) also offers a manual setup limited to one tool per connector.
 
+## Grok Build
+
+Add the Tanqory marketplace, then inspect the plugin you want:
+
+```sh
+grok plugin marketplace add tanqory/mcp-connectors
+```
+
+Use the Plugins or Marketplace tab to inspect the source and components. Choose Store or Partners. To install directly from the repository, use the appropriate source below. Grok requests explicit trust; review the source before choosing to enable it.
+
+```sh
+grok plugin install 'tanqory/mcp-connectors#plugins/tanqory-store' --trust
+grok plugin install 'tanqory/mcp-connectors#plugins/tanqory-partners' --trust
+```
+
+The first-party [Grok marketplace](.grok-plugin/marketplace.json) references the original version 1.1.2 plugin folders and their workflow skills. Configure the corresponding MCP connection and check the actual Tanqory OAuth permissions before consenting. The [official Grok marketplace nomination](https://github.com/xai-org/plugin-marketplace/pull/2688) is separate. The native Grok install and OAuth flow have not been verified here. See the [Grok plugin guide](https://github.com/xai-org/grok-build/blob/main/crates/codegen/xai-grok-pager/docs/user-guide/09-plugins.md).
+
 ## Factory Droid
 
 Download or clone [this repository](https://github.com/tanqory/mcp-connectors) into a folder named `mcp-connectors`. From that folder, register the local catalog once.
