@@ -95,6 +95,23 @@ Choose the [Store or Partners extension](QWEN.md#install-a-project-extension). E
 
 Add [Store](https://cursor.com/install-mcp?name=tanqory-store&config=eyJ1cmwiOiJodHRwczovL21jcC50YW5xb3J5LmNvbSJ9) or [Partners](https://cursor.com/install-mcp?name=tanqory-partners&config=eyJ1cmwiOiJodHRwczovL21jcC50YW5xb3J5LmNvbS9wYXJ0bmVycyJ9) as a remote MCP server. Check the name and URL in Cursor. If registration fails, see the [current connection notes](DIRECTORIES.md#connect-directly).
 
+## LibreChat
+
+An operator can deploy either of the existing portable Agent Plugins to a LibreChat instance that supports the experimental Agent Plugins 1.0.0 format. Follow the [LibreChat setup](REMOTE_CLIENTS.md#librechat-agent-plugins) to make the server and its workflow skill available to authorized users.
+
+## Agent Skills CLI
+
+Install either workflow into a coding agent from your project directory. The CLI prompts you to choose supported agents and an installation scope. Read the selected workflow before installing it.
+
+```sh
+npx skills add tanqory/mcp-connectors --skill tanqory-catalog-contract
+npx skills add tanqory/mcp-connectors --skill tanqory-theme-review-readiness
+```
+
+Use `npx skills add tanqory/mcp-connectors --list` to preview the two skills. Both were discovered and installed from the public repository into an isolated Codex project on 19 December 2026. Each skill requires the matching Tanqory MCP connection and your separate OAuth consent. Use the matching [client setup](README.md#client-setup) unless you have already configured the connector.
+
+See [Vercel's Agent Skills guide](https://vercel.com/kb/guide/agent-skills-creating-installing-and-sharing-reusable-agent-context) for supported agents and installation scope. Discovery on skills.sh is driven by genuine installs. The commands above use the public source repository directly.
+
 ## Check the connection
 
 Store connects to `https://mcp.tanqory.com`. Partners connects to `https://mcp.tanqory.com/partners`. Each requires separate OAuth authorization. Check the account, selected shop or organizations, and requested permissions. Cancel if the access is broader than intended.
