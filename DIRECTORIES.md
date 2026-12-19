@@ -47,6 +47,7 @@ These pages list Tanqory connectors. A directory can show a listing before it te
 | MCP Channel | [Store](https://www.mcpchannel.ai/discover/tanqory-store) | [Partners](https://www.mcpchannel.ai/discover/tanqory-partners) |
 | mcp.tc | [Store](https://mcp.tc/i/tanqory) | — |
 | MCP Harbor | [Store](https://mcpharbor.app/tools/registry-com-tanqory-mcp-store/) | [Partners](https://mcpharbor.app/tools/registry-com-tanqory-mcp-partners/) |
+| mcpHQ | [Store](https://mcphq.org/servers/tanqory-store/) | [Partners](https://mcphq.org/servers/tanqory-partners/) |
 | MCP Marketing | [Store](https://mcpmarketing.ai/servers/tanqory-store-mcp) | — |
 | MCP Servers Atlas | [Store](https://mcpserversatlas.com/mcp-server/tanqory-store-mcp) | [Partners](https://mcpserversatlas.com/mcp-server/tanqory-partners-mcp) |
 | MCP Toplist | [Store](https://mcptoplist.com/server/com.tanqory.mcp%2Fstore) | [Partners](https://mcptoplist.com/server/com.tanqory.mcp%2Fpartners) |
@@ -61,7 +62,7 @@ For the combined Store and Partners package, see [Tanqory MCP on HOL](https://ho
 
 [TensorBlock](https://www.tensorblock.co/mcp/servers/github-tanqory-mcp-connectors-11c06690) lists both services in one profile. Use the direct setup instructions above to connect each one separately.
 
-Links checked on 15 December 2026. A dash means we could not verify a searchable entry for that service.
+Links checked on 15 December 2026, with mcpHQ confirmed on 19 December. A dash means we could not verify a searchable entry for that service.
 
 ## Get help
 
