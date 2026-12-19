@@ -22,6 +22,8 @@ Choose **Store** to work with one shop or **Partners** to work with development 
 | VS Code | If Tanqory is missing from the gallery and your organization permits local manifests, download the raw JSON for [Store](registry/store.server.json) or [Partners](registry/partners.server.json). In the Command Palette, run [MCP: Install Server from Manifest](https://code.visualstudio.com/docs/agents/reference/mcp-configuration), select one file and review the destination. If asked for a store handle, enter the part before `.mytanqory.com`. |
 | Zed | In [Settings → AI → MCP Servers](https://zed.dev/docs/ai/mcp), select **Add Remote Server** and enter the matching URL below. You can also use the [Zed settings example](clients/zed.settings.json). Choose one method per server to avoid duplicates. |
 | OpenClaw | Install [Store](https://clawhub.ai/tanqory/plugins/tanqory-store) or [Partners](https://clawhub.ai/tanqory/plugins/tanqory-partners) from ClawHub. See the [scoped setup guide](OPENCLAW.md). |
+| Docker MCP Toolkit | [Add a local remote OAuth server definition](DOCKER.md) to the matching profile. |
+| Raycast | [Use Install MCP Server](RAYCAST.md) for Store or Partners with Dynamic OAuth. |
 | Other MCP clients | Choose the matching [client setup](README.md#client-setup) or copy one of the URLs below. |
 
 | Account | Streamable HTTP URL | First read to try |
