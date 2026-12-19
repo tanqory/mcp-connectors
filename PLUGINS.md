@@ -121,6 +121,8 @@ npx skills add tanqory/mcp-connectors --skill tanqory-theme-review-readiness
 
 Use `npx skills add tanqory/mcp-connectors --list` to preview the two skills. Both were discovered and installed from the public repository into an isolated Codex project on 19 December 2026. Each skill requires the matching Tanqory MCP connection and your separate OAuth consent. Use the matching [client setup](README.md#client-setup) unless you have already configured the connector.
 
+Read the public skill pages for [Store catalog contract](https://www.skills.sh/tanqory/mcp-connectors/tanqory-catalog-contract) and [Partners theme review readiness](https://www.skills.sh/tanqory/mcp-connectors/tanqory-theme-review-readiness).
+
 See [Vercel's Agent Skills guide](https://vercel.com/kb/guide/agent-skills-creating-installing-and-sharing-reusable-agent-context) for supported agents and installation scope. Discovery on skills.sh is driven by genuine installs. The commands above use the public source repository directly.
 
 ## Check the connection

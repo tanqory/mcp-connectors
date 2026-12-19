@@ -66,6 +66,10 @@ For the combined Store and Partners package, see [Tanqory MCP on HOL](https://ho
 
 Links checked on 15 December 2026, with mcpHQ and ClawHub confirmed on 19 December. A dash means we could not verify a searchable entry for that service.
 
+## Workflow skills
+
+Read the public [Store catalog contract skill](https://www.skills.sh/tanqory/mcp-connectors/tanqory-catalog-contract) or [Partners theme review readiness skill](https://www.skills.sh/tanqory/mcp-connectors/tanqory-theme-review-readiness) on skills.sh, or install them from the [Tanqory repository](PLUGINS.md#agent-skills-cli). Each workflow needs the corresponding MCP connection.
+
 ## Get help
 
 For help with either connector, contact [Tanqory Support](mailto:support@tanqory.com). Include the client name, which connector you chose and any error message. Remove passwords, tokens and customer data before sending.
