@@ -1,7 +1,7 @@
 {
   "name": "tanqory-store",
   "displayName": "Tanqory Store",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Build a store from a brief, migrate pages, preview theme drafts, and check catalog, SEO, campaigns, sales and conversion with merchant-approved access.",
   "author": {
     "name": "Tanqory",
@@ -16,8 +16,15 @@
   "termsOfServiceUrl": "https://tanqory.com/legal/terms",
   "keywords": [
     "tanqory",
-    "commerce",
-    "mcp",
-    "oauth"
-  ]
+    "ecommerce",
+    "storefront",
+    "products",
+    "orders",
+    "inventory",
+    "themes",
+    "seo",
+    "sales",
+    "conversion"
+  ],
+  "license": "Proprietary"
 }

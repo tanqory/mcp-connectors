@@ -1,7 +1,7 @@
 {
   "name": "tanqory-partners",
   "displayName": "Tanqory Partners",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Prepare development stores, compare theme versions, inspect validation findings and manage review submissions with organization approval.",
   "author": {
     "name": "Tanqory",
@@ -16,8 +16,14 @@
   "termsOfServiceUrl": "https://tanqory.com/legal/terms",
   "keywords": [
     "tanqory",
-    "commerce",
-    "mcp",
-    "oauth"
-  ]
+    "ecommerce",
+    "storefront",
+    "themes",
+    "development",
+    "sandbox",
+    "validation",
+    "version comparison",
+    "review"
+  ],
+  "license": "Proprietary"
 }
