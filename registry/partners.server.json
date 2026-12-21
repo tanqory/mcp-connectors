@@ -1,10 +1,10 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.tanqory.mcp/partners",
-  "title": "Tanqory partners",
-  "description": "For Tanqory partners: development stores, theme versions, checks and theme submissions.",
-  "version": "1.0.1",
-  "websiteUrl": "https://docs.tanqory.com/connectors/tools/",
+  "title": "Tanqory Partners",
+  "description": "Manage development stores, check theme versions and prepare theme reviews with Tanqory Partners.",
+  "version": "1.0.2",
+  "websiteUrl": "https://docs.tanqory.com/connectors/",
   "remotes": [
     {
       "type": "streamable-http",
@@ -13,7 +13,7 @@
   ],
   "icons": [
     {
-      "src": "https://raw.githubusercontent.com/tanqory/mcp-connectors/cdfb5494a4c673d6215d4054a69f328d622307e0/plugins/tanqory-partners/assets/composer-icon.png",
+      "src": "https://raw.githubusercontent.com/tanqory/mcp-connectors/72e92c792480c1cfed2b5504ba57587807d8cce3/branding/composer-icon.png",
       "mimeType": "image/png",
       "sizes": [
         "512x512"
