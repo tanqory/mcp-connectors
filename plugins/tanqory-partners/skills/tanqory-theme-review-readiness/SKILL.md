@@ -5,7 +5,7 @@ description: Assess the exact Tanqory partner theme version for review readiness
 
 # Assess theme review readiness
 
-A Tanqory theme can have multiple versions, each with stored validation results. Use the Partners connector to produce an evidence-based release decision for the exact proposed version. The [Tanqory tool reference](https://docs.tanqory.com/connectors/tools/) documents the nine Partners tools and their approval requirements. This skill reads data and provides a review plan.
+A Tanqory theme can have multiple versions, each with stored validation results. Use only the included Tanqory Partners tools to assess the exact proposed version. This skill reads data and provides a review plan.
 
 ## 1. Pin the release target
 

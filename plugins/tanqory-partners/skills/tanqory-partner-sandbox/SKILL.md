@@ -13,6 +13,6 @@ Call `partner_development_stores` with organizationId. Show active development s
 
 Resolve the theme via `partner_theme_list` and the exact version via `partner_theme_versions`. Check the selected version belongs to that theme. Read `partner_theme_version_checks` and surface static blockers. When approved, use `partner_theme_install` with organizationId, versionId and storeId. Verify the resulting version, installed store and saved checks. Report the exact installation evidence or the pending state.
 
-For visual review use a separate authorized Store connection for this development store. Match the store identity before reading its theme and requesting desktop and mobile views. A draft installed by a partner may require previewing from the development dashboard. Never use the merchant's live store as a fallback.
+For visual review ask the developer for screenshots from the development dashboard. Check the supplied store and version labels against the draft installation, record missing desktop or mobile evidence, and leave live stores untouched. Work entirely within Tanqory Partners.
 
 Example request — Prepare a development store with the available fashion sample set and check the requested theme version there.

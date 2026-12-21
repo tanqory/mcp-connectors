@@ -1,7 +1,7 @@
 {
   "name": "tanqory-partners",
   "displayName": "Tanqory Partners",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "description": "Prepare development stores, compare theme versions, inspect validation findings and manage review submissions with organization approval.",
   "author": {
     "name": "Tanqory",
@@ -9,11 +9,6 @@
   },
   "homepage": "https://docs.tanqory.com/connectors/tools/",
   "repository": "https://github.com/tanqory/mcp-connectors",
-  "icon": "./.claude-plugin/icon.png",
-  "documentationUrl": "https://docs.tanqory.com/connectors/tools/",
-  "supportUrl": "https://tanqory.com/contact",
-  "privacyPolicyUrl": "https://tanqory.com/legal/privacy",
-  "termsOfServiceUrl": "https://tanqory.com/legal/terms",
   "keywords": [
     "tanqory",
     "ecommerce",
