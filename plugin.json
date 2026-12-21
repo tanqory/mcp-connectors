@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "tanqory",
-  "version": "1.1.0",
-  "description": "Connect Tanqory Store and Tanqory Partners via OAuth. Audit catalog data against expected SKUs, prices and stock, or check a theme version before review.",
+  "version": "1.2.0",
+  "description": "Build and review stores, migrate pages, analyze sales and compare theme releases using separate Tanqory Store and Partners permissions.",
   "author": {
     "name": "Tanqory",
     "url": "https://tanqory.com"

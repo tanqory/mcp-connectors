@@ -2,15 +2,24 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "tanqory-partners",
   "displayName": "Tanqory Partners",
-  "version": "1.1.2",
-  "description": "Connect a Tanqory partner account with OAuth to inspect development stores, review theme versions and check validation results before submission. Assess the review readiness of an exact theme version using stored validation checks.",
+  "version": "1.2.0",
+  "description": "Prepare development stores, compare theme versions, inspect validation findings and manage review submissions with organization approval.",
   "suggestedPrompts": [
-    "Which partner organizations can I access?",
-    "List the development stores for my selected organization.",
-    "Assess the selected theme version against the 15 stored review checks."
+    "List installable development stores.",
+    "Compare two versions and show check regressions.",
+    "Check my selected theme before submission."
   ],
-  "author": { "name": "Tanqory", "url": "https://tanqory.com" },
+  "author": {
+    "name": "Tanqory",
+    "url": "https://tanqory.com"
+  },
   "homepage": "https://docs.tanqory.com/connectors/tools/",
   "repository": "https://github.com/tanqory/mcp-connectors",
-  "keywords": ["tanqory", "commerce", "partners", "themes", "development-stores"]
+  "keywords": [
+    "tanqory",
+    "commerce",
+    "partners",
+    "themes",
+    "development-stores"
+  ]
 }

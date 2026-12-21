@@ -4,6 +4,12 @@
 
 [Set up Store](#set-up-the-tanqory-store-mcp-server) · [Set up Partners](#set-up-the-tanqory-partners-mcp-server) · [Find a connector](#find-a-connector) · [Choose your client](#client-setup) · [Download plugin bundles](https://github.com/tanqory/mcp-connectors/releases/tag/plugins-v1.1.2)
 
+[ตัวอย่างการใช้งานภาษาไทย](WORKFLOWS.th.md)
+
+## Try a commerce workflow
+
+[Store workflows](plugins/tanqory-store/README.md#workflows-in-120) cover store plans, merchandise, draft design, page migration, search, campaigns, sales and conversion. [Partners workflows](plugins/tanqory-partners/README.md#workflows-in-120) cover development stores, version comparisons, checks, releases and handoff. [Local helpers](clients/workflows/README.md) prepare inputs without connecting to your accounts.
+
 ## Install from Tanqory
 
 Choose a service first. Store uses one shop. Partners uses a partner organization. Each requires separate consent. These are direct installation options from Tanqory. Search results in each vendor’s catalog may differ.
@@ -79,7 +85,7 @@ In Claude, check that **TANQORY PTE. LTD.** is the publisher and review the perm
 [Install a plugin](PLUGINS.md) for VS Code, Claude Code, [GitHub Copilot app](PLUGINS.md#github-copilot-app), GitHub Copilot CLI, [Google Antigravity](PLUGINS.md#google-antigravity), Codex CLI or [Factory Droid](PLUGINS.md#factory-droid). You can also use a [Qwen Code extension](QWEN.md#install-a-project-extension) or add a [Cursor connection](PLUGINS.md#cursor). Choose one setup method per connector.
 
 - **LM Studio**, **LibreChat** and **Open WebUI** — use the [remote OAuth client setup](REMOTE_CLIENTS.md). LibreChat also supports deploying the portable Store and Partners plugins together with their workflow skills.
-- **Agent Skills CLI** — install the [Store catalog audit or Partners theme review workflow](PLUGINS.md#agent-skills-cli) directly into supported coding agents, alongside a configured MCP connection.
+- **Agent Skills CLI** — install a [Store or Partners workflow](PLUGINS.md#agent-skills-cli) directly into supported coding agents, alongside a configured MCP connection.
 - **Grok Build** — use the [Tanqory marketplace or direct package install](PLUGINS.md#grok-build) for either workflow and matching MCP server.
 - **OpenClaw** — see the [native MCP OAuth setup and bundle instructions](OPENCLAW.md) for a first read with an explicit tool filter.
 - **Docker MCP Toolkit** — use the [local profile definitions and installation guide](DOCKER.md) for either service.

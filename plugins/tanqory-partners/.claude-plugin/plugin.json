@@ -1,8 +1,8 @@
 {
   "name": "tanqory-partners",
   "displayName": "Tanqory Partners",
-  "version": "1.1.2",
-  "description": "Work with Tanqory partner development stores, theme versions, checks and theme submissions using OAuth. Assess the review readiness of an exact theme version using stored validation checks.",
+  "version": "1.2.0",
+  "description": "Prepare development stores, compare theme versions, inspect validation findings and manage review submissions with organization approval.",
   "author": {
     "name": "Tanqory",
     "url": "https://tanqory.com"

@@ -41,3 +41,13 @@ The [package version](plugin.json) tracks these connection files. Tanqory update
 [Contact Tanqory support](mailto:support@tanqory.com)
 
 [Support site](https://tanqory.com/contact) · [Security reports](mailto:security@tanqory.com) · [License](LICENSE)
+
+## Workflows in 1.2.0
+
+- [Compare versions and prepare recovery](skills/tanqory-partner-compare/SKILL.md)
+- [Hand a staged storefront to the merchant](skills/tanqory-partner-handoff/SKILL.md)
+- [Take a partner theme through review](skills/tanqory-partner-release/SKILL.md)
+- [Prepare a theme sandbox](skills/tanqory-partner-sandbox/SKILL.md)
+- [Assess theme review readiness](skills/tanqory-theme-review-readiness/SKILL.md)
+
+The client discovers the skills included in this package. Tool availability depends on OAuth permissions. Clients that support MCP Apps can display interactive tool results when the server advertises a view. Other clients keep the standard text and image results.

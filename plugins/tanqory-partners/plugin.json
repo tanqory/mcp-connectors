@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "tanqory-partners",
-  "version": "1.1.2",
-  "description": "Work with Tanqory partner development stores, theme versions, checks and theme submissions using OAuth. Assess the review readiness of an exact theme version using stored validation checks.",
+  "version": "1.2.0",
+  "description": "Prepare development stores, compare theme versions, inspect validation findings and manage review submissions with organization approval.",
   "author": {
     "name": "Tanqory",
     "url": "https://tanqory.com"
@@ -19,8 +19,8 @@
     "com.openai": {
       "interface": {
         "displayName": "Tanqory Partners",
-        "shortDescription": "Work with Tanqory partner development stores, theme versions, checks and theme submissions using OAuth.",
-        "longDescription": "Work with Tanqory partner development stores, theme versions, checks and theme submissions using OAuth. Assess the review readiness of an exact theme version using stored validation checks.",
+        "shortDescription": "Test themes and manage release reviews.",
+        "longDescription": "Prepare development stores, compare theme versions, inspect validation findings and manage review submissions with organization approval.",
         "developerName": "Tanqory",
         "category": "Productivity",
         "capabilities": [

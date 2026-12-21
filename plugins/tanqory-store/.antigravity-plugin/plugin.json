@@ -2,15 +2,24 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "tanqory-store",
   "displayName": "Tanqory Store",
-  "version": "1.1.2",
-  "description": "Read products, inventory and themes in your Tanqory store. Prepare changes for your approval through a store-scoped OAuth connection. Audit a storefront catalog contract with product, variant, price and inventory checks.",
+  "version": "1.2.0",
+  "description": "Build a store from a brief, migrate pages, preview theme drafts, and check catalog, SEO, campaigns, sales and conversion with merchant-approved access.",
   "suggestedPrompts": [
-    "Show my connected store and its currency.",
-    "Audit my test fixture against the selected store for SKU, price and available inventory.",
-    "Prepare one hidden draft product for my approval."
+    "Check what blocks launch for my store.",
+    "Compare mobile and desktop on my draft theme.",
+    "Review conversion for the last complete week."
   ],
-  "author": { "name": "Tanqory", "url": "https://tanqory.com" },
+  "author": {
+    "name": "Tanqory",
+    "url": "https://tanqory.com"
+  },
   "homepage": "https://docs.tanqory.com/connectors/",
   "repository": "https://github.com/tanqory/mcp-connectors",
-  "keywords": ["tanqory", "commerce", "store", "products", "inventory"]
+  "keywords": [
+    "tanqory",
+    "commerce",
+    "store",
+    "products",
+    "inventory"
+  ]
 }
