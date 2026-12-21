@@ -1,0 +1,504 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'none'; img-src 'self' file:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'"
+  />
+  <meta name="referrer" content="no-referrer" />
+  <title>Tanqory · Site drafts</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      background: #eff1ed;
+      color: #21372e;
+      font:
+        14px/1.5 system-ui,
+        sans-serif;
+    }
+    header,
+    .bar,
+    .pair {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    header,
+    .bar {
+      justify-content: space-between;
+    }
+    header {
+      background: #163e35;
+      color: white;
+      padding: 16px 3vw;
+    }
+    strong {
+      font-size: 21px;
+      letter-spacing: -0.04em;
+    }
+    button,
+    input,
+    select {
+      font: inherit;
+      color: inherit;
+      background: white;
+      border: 1px solid #cedad3;
+      padding: 8px 13px;
+      border-radius: 8px;
+    }
+    button {
+      cursor: pointer;
+      font-weight: 550;
+    }
+    button:hover,
+    button[aria-pressed="true"] {
+      background: #d6eee0;
+      color: #163e35;
+      border-color: #47816b;
+    }
+    button:disabled {
+      opacity: 0.47;
+      cursor: default;
+    }
+    header button {
+      background: #d4f3ba;
+      color: #17362a;
+      border: none;
+    }
+    main {
+      display: grid;
+      grid-template-columns: 265px minmax(0, 1fr);
+      min-height: calc(100vh - 72px);
+    }
+    aside {
+      background: #fafbf8;
+      padding: 18px;
+      border-right: 1px solid #d9dfd9;
+    }
+    #pages {
+      max-height: 62vh;
+      overflow: auto;
+    }
+    aside button,
+    aside input {
+      width: 100%;
+      display: block;
+      text-align: left;
+      overflow-wrap: anywhere;
+      margin: 6px 0;
+    }
+    aside button {
+      background: transparent;
+      border-color: transparent;
+      font-weight: 500;
+    }
+    section {
+      min-width: 0;
+      padding: 18px 3vw;
+    }
+    small,
+    label,
+    summary {
+      color: #48665b;
+      font-size: 13px;
+    }
+    #canvas {
+      margin: 18px auto;
+      background: white;
+      max-width: 1110px;
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 5px 18px #142f200c;
+    }
+    #canvas.phone {
+      max-width: 390px;
+    }
+    #screen {
+      padding: clamp(20px, 5%, 60px);
+      overflow-wrap: anywhere;
+      max-height: 66vh;
+      overflow-y: auto;
+    }
+    #screen h1 {
+      margin: 0 0 0.55em;
+      font-size: clamp(30px, 4vw, 55px);
+      letter-spacing: -0.04em;
+      line-height: 1.1;
+    }
+    #screen h2 {
+      font-size: 1.55em;
+    }
+    #screen p,
+    li {
+      font-size: 16px;
+    }
+    #screen img {
+      display: block;
+      max-width: 100%;
+      max-height: 400px;
+    }
+    [contenteditable] {
+      outline: 1px dashed transparent;
+      border-radius: 3px;
+      white-space: pre-wrap;
+      cursor: text;
+    }
+    [contenteditable]:hover {
+      outline-color: #8fa89f;
+    }
+    [contenteditable]:focus {
+      outline: 2px solid #287956;
+      outline-offset: 3px;
+    }
+    #screen [data-link] {
+      color: #15705c;
+      text-decoration: underline;
+    }
+    #path {
+      padding: 10px 18px;
+      background: #fafbf8;
+      border-bottom: 1px solid #e5ebe5;
+      color: #4c6057;
+      overflow-wrap: anywhere;
+    }
+    #status {
+      font-weight: 500;
+      overflow-wrap: anywhere;
+    }
+    .notice {
+      color: #9e4b2b;
+    }
+    summary {
+      cursor: pointer;
+    }
+    details {
+      margin: 12px 0;
+      overflow-wrap: anywhere;
+    }
+    @media (max-width: 760px) {
+      main {
+        display: block;
+      }
+      aside {
+        border: 0;
+        padding: 12px;
+      }
+      #pages {
+        display: flex;
+        gap: 4px;
+        max-height: 100px;
+      }
+      aside button {
+        min-width: 139px;
+        font-size: 13px;
+      }
+      section {
+        padding: 12px;
+      }
+      .bar {
+        gap: 12px;
+      }
+      #screen {
+        max-height: 56vh;
+      }
+    }
+  </style>
+  <header>
+    <div class="pair"><strong>Tanqory</strong><span> / Site drafts</span></div>
+    <span id="status" role="status">Local edits only</span
+    ><button id="save">Save edited project</button>
+  </header>
+  <main>
+    <aside>
+      <b id="count">Pages</b
+      ><input
+        id="search"
+        aria-label="Search pages"
+        placeholder="Search pages"
+      />
+      <div id="pages"></div>
+      <details>
+        <summary>Import report</summary>
+        <div id="report"></div>
+      </details>
+      <small
+        >Local preview of extracted content. Storefront styling and live data
+        come from the destination theme.</small
+      >
+    </aside>
+    <section>
+      <div class="bar">
+        <div class="pair">
+          <button id="desktop" aria-pressed="true">Desktop</button
+          ><button id="mobile" aria-pressed="false">Mobile</button>
+        </div>
+        <div class="pair">
+          <button id="undo" disabled>Undo</button
+          ><button id="redo" disabled>Redo</button
+          ><button id="add">Add text</button>
+        </div>
+      </div>
+      <div id="canvas">
+        <div id="path"></div>
+        <div id="screen"></div>
+      </div>
+      <small
+        >Click a title, paragraph, link label or image caption to edit in place.
+        Save a project copy before leaving. No changes are sent to your
+        store.</small
+      >
+      <details>
+        <summary>Reopen an edited project</summary>
+        <input
+          id="file"
+          type="file"
+          accept=".json"
+          aria-label="Load a saved project"
+        />
+        <p>
+          Only use your own exported project from this site. Keep index.html and
+          assets together.
+        </p>
+      </details>
+    </section>
+  </main>
+  <script id="payload" type="application/json">
+    "PROJECT_DATA"
+  </script>
+  <script>
+    "use strict";
+    const $ = (id) => document.getElementById(id),
+      make = (tag, parent, text) => {
+        let e = document.createElement(tag);
+        if (text != null) e.textContent = text;
+        parent.append(e);
+        return e;
+      };
+    let site = JSON.parse($("payload").textContent),
+      idx = 0,
+      changes = [],
+      future = [],
+      dirty = false;
+    const original = site.source;
+    function message(text) {
+      $("status").textContent = text;
+    }
+    function buttons() {
+      $("undo").disabled = !changes.length;
+      $("redo").disabled = !future.length;
+    }
+    function record(action) {
+      changes.push(action);
+      if (changes.length > 200) changes.shift();
+      future = [];
+      dirty = true;
+      buttons();
+      message("Unsaved edits");
+    }
+    function go(back) {
+      let from = back ? changes : future,
+        to = back ? future : changes,
+        a = from.pop();
+      if (!a) return;
+      idx = a.page;
+      if (a.add) {
+        if (back) site.pages[idx].blocks.pop();
+        else site.pages[idx].blocks.push(a.add);
+      } else a.item[a.key] = back ? a.prev : a.value;
+      to.push(a);
+      dirty = true;
+      message("Unsaved edits");
+      draw();
+    }
+    function field(tag, item, key, label) {
+      const el = make(tag, $("screen"), item[key]);
+      el.contentEditable = "plaintext-only";
+      el.setAttribute("role", "textbox");
+      el.setAttribute("aria-label", label);
+      let prev = item[key];
+      el.onkeydown = (e) => {
+        if (e.key === "Enter" && !e.isComposing) {
+          e.preventDefault();
+          el.blur();
+        }
+      };
+      el.oninput = () => {
+        dirty = true;
+        message("Unsaved edits");
+      };
+      el.onblur = () => {
+        const value = el.textContent.trim();
+        if (
+          (!value && item.tag !== "img") ||
+          (key === "title" && value.length > 255)
+        ) {
+          el.textContent = prev;
+          message("Check required text or title length");
+          return;
+        }
+        if (value !== prev) {
+          record({ page: idx, item, key, prev, value });
+          item[key] = value;
+          prev = value;
+          if (key === "title") {
+            const active = $("pages").querySelector("[aria-pressed=true]");
+            if (active) active.textContent = value;
+          }
+        }
+      };
+      return el;
+    }
+    function list() {
+      $("count").textContent = site.pages.length + " pages";
+      $("pages").replaceChildren();
+      site.pages.forEach((page, i) => {
+        if (
+          !(page.title + " " + page.handle)
+            .toLowerCase()
+            .includes($("search").value.toLowerCase())
+        )
+          return;
+        const b = make("button", $("pages"), page.title);
+        b.setAttribute("aria-pressed", String(i === idx));
+        b.onclick = () => {
+          idx = i;
+          draw();
+        };
+      });
+    }
+    function draw() {
+      list();
+      buttons();
+      const page = site.pages[idx];
+      $("path").textContent = "/pages/" + page.handle + "  ·  Hidden draft";
+      $("screen").replaceChildren();
+      field("h1", page, "title", "Page title");
+      for (const [n, b] of page.blocks.entries()) {
+        if (b.tag === "img") {
+          const src = site.images[b.url];
+          if (
+            typeof src === "string" &&
+            /^assets\/[0-9a-f]{64}\.(png|jpg|webp|gif)$/.test(src)
+          ) {
+            const img = make("img", $("screen"));
+            img.src = src;
+            img.alt = b.text;
+          } else make("small", $("screen"), "Image needs review");
+          field("small", b, "text", "Alt text " + (n + 1));
+          continue;
+        }
+        const tag = [
+          "h2",
+          "h3",
+          "h4",
+          "h5",
+          "h6",
+          "p",
+          "li",
+          "blockquote",
+          "pre",
+        ].includes(b.tag)
+          ? b.tag
+          : b.tag === "h1"
+            ? "h2"
+            : "p";
+        const el = field(tag, b, "text", "Block " + (n + 1));
+        if (b.tag === "a") {
+          el.dataset.link = "true";
+          el.title = b.url;
+        }
+      }
+      $("screen").scrollTop = 0;
+      $("report").replaceChildren();
+      const unr = Object.values(site.images).filter((v) => !v).length;
+      make(
+        "p",
+        $("report"),
+        site.issues.length +
+          " issues · " +
+          site.queued.length +
+          " queued · " +
+          unr +
+          " unavailable images · " +
+          site.navigation.length +
+          " menu links",
+      );
+      for (const i of site.issues.slice(0, 30))
+        make("p", $("report"), i.reason + " · " + i.url);
+    }
+    for (const mode of ["desktop", "mobile"])
+      $(mode).onclick = () => {
+        $("canvas").classList.toggle("phone", mode === "mobile");
+        for (const k of ["desktop", "mobile"])
+          $(k).setAttribute("aria-pressed", String(k === mode));
+      };
+    $("undo").onclick = () => go(true);
+    $("redo").onclick = () => go(false);
+    $("search").oninput = list;
+    $("add").onclick = () => {
+      const add = { tag: "p", text: "New text" };
+      site.pages[idx].blocks.push(add);
+      record({ page: idx, add });
+      draw();
+      $("screen").lastChild.focus();
+    };
+    $("save").onclick = () => {
+      const link = document.createElement("a");
+      link.href = URL.createObjectURL(
+        new Blob([JSON.stringify(site, null, 2)], { type: "application/json" }),
+      );
+      link.download = "site-edited.json";
+      link.click();
+      setTimeout(() => URL.revokeObjectURL(link.href), 2000);
+      dirty = false;
+      message("Project download requested");
+    };
+    $("file").onchange = async (e) => {
+      const f = e.target.files[0];
+      if (!f) return;
+      e.target.value = "";
+      try {
+        if (dirty || f.size > 220000000) throw Error();
+        const copy = JSON.parse(await f.text());
+        if (
+          copy.format !== "tanqory-site-1" ||
+          copy.source !== original ||
+          !copy.pages?.length ||
+          !copy.pages.every(
+            (p) =>
+              typeof p.title === "string" &&
+              typeof p.handle === "string" &&
+              Array.isArray(p.blocks) &&
+              p.blocks.every((b) => typeof b?.text === "string"),
+          ) ||
+          !copy.images ||
+          !Array.isArray(copy.issues) ||
+          !Array.isArray(copy.queued) ||
+          !Array.isArray(copy.navigation)
+        )
+          throw Error();
+        site = copy;
+        idx = 0;
+        changes = [];
+        future = [];
+        $("search").value = "";
+        message("Loaded saved project");
+        draw();
+      } catch {
+        message("Save first, then select a valid project from this site.");
+      }
+    };
+    window.onbeforeunload = (e) => {
+      if (dirty) {
+        e.preventDefault();
+        e.returnValue = "";
+      }
+    };
+    draw();
+  </script>
+</html>

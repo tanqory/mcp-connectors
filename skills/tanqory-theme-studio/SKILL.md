@@ -16,3 +16,9 @@ For a change, show the exact target and proposed effect, then follow the tool's 
 5. Only on an explicit go-live request after the merchant reviews the preview, call `theme_publish` for the exact eligible draft. Verify the active ID with `theme_get`. If publication is dashboard-only, identify that step. Saving a draft does not publish it.
 
 Example request — Shorten my homepage hero, show both screen sizes and the file changes, and keep an undo plan.
+
+## Edit from the preview
+
+On supported MCP Apps hosts, open a home, cart or search preview of an AI draft with `theme_preview_screenshot`. Use **Edit live preview** to edit supported plain text in the section cards. Review the proposed changes and validation result, then **Confirm and save draft** only with merchant approval. Read back the draft and refresh both captures. Stop on stale content, missing permissions or an unclear save result. Retain the original files for recovery.
+
+For the rendered canvas choose **Open full live editor** if available, or open Themes in the selected store and edit that draft in Studio. The screenshot is a capture. Do not open another store, change published content or use an expiring preview URL as an editor URL.

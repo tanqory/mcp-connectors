@@ -1,6 +1,35 @@
 # Tanqory workflow helpers
 
-Run locally with Python 3.10 or newer. This companion prepares inputs for review. It holds no tokens and makes no changes to a shop or a submission. Only a migration from a public URL uses the network. Keep business inputs and generated plans private. Use the appropriate Tanqory plugin to verify the target and apply a reviewed change.
+Run locally with Python 3.10 or newer. Planning and comparison commands operate locally. The site crawler makes public HTTPS requests and the separate importer connects to one store over OAuth. Keep projects, plans, receipts and private inputs off public repositories.
+
+## Move site content from a URL
+
+Download the [workflow ZIP](https://github.com/tanqory/mcp-connectors/releases/download/plugins-v1.3.0/tanqory-workflows-1.3.0.zip), extract it and open a terminal inside that folder. Substitute your own authorized public HTTPS site and choose a new directory.
+
+```sh
+python3 tanqory_site.py https://example.org/ draft --authorized
+```
+
+- The crawler uses robots.txt, sitemaps and links from the same origin. The default limits are 250 page requests and 250 images. Set `--pages` and `--images` up to 5000 each, subject to a 200 MiB total budget. Choose `--under-path` to restrict pages to the starting path. URLs with query strings, account and checkout routes, external media and content requiring scripts need a separate review.
+- Open **draft/index.html** locally. Click a heading, paragraph, link label or image description, edit and check Mobile and Desktop. Undo and Redo work within the session. Save an edited copy as **draft/site-edited.json** next to site.json and assets/. You can reopen that copy from the editor. The preview shows extracted content in a neutral layout.
+- Review the original project in site.json, especially issues, queued pages, limitsReached, ignored links, missing images and navigation. Compare the URL list with your source export. pages.json is the initial text plan. The importer rebuilds the plan from the project you select. redirects.json maps original URLs to proposed /pages/ paths. A homepage is imported as a content page. Configure navigation, theme layout, redirects and DNS separately.
+- Only continue after reviewing content and reuse rights. Replace my-shop below with your exact store handle. Use site.json if there were no edits.
+
+```sh
+python3 tanqory_import.py draft/site-edited.json --store my-shop --text-only
+```
+
+Use `--owned-images` in place of `--text-only` for images that you own. All referenced images need a local copy, alt text and a PNG, JPEG or WebP file within 3 MiB. Uploaded media can have a public URL even before pages go live. The importer requests read_products, read_content and write_content, plus write_themes for media. Check the requested store in your browser. Type the handle to approve that target and SAVE for each intended change. Enter stops before the next change.
+
+Existing handles block creation. Each created page must be hidden. The importer checks the IDs and visibility again, and stores a local receipt keyed by project contents, target and media mode. Check the admin before retrying any uncertain write. Reuse the same project, mode, directory and receipt to resume verified work. Revoke Tanqory Site Import in account security when finished.
+
+The final receipt includes menuPlan with proposed add_menu_links inputs grouped by menu and verified page ID. Review skipped URLs and duplicate destinations. Apply approved links through Store only after their pages are ready for public traffic.
+
+Rebuild dynamic widgets, styling, forms and scripts separately. Use a verified catalog export for product and inventory data. Orders, accounts, credentials and payment data are outside this import.
+
+## Edit a theme draft
+
+In an MCP Apps client with tool access, request a home, cart or search screenshot of an AI draft. Choose **Edit live preview**, change text in a section card, review the diff and approve the draft save. Inspect the refreshed images. **Open full live editor** opens Studio on clients with link support. In Partners use **Development store themes** from the version checks, then select the installed draft in the authorized development store. Use a separate Store grant for its MCP tools.
 
 ## Build a Store plan
 
