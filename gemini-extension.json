@@ -1,7 +1,7 @@
 {
   "name": "tanqory",
-  "version": "1.0.1",
-  "description": "Tanqory store and partner tools through merchant-approved OAuth connections.",
+  "version": "1.1.0",
+  "description": "Connect Tanqory Store and Tanqory Partners via OAuth. Audit catalog data against expected SKUs, prices and stock, or check a theme version before review.",
   "mcpServers": {
     "tanqory-store": {
       "url": "https://mcp.tanqory.com",

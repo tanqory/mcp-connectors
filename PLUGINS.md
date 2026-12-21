@@ -18,6 +18,52 @@ The shared source packages from 1.1.1 onward contain only the Claude Directory l
 
 The [release page](https://github.com/tanqory/mcp-connectors/releases/tag/plugins-v1.1.2) includes checksums and standalone Qwen Code extensions. These archives contain the original package files, including their manifests, skills and license. For a client that installs from a local folder, extract the selected ZIP to a folder and follow its setup steps below. For a client that installs from a repository marketplace, follow that client’s repository instructions. Sign in to Tanqory and review access when you connect.
 
+## Claude
+
+Open the published plugin for [Tanqory Store](https://claude.ai/customize/plugins/id/9dca08aa-dfcb-4da5-afda-ce2a82d03bdf%40anthropic-plugin-directory?via=directory) or [Tanqory Partners](https://claude.ai/customize/plugins/id/538566f8-ab0b-489c-93b2-11edeec4240f%40anthropic-plugin-directory?via=directory). Sign in, check the publisher **TANQORY PTE. LTD.**, and use **Add** if available. Workspace policy and catalog visibility can affect access. If the plugin is unavailable, use [Claude Code](#claude-code) or a [custom MCP connection](README.md#choose-a-server) where permitted.
+
+## Perplexity Computer
+
+On [Plugins](https://www.perplexity.ai/plugins), choose **Add custom** → **Import plugin from GitHub**. Paste one folder URL. Each folder includes one skill and its corresponding MCP server.
+
+- Store — `https://github.com/tanqory/mcp-connectors/tree/main/plugins/tanqory-store`
+- Partners — `https://github.com/tanqory/mcp-connectors/tree/main/plugins/tanqory-partners`
+
+Alternatively, choose **Upload plugin or skill** and select a [portable ZIP](#portable-downloads). Check the imported name, skill and server address before connecting. Follow [Perplexity’s import instructions](https://www.perplexity.ai/help-center/en/articles/2026100802-create-or-upload-a-custom-plugin) for organization permissions. A custom import is available to the importing user or organization.
+
+## Gemini CLI
+
+Find [Tanqory in the Gemini CLI gallery](https://geminicli.com/extensions/?name=tanqorymcp-connectors). Install the combined extension once, or run `gemini extensions update tanqory` if it is already installed.
+
+```sh
+gemini extensions install https://github.com/tanqory/mcp-connectors
+gemini extensions list
+```
+
+Restart Gemini CLI. Version 1.1.0 includes two skills. Use `/mcp list` to inspect the servers. Authenticate only the one you intend to use.
+
+- Store — `/mcp auth tanqory-store`. Ask the catalog contract skill to compare a test SKU, price and available stock with your expected values.
+- Partners — `/mcp auth tanqory-partners`. Ask the theme review readiness skill to summarize the checks on a specified theme version.
+
+The extension works in Gemini CLI. Gemini web and [Antigravity](#google-antigravity) have separate installation paths.
+
+## Portable downloads
+
+These ZIPs include the Agent Plugins manifest, an MCP configuration, one read-only workflow skill with its example, and the license. They contain no credentials. Choose a single service.
+
+- [Tanqory Store 1.1.2 portable ZIP](https://github.com/tanqory/mcp-connectors/releases/download/portable-v1.1.2/tanqory-store-portable-1.1.2.zip)
+- [Tanqory Partners 1.1.2 portable ZIP](https://github.com/tanqory/mcp-connectors/releases/download/portable-v1.1.2/tanqory-partners-portable-1.1.2.zip)
+- [SHA-256 checksums](https://github.com/tanqory/mcp-connectors/releases/download/portable-v1.1.2/SHA256SUMS.txt)
+
+## Mistral Vibe Code
+
+Extract a [portable ZIP](#portable-downloads) into a new plugin directory. If a directory already exists, review its contents before updating. Keep `plugin.json`, `mcp.json` and `skills/` immediately inside the directory.
+
+- Store — `~/.vibe/plugins/tanqory-store/`. Run `/tanqory-store:tanqory-catalog-contract` with a catalog fixture.
+- Partners — `~/.vibe/plugins/tanqory-partners/`. Run `/tanqory-partners:tanqory-theme-review-readiness` with your theme version.
+
+Start a new Vibe Code session and check `/plugins`. Review the server and complete Tanqory OAuth when prompted. If the client cannot authenticate, stop before requesting store data. See [Mistral’s plugin guide](https://docs.mistral.ai/vibe/code/cli/plugins). A local plugin and a Mistral Studio connector are managed separately.
+
 ## VS Code
 
 [Install Store](https://vscode.dev/redirect?url=vscode%3A%2F%2Fchat-plugin%2Finstall%3Fsource%3Dtanqory%252Fmcp-connectors%26plugin%3Dtanqory-store) · [Install Partners](https://vscode.dev/redirect?url=vscode%3A%2F%2Fchat-plugin%2Finstall%3Fsource%3Dtanqory%252Fmcp-connectors%26plugin%3Dtanqory-partners) · [Browse the Tanqory marketplace](https://vscode.dev/redirect?url=vscode%3A%2F%2Fchat-plugin%2Fadd-marketplace%3Fref%3Dtanqory%252Fmcp-connectors)
@@ -121,6 +167,11 @@ From the repository root, run `kiro-cli powers install ./powers/tanqory-store` f
 Choose the [Store or Partners extension](QWEN.md#install-a-project-extension). Each extension includes one remote server and requests its own OAuth scopes. The project installation keeps the extension disabled in other projects on a fresh profile.
 
 ## Cursor
+
+For an editor that allows [local plugins](https://cursor.com/docs/plugins), extract the **full** [plugin bundle](#download-the-plugin-bundles) and put the folder containing `.cursor-plugin/plugin.json`, `.mcp.json` and `skills/` in `~/.cursor/plugins/local/tanqory-store/` or `~/.cursor/plugins/local/tanqory-partners/`. Confirm the plugin is listed in the editor after reloading. Use the full bundle for this path. The portable ZIP omits editor-specific files.
+
+For an MCP-only connection, use the links below instead.
+
 
 Add [Store](https://cursor.com/install-mcp?name=tanqory-store&config=eyJ1cmwiOiJodHRwczovL21jcC50YW5xb3J5LmNvbSJ9) or [Partners](https://cursor.com/install-mcp?name=tanqory-partners&config=eyJ1cmwiOiJodHRwczovL21jcC50YW5xb3J5LmNvbS9wYXJ0bmVycyJ9) as a remote MCP server. Check the name and URL in Cursor. If registration fails, see the [current connection notes](DIRECTORIES.md#connect-directly).
 

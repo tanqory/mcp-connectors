@@ -4,6 +4,25 @@
 
 [Set up Store](#set-up-the-tanqory-store-mcp-server) · [Set up Partners](#set-up-the-tanqory-partners-mcp-server) · [Find a connector](#find-a-connector) · [Choose your client](#client-setup) · [Download plugin bundles](https://github.com/tanqory/mcp-connectors/releases/tag/plugins-v1.1.2)
 
+## Install from Tanqory
+
+Choose a service first. Store uses one shop. Partners uses a partner organization. Each requires separate consent. These are direct installation options from Tanqory. Search results in each vendor’s catalog may differ.
+
+| Client | Tanqory Store | Tanqory Partners |
+| --- | --- | --- |
+| OpenAI | [Store plugin for Codex](CODEX.md#install-from-the-tanqory-marketplace) | [Partners plugin for Codex](CODEX.md#install-from-the-tanqory-marketplace) |
+| Claude | [Store in Claude](PLUGINS.md#claude) | [Partners in Claude](PLUGINS.md#claude) |
+| Perplexity Computer | [Import Store](PLUGINS.md#perplexity-computer) | [Import Partners](PLUGINS.md#perplexity-computer) |
+| Google | [Gemini CLI](PLUGINS.md#gemini-cli) or [Antigravity](PLUGINS.md#google-antigravity) | [Gemini CLI](PLUGINS.md#gemini-cli) or [Antigravity](PLUGINS.md#google-antigravity) |
+| Cursor | [Store plugin or MCP](PLUGINS.md#cursor) | [Partners plugin or MCP](PLUGINS.md#cursor) |
+| GitHub Copilot | [Store plugin](PLUGINS.md#github-copilot-app) | [Partners plugin](PLUGINS.md#github-copilot-app) |
+| Microsoft VS Code | [Store plugin](PLUGINS.md#vs-code) or [MCP manifest](registry/store.server.json) | [Partners plugin](PLUGINS.md#vs-code) or [MCP manifest](registry/partners.server.json) |
+| AWS Kiro | [Store Power](https://github.com/tanqory/kiro-tanqory-store) | [Partners Power](https://github.com/tanqory/kiro-tanqory-partners) |
+| Slackbot | [Store setup for admins](SLACK.md) · testing only | [Partners setup for admins](SLACK.md) · testing only |
+| Mistral Vibe Code | [Store plugin](PLUGINS.md#mistral-vibe-code) | [Partners plugin](PLUGINS.md#mistral-vibe-code) |
+
+For custom MCP connections, use the Store or Partners URL below. Install each service once per client. A VS Code plugin does not enroll a Microsoft 365 tenant. Kiro Powers are distributed separately from AWS Marketplace.
+
 ## Set up the Tanqory Store MCP server
 
 1. In an MCP client that supports Streamable HTTP and OAuth 2.1, add a remote server named `tanqory-store` with the URL `https://mcp.tanqory.com`. No local server installation is required.
@@ -71,7 +90,7 @@ In Claude, check that **TANQORY PTE. LTD.** is the publisher and review the perm
 - **VS Code (editor-managed)** — Open [Tanqory Store](https://vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522tanqory-store%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fmcp.tanqory.com%2522%257D) or [Tanqory Partners](https://vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522tanqory-partners%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fmcp.tanqory.com%252Fpartners%2522%257D) to review the server before installing. For manual setup, use the [VS Code configuration](clients/vscode.mcp.json). Check the requested permissions when you sign in with Tanqory.
 - **GitHub Copilot (native)** — Merge the server you need from the [Copilot configuration](clients/copilot.mcp-config.json) into `~/.copilot/mcp-config.json` or a trusted workspace’s `.mcp.json`. The template exposes all tools allowed by your grant.
 - **Codex CLI** — Follow the [Codex setup guide](CODEX.md). The starter configuration limits available tools to reading shop details or listing partner organizations. Check the requested OAuth permissions separately.
-- **Cursor** — Add [Tanqory Store](https://cursor.com/install-mcp?name=tanqory-store&config=eyJ1cmwiOiJodHRwczovL21jcC50YW5xb3J5LmNvbSJ9) or [Tanqory Partners](https://cursor.com/install-mcp?name=tanqory-partners&config=eyJ1cmwiOiJodHRwczovL21jcC50YW5xb3J5LmNvbS9wYXJ0bmVycyJ9). Cursor will show the server name and URL. Review the permissions during OAuth. For manual setup, copy just the connection you need from [the Cursor configuration](clients/cursor.mcp.json). In a 14 December check, Cursor CLI reached sign-in for Partners but could not register Store. The install links set up the URL only.
+- **Cursor** — Add [Tanqory Store](https://cursor.com/install-mcp?name=tanqory-store&config=eyJ1cmwiOiJodHRwczovL21jcC50YW5xb3J5LmNvbSJ9) or [Tanqory Partners](https://cursor.com/install-mcp?name=tanqory-partners&config=eyJ1cmwiOiJodHRwczovL21jcC50YW5xb3J5LmNvbS9wYXJ0bmVycyJ9). Cursor will show the server name and URL. Review the permissions during OAuth. For manual setup, copy just the connection you need from [the Cursor configuration](clients/cursor.mcp.json). The install links set up the URL only. For a plugin with a workflow skill, see [Cursor plugin setup](PLUGINS.md#cursor).
 - **Gemini CLI** — Review the [extension manifest](gemini-extension.json). Run `gemini extensions install https://github.com/tanqory/mcp-connectors` once for both servers. Restart Gemini CLI and run `/mcp list`. Sign in only for the service you want to use with `/mcp auth tanqory-store` or `/mcp auth tanqory-partners`. Check the requested access before approving.
 - **Google Antigravity** — Choose [Store](plugins/tanqory-store) or [Partners](plugins/tanqory-partners). Each plugin includes its own Antigravity manifest and MCP configuration. For manual setup, copy the entry you need from [the configuration file](clients/antigravity.mcp_config.json) into the MCP settings in Customizations. Use one setup method per connection.
 - Devin CLI / Devin Local: follow [Devin setup](DEVIN.md) and copy only the required entry from `clients/devin.mcp_config.json`. Check the actual consent screen. Devin CLI 3000.17.16 requested additional permissions in a Store test. Cancel if the request exceeds the access you intend to grant.
@@ -114,7 +133,7 @@ For help with Tanqory Store or Tanqory Partners, email [support@tanqory.com](mai
 
 See the [reviewer test plan](REVIEW_TEST_PLAN.md) for proposed checks and the limits of these results.
 
-In Claude web, store-scoped OAuth discovery returned 68 tools, 4 prompts and 10 resources. An isolated synthetic DRAFT product was created only after its preview was approved, and the actual server read-back confirmed its persisted DRAFT state. Store identity, populated product search, product details, no-match search and collection listing were exercised. These checks do not establish all-tool coverage or compatibility in other clients. The publisher application has been received by Cursor; review and publication are pending.
+In Claude web, store-scoped OAuth discovery returned 68 tools, 4 prompts and 10 resources. An isolated synthetic DRAFT product was created only after its preview was approved, and the actual server read-back confirmed its persisted DRAFT state. Store identity, populated product search, product details, no-match search and collection listing were exercised. These checks do not establish all-tool coverage or compatibility in other clients. Cursor received the publisher application. For direct installation, see [Cursor setup](PLUGINS.md#cursor).
 
 Additional read-only Claude checks exercised stock levels, location listing, a missing product, theme listing, content listing, online-store status and selling-readiness checks. Expanded server responses confirmed zero stock for the synthetic fixture, a null missing-product result and six themes separated into live/draft roles. No additional records were created or published.
 
