@@ -1,0 +1,4 @@
+sku,location,product_handle,variant_id,price,currency,available
+TQ-001,warehouse-a,example-tee,variant-001,24.90,USD,12
+TQ-001,warehouse-b,example-tee,variant-001,24.90,USD,4
+TQ-002,warehouse-a,example-cap,variant-002,15.00,USD,3

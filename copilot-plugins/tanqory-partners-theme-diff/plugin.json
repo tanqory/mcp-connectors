@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "tanqory-partners-theme-diff",
+  "version": "1.0.0",
+  "description": "Compare local Tanqory theme release directories or ZIP artifacts by content hash, detect unsafe package paths, and produce reproducible file-level release evidence before upload.",
+  "author": {
+    "name": "Tanqory",
+    "url": "https://tanqory.com"
+  },
+  "homepage": "https://docs.tanqory.com/connectors/tools/",
+  "repository": "https://github.com/tanqory/mcp-connectors",
+  "license": "Proprietary",
+  "keywords": ["tanqory", "themes", "artifact", "release", "diff", "packaging"]
+}
