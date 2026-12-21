@@ -5,8 +5,8 @@
     "email": "support@tanqory.com"
   },
   "metadata": {
-    "description": "Connect GitHub Copilot to a Tanqory store or partner organization with separate OAuth permissions.",
-    "version": "1.1.2"
+    "description": "Connect GitHub Copilot to a Tanqory store or partner organization, or use offline catalog reconciliation and theme artifact comparison skills.",
+    "version": "1.1.3"
   },
   "plugins": [
     {
@@ -20,6 +20,18 @@
       "description": "Work with Tanqory partner development stores, theme versions, checks and theme submissions using OAuth. Assess the review readiness of an exact theme version using stored validation checks.",
       "version": "1.1.2",
       "source": "./plugins/tanqory-partners"
+    },
+    {
+      "name": "tanqory-store-catalog-audit",
+      "description": "Reconcile local catalog and inventory CSV snapshots with a deterministic offline comparison.",
+      "version": "1.0.0",
+      "source": "./copilot-plugins/tanqory-store-catalog-audit"
+    },
+    {
+      "name": "tanqory-partners-theme-diff",
+      "description": "Compare local theme release artifacts by file content and validate package paths before review.",
+      "version": "1.0.0",
+      "source": "./copilot-plugins/tanqory-partners-theme-diff"
     }
   ]
 }

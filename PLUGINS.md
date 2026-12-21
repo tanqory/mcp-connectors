@@ -46,13 +46,13 @@ To install from a terminal, add the marketplace once with `claude plugin marketp
 
 1. Open **Customize** and select marketplace settings beside the marketplace list.
 2. Add the repository `tanqory/mcp-connectors` or its URL `https://github.com/tanqory/mcp-connectors`.
-3. In **Browse**, search for `tanqory-store` or `tanqory-partners`. Check the source and select **Install** for the plugin you need.
+3. In **Browse**, search for `tanqory-store` or `tanqory-partners`. Check the source and select **Install** for the connector or local audit skill you need.
 
 This adds [Tanqory’s catalog](.github/plugin/marketplace.json) to your app. Availability depends on your client and organization policy. See [GitHub’s marketplace instructions](https://docs.github.com/en/copilot/how-tos/github-copilot-app/customize-github-copilot-app#adding-a-plugin-marketplace).
 
 ## GitHub Copilot CLI
 
-Add the Tanqory marketplace once, then browse its two plugins.
+Add the Tanqory marketplace once, then browse its connectors and local audit plugins.
 
 ```sh
 copilot plugin marketplace add tanqory/mcp-connectors
@@ -60,6 +60,11 @@ copilot plugin marketplace browse tanqory
 ```
 
 Choose `copilot plugin install tanqory-store@tanqory` or `copilot plugin install tanqory-partners@tanqory`. Use `copilot plugin list` to confirm installation and `copilot mcp list` to check the server. This uses the [repository marketplace](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/plugins-finding-installing) independently of the GitHub MCP Registry.
+
+Two additional Copilot plugins run entirely on developer-supplied local files with Python 3.10 or newer. Install them alongside a connector or use them without a Tanqory session.
+
+- [Store Catalog Audit](copilot-plugins/tanqory-store-catalog-audit/README.md) compares local CSV catalog and inventory snapshots. Install with `copilot plugin install tanqory-store-catalog-audit@tanqory`.
+- [Partners Theme Diff](copilot-plugins/tanqory-partners-theme-diff/README.md) compares local theme directories or ZIPs by file hashes before upload. Install with `copilot plugin install tanqory-partners-theme-diff@tanqory`.
 
 ## Codex CLI
 
