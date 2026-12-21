@@ -1,0 +1,17 @@
+[[mcp_servers]]
+url = "https://mcp.tanqory.com"
+name = "tanqory-store"
+transport = "streamable-http"
+
+[mcp_servers.auth]
+type = "oauth"
+scopes = []
+
+[[mcp_servers]]
+url = "https://mcp.tanqory.com/partners"
+name = "tanqory-partners"
+transport = "streamable-http"
+
+[mcp_servers.auth]
+type = "oauth"
+scopes = []
