@@ -7,9 +7,9 @@
   "plugins": [
     {
       "name": "tanqory-store",
-      "description": "Work with products, orders, customers, pages and themes in one Tanqory store with merchant-approved OAuth access. Audit a storefront catalog contract with product, variant, price and inventory checks.",
+      "description": "Build a store from a brief, migrate pages, preview theme drafts, and check catalog, SEO, campaigns, sales and conversion with merchant-approved access.",
       "category": "productivity",
-      "version": "1.1.2",
+      "version": "1.2.0",
       "author": {
         "name": "Tanqory",
         "url": "https://tanqory.com"
@@ -27,9 +27,9 @@
     },
     {
       "name": "tanqory-partners",
-      "description": "Work with Tanqory partner development stores, theme versions, checks and theme submissions using OAuth. Assess the review readiness of an exact theme version using stored validation checks.",
+      "description": "Prepare development stores, compare theme versions, inspect validation findings and manage review submissions with organization approval.",
       "category": "productivity",
-      "version": "1.1.2",
+      "version": "1.2.0",
       "author": {
         "name": "Tanqory",
         "url": "https://tanqory.com"

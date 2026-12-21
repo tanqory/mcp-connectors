@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "tanqory-store",
-  "version": "1.1.2",
-  "description": "Work with products, orders, customers, pages and themes in one Tanqory store with merchant-approved OAuth access. Audit a storefront catalog contract with product, variant, price and inventory checks.",
+  "version": "1.2.0",
+  "description": "Build a store from a brief, migrate pages, preview theme drafts, and check catalog, SEO, campaigns, sales and conversion with merchant-approved access.",
   "author": {
     "name": "Tanqory",
     "url": "https://tanqory.com"
@@ -19,8 +19,8 @@
     "com.openai": {
       "interface": {
         "displayName": "Tanqory Store",
-        "shortDescription": "Work with products, orders, customers, pages and themes in one Tanqory store with merchant-approved OAuth access.",
-        "longDescription": "Work with products, orders, customers, pages and themes in one Tanqory store with merchant-approved OAuth access. Audit a storefront catalog contract with product, variant, price and inventory checks.",
+        "shortDescription": "Build and improve a store with approved changes.",
+        "longDescription": "Build a store from a brief, migrate pages, preview theme drafts, and check catalog, SEO, campaigns, sales and conversion with merchant-approved access.",
         "developerName": "Tanqory",
         "category": "Productivity",
         "capabilities": [
