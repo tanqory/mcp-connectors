@@ -57,12 +57,37 @@ These ZIPs include the Agent Plugins manifest, an MCP configuration, one read-on
 
 ## Mistral Vibe Code
 
-Extract a [portable ZIP](#portable-downloads) into a new plugin directory. If a directory already exists, review its contents before updating. Keep `plugin.json`, `mcp.json` and `skills/` immediately inside the directory.
+### Install a plugin with its skill and MCP server
 
-- Store — `~/.vibe/plugins/tanqory-store/`. Run `/tanqory-store:tanqory-catalog-contract` with a catalog fixture.
-- Partners — `~/.vibe/plugins/tanqory-partners/`. Run `/tanqory-partners:tanqory-theme-review-readiness` with your theme version.
+Download [install-vibe.py](https://raw.githubusercontent.com/tanqory/mcp-connectors/main/clients/install-vibe.py), review the script and run one command from the download folder with Python 3.9 or later.
 
-Start a new Vibe Code session and check `/plugins`. Review the server and complete Tanqory OAuth when prompted. If the client cannot authenticate, stop before requesting store data. See [Mistral’s plugin guide](https://docs.mistral.ai/vibe/code/cli/plugins). A local plugin and a Mistral Studio connector are managed separately.
+```sh
+python3 install-vibe.py both
+```
+
+For just one plugin, replace `both` with `store` or `partners`. The [installer](clients/install-vibe.py) checks the published SHA-256 digest, author and endpoint for each 1.1.2 ZIP. It uses `$VIBE_HOME/plugins` or `~/.vibe/plugins` and stops if a destination already exists. No credentials are needed to install the files.
+
+For manual installation, extract a [portable ZIP](#portable-downloads) into a new `tanqory-store` or `tanqory-partners` folder under that plugins directory. Keep `plugin.json`, `mcp.json` and `skills/` immediately inside it.
+
+### Add MCP only
+
+Skip this step if you installed the plugin for the same server. Run either or both commands in a terminal. For manual configuration, merge just the required entries from [the Vibe configuration](clients/vibe.config.toml) into your existing `config.toml`.
+
+```sh
+vibe mcp add tanqory-store --url https://mcp.tanqory.com --no-login
+vibe mcp add tanqory-partners --url https://mcp.tanqory.com/partners --no-login
+```
+
+### Connect and check access
+
+Start a new Vibe session. For plugins, check `/plugins` for Tanqory. Run the login command for the service you added. Review the organization or store and permissions before granting access. Check `/mcp status` before asking for data.
+
+| Service | Login in Vibe | First read | Optional plugin skill |
+| --- | --- | --- | --- |
+| Store | `/mcp login tanqory-store` | Ask for the selected shop's name and currency. | `/tanqory-store:tanqory-catalog-contract` with a catalog fixture |
+| Partners | `/mcp login tanqory-partners` | Ask for the names of your partner organizations. | `/tanqory-partners:tanqory-theme-review-readiness` with a theme version |
+
+If authentication fails, stop before requesting any account data. Vibe local installs and the Studio Marketplace have separate availability. See Mistral's [plugin guide](https://docs.mistral.ai/vibe/code/cli/plugins) and [MCP guide](https://docs.mistral.ai/vibe/code/cli/mcp-servers).
 
 ## VS Code
 
