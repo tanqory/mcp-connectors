@@ -41,3 +41,15 @@ python3 -m unittest -v test_workflows
 ```
 
 The report uses the 15 stored checks. Verify the listing and active submission independently in Partners. A successful status here does not submit a release.
+
+## Compare previews and request edits
+
+Download [tanqory-review.html](tanqory-review.html) and open the saved file locally in a browser. No server, account credentials or external libraries are required. Keep captures, reports and the resulting brief private.
+
+1. Select Desktop, load before and after captures of the same page at the same dimensions, and drag the divider. Repeat for Mobile. Different dimensions align by width and may shift positions.
+2. Click a point, name the page or section and enter a change request in your own language. Choose Add note. Undo note removes the last request. Save review brief downloads the notes as plain text without images, links from the preview field or the report.
+3. Choose Open report to inspect the JSON saved from the diff or compare command above. The report is a snapshot, so verify the target and latest checks before deciding to act.
+4. Store owners can paste the stable previewLink from theme_preview_url to open the signed-in Tanqory Admin preview of the latest saved draft in a separate tab. Do not enter temporary URLs, tokens or passwords. To verify another edit, load fresh captures.
+5. Give only reviewed feedback to the appropriate plugin. Ask Store to prepare draft changes, or Partners to check a development installation. Nothing on this page writes to a store, installs a theme, submits a version or publishes a listing.
+
+Supported inputs are local PNG, JPEG and WebP captures (up to 12 MB and 40 megapixels each) and JSON reports up to 2 MB. No files are uploaded. Closing or refreshing the page clears its in-memory records.
