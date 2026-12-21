@@ -241,3 +241,5 @@ Store connects to `https://mcp.tanqory.com`. Partners connects to `https://mcp.t
 For a first read, ask for the connected shop name or ask which partner organizations you can access.
 
 For help, email [Tanqory Support](mailto:support@tanqory.com) with the client name and connector. Leave out tokens, passwords and customer data.
+
+[Compare desktop and mobile captures and annotate draft changes locally](clients/workflows/README.md#compare-previews-and-request-edits).
