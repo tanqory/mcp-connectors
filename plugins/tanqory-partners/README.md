@@ -42,7 +42,7 @@ The [package version](plugin.json) tracks these connection files. Tanqory update
 
 [Support site](https://tanqory.com/contact) · [Security reports](mailto:security@tanqory.com) · [License](LICENSE)
 
-## Workflows in 1.2.0
+## Workflows in 1.3.0
 
 - [Compare versions and prepare recovery](skills/tanqory-partner-compare/SKILL.md)
 - [Hand a staged storefront to the merchant](skills/tanqory-partner-handoff/SKILL.md)

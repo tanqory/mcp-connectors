@@ -16,3 +16,7 @@ Resolve the theme via `partner_theme_list` and the exact version via `partner_th
 For visual review use a separate authorized Store connection for this development store. Match the store identity before reading its theme and requesting desktop and mobile views. A draft installed by a partner may require previewing from the development dashboard. Never use the merchant's live store as a fallback.
 
 Example request — Prepare a development store with the available fashion sample set and check the requested theme version there.
+
+## Inspect the installed draft
+
+When a version check exposes development installs, use **Development store themes** for the approved store on clients that support links. Match the installed draft and version in the signed-in admin before opening Studio. If a Store preview is needed, connect Store to that same development store separately. Confirm scope and target again. A Partners grant alone does not authorize Store edits.

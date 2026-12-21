@@ -9,11 +9,11 @@ from tempfile import TemporaryDirectory
 from urllib.request import urlopen
 from zipfile import ZipFile
 
-VERSION = "1.2.0"
+VERSION = "1.3.0"
 BASE = f"https://github.com/tanqory/mcp-connectors/releases/download/plugins-v{VERSION}"
 DIGEST = {
-    "store": "3f2b4be1cbedf00acda6e0e5ca107555da1ff022944d046b8b43334a99bb8b4d",
-    "partners": "e56c87d098ffb4f970d56545b790ceade7af4e9f67abf5f6cd2959423d95c3b8",
+    "store": "5f3dc8bfafb06b6ca05eeedcf82da961b124363d8491838ab698901521b0e92d",
+    "partners": "f3ad7e7d92b6986a88a546d024be0a2b03b062581d5eb02e4b2659f1061e39e5",
 }
 
 

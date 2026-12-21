@@ -2,7 +2,7 @@
 
 Choose **Store** for one shop or **Partners** for development stores and theme reviews. Use one setup method per connector in each client. Skip the plugin if you have already added the same MCP URL manually.
 
-Version 1.2.0 includes [eight Store workflows](plugins/tanqory-store/README.md#workflows-in-120) and [five Partners workflows](plugins/tanqory-partners/README.md#workflows-in-120). Each uses the permissions already granted for its service. Examples of read-only starting points include the following.
+Version 1.3.0 includes [eight Store workflows](plugins/tanqory-store/README.md#workflows-in-130) and [five Partners workflows](plugins/tanqory-partners/README.md#workflows-in-130). Each uses the permissions already granted for its service. Examples of read-only starting points include the following.
 
 
 - **Store — Catalog contract audit:** compare a developer's expected product and variant IDs, SKUs, prices, currency and availability with the selected store. Ask the plugin to audit an approved test fixture and report mismatches with evidence. [Workflow](plugins/tanqory-store/skills/tanqory-catalog-contract/SKILL.md) · [Synthetic example](plugins/tanqory-store/skills/tanqory-catalog-contract/references/contract-example.md)
@@ -14,12 +14,12 @@ The shared source packages from 1.1.1 onward contain only the Claude Directory l
 
 ## Download the plugin bundles
 
-- [Tanqory Store 1.2.0 ZIP](https://github.com/tanqory/mcp-connectors/releases/download/plugins-v1.2.0/tanqory-store-plugin-1.2.0.zip)
-- [Tanqory Partners 1.2.0 ZIP](https://github.com/tanqory/mcp-connectors/releases/download/plugins-v1.2.0/tanqory-partners-plugin-1.2.0.zip)
+- [Tanqory Store 1.3.0 ZIP](https://github.com/tanqory/mcp-connectors/releases/download/plugins-v1.3.0/tanqory-store-plugin-1.3.0.zip)
+- [Tanqory Partners 1.3.0 ZIP](https://github.com/tanqory/mcp-connectors/releases/download/plugins-v1.3.0/tanqory-partners-plugin-1.3.0.zip)
 
-The [release page](https://github.com/tanqory/mcp-connectors/releases/tag/plugins-v1.2.0) includes checksums and the [optional migration, diff, undo and plan helpers](clients/workflows/README.md). The [standalone Qwen Code extensions](QWEN.md) have a separate version. These archives contain the original package files, including their manifests, skills and license. For a client that installs from a local folder, extract the selected ZIP to a folder and follow its setup steps below. For a client that installs from a repository marketplace, follow that client’s repository instructions. Sign in to Tanqory and review access when you connect.
+The [release page](https://github.com/tanqory/mcp-connectors/releases/tag/plugins-v1.3.0) includes checksums and the [optional migration, diff, undo and plan helpers](clients/workflows/README.md). The [standalone Qwen Code extensions](QWEN.md) have a separate version. These archives contain the original package files, including their manifests, skills and license. For a client that installs from a local folder, extract the selected ZIP to a folder and follow its setup steps below. For a client that installs from a repository marketplace, follow that client’s repository instructions. Sign in to Tanqory and review access when you connect.
 
-[Download the optional Python helpers](https://github.com/tanqory/mcp-connectors/releases/download/plugins-v1.2.0/tanqory-workflows-1.2.0.zip) for planning a catalog, extracting a hidden page, comparing drafts, preparing undo inputs and checking version regressions.
+[Download the optional Python helpers](https://github.com/tanqory/mcp-connectors/releases/download/plugins-v1.3.0/tanqory-workflows-1.3.0.zip) for planning a catalog, moving site content from a URL into hidden pages, comparing drafts, preparing undo inputs and checking version regressions.
 
 ## Try a workflow
 
@@ -51,7 +51,7 @@ gemini extensions install https://github.com/tanqory/mcp-connectors
 gemini extensions list
 ```
 
-Restart Gemini CLI. Version 1.2.0 includes 13 skills. Use `/mcp list` to inspect the servers. Authenticate only the one you intend to use.
+Restart Gemini CLI. Version 1.3.0 includes 13 skills. Use `/mcp list` to inspect the servers. Authenticate only the one you intend to use.
 
 - Store — `/mcp auth tanqory-store`. Ask the catalog contract skill to compare a test SKU, price and available stock with your expected values.
 - Partners — `/mcp auth tanqory-partners`. Ask the theme review readiness skill to summarize the checks on a specified theme version.
@@ -62,9 +62,9 @@ The extension works in Gemini CLI. Gemini web and [Antigravity](#google-antigrav
 
 These ZIPs include the Agent Plugins manifest, an MCP configuration, the selected service’s skills, and the license. They contain no credentials. Choose a single service.
 
-- [Tanqory Store 1.2.0 portable ZIP](https://github.com/tanqory/mcp-connectors/releases/download/plugins-v1.2.0/tanqory-store-portable-1.2.0.zip)
-- [Tanqory Partners 1.2.0 portable ZIP](https://github.com/tanqory/mcp-connectors/releases/download/plugins-v1.2.0/tanqory-partners-portable-1.2.0.zip)
-- [SHA-256 checksums](https://github.com/tanqory/mcp-connectors/releases/download/plugins-v1.2.0/SHA256SUMS.txt)
+- [Tanqory Store 1.3.0 portable ZIP](https://github.com/tanqory/mcp-connectors/releases/download/plugins-v1.3.0/tanqory-store-portable-1.3.0.zip)
+- [Tanqory Partners 1.3.0 portable ZIP](https://github.com/tanqory/mcp-connectors/releases/download/plugins-v1.3.0/tanqory-partners-portable-1.3.0.zip)
+- [SHA-256 checksums](https://github.com/tanqory/mcp-connectors/releases/download/plugins-v1.3.0/SHA256SUMS.txt)
 
 ## Mistral Vibe Code
 
@@ -76,7 +76,7 @@ Download [install-vibe.py](https://raw.githubusercontent.com/tanqory/mcp-connect
 python3 install-vibe.py both
 ```
 
-For just one plugin, replace `both` with `store` or `partners`. The [installer](clients/install-vibe.py) checks the published SHA-256 digest, author and endpoint for each 1.2.0 ZIP. It uses `$VIBE_HOME/plugins` or `~/.vibe/plugins` and stops if a destination already exists. No credentials are needed to install the files.
+For just one plugin, replace `both` with `store` or `partners`. The [installer](clients/install-vibe.py) checks the published SHA-256 digest, author and endpoint for each 1.3.0 ZIP. It uses `$VIBE_HOME/plugins` or `~/.vibe/plugins` and stops if a destination already exists. No credentials are needed to install the files.
 
 For manual installation, extract a [portable ZIP](#portable-downloads) into a new `tanqory-store` or `tanqory-partners` folder under that plugins directory. Keep `plugin.json`, `mcp.json` and `skills/` immediately inside it.
 
@@ -167,7 +167,7 @@ grok plugin install 'tanqory/mcp-connectors#plugins/tanqory-store' --trust
 grok plugin install 'tanqory/mcp-connectors#plugins/tanqory-partners' --trust
 ```
 
-The first-party [Grok marketplace](.grok-plugin/marketplace.json) references the version 1.2.0 plugin folders and their workflow skills. Configure the corresponding MCP connection and check the actual Tanqory OAuth permissions before consenting. The [official Grok marketplace nomination](https://github.com/xai-org/plugin-marketplace/pull/2688) is separate. The native Grok install and OAuth flow have not been verified here. See the [Grok plugin guide](https://github.com/xai-org/grok-build/blob/main/crates/codegen/xai-grok-pager/docs/user-guide/09-plugins.md).
+The first-party [Grok marketplace](.grok-plugin/marketplace.json) references the version 1.3.0 plugin folders and their workflow skills. Configure the corresponding MCP connection and check the actual Tanqory OAuth permissions before consenting. The [official Grok marketplace nomination](https://github.com/xai-org/plugin-marketplace/pull/2688) is separate. The native Grok install and OAuth flow have not been verified here. See the [Grok plugin guide](https://github.com/xai-org/grok-build/blob/main/crates/codegen/xai-grok-pager/docs/user-guide/09-plugins.md).
 
 ## Factory Droid
 

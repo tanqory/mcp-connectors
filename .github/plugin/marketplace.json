@@ -12,13 +12,13 @@
     {
       "name": "tanqory-store",
       "description": "Build a store from a brief, migrate pages, preview theme drafts, and check catalog, SEO, campaigns, sales and conversion with merchant-approved access.",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "source": "./plugins/tanqory-store"
     },
     {
       "name": "tanqory-partners",
       "description": "Prepare development stores, compare theme versions, inspect validation findings and manage review submissions with organization approval.",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "source": "./plugins/tanqory-partners"
     },
     {
