@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "tanqory",
-  "version": "1.0.0",
-  "description": "Connect AI assistants to Tanqory store and partner MCP servers using OAuth.",
+  "version": "1.1.0",
+  "description": "Connect Tanqory Store and Tanqory Partners via OAuth. Audit catalog data against expected SKUs, prices and stock, or check a theme version before review.",
   "author": {
     "name": "Tanqory",
     "url": "https://tanqory.com"
