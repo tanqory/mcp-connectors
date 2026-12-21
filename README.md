@@ -137,7 +137,7 @@ In Claude web, store-scoped OAuth discovery returned 68 tools, 4 prompts and 10 
 
 Additional read-only Claude checks exercised stock levels, location listing, a missing product, theme listing, content listing, online-store status and selling-readiness checks. Expanded server responses confirmed zero stock for the synthetic fixture, a null missing-product result and six themes separated into live/draft roles. No additional records were created or published.
 
-The Official MCP Registry lists `com.tanqory.mcp/store` and `com.tanqory.mcp/partners` version 1.0.1 as active, with the original Tanqory icon. DNS verification uses `mcp.tanqory.com`; the registry contains public connection metadata. This is separate from provider directory approval and does not certify all tools or clients.
+The [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=com.tanqory.mcp&version=latest) lists [Tanqory Store](registry/store.server.json) (`com.tanqory.mcp/store`) and [Tanqory Partners](registry/partners.server.json) (`com.tanqory.mcp/partners`) version 1.0.2 as active. Each entry points to the [connection guide](https://docs.tanqory.com/connectors/) and the original Tanqory icon. DNS verification uses `mcp.tanqory.com`; the registry contains public connection metadata. This is separate from provider directory approval and does not certify all tools or clients.
 
 Open [Tanqory in the Gemini CLI extension directory](https://geminicli.com/extensions/?name=tanqorymcp-connectors) or search for `tanqory`. The extension contains both servers. Gemini CLI 0.73.0 completed two read checks with Tanqory OAuth.
 
