@@ -62,7 +62,7 @@ def post(url, data, headers=None, form=False):
         conn.close()
 
 
-def authorize(endpoint, scopes):
+def authorize(endpoint, scopes, *, client_name=None):
     # Loopback-only public client. No redirect to an external callback and no tokens on disk.
     verifier = secrets.token_urlsafe(48)
     state = secrets.token_urlsafe(32)
@@ -92,7 +92,7 @@ def authorize(endpoint, scopes):
             self.send_header("Content-Type", "text/plain; charset=utf-8")
             self.send_header("Referrer-Policy", "no-referrer")
             self.end_headers()
-            self.wfile.write(b"Return to Tanqory Site Import. You can close this tab.")
+            self.wfile.write(b"Return to your Tanqory tool. You can close this tab.")
 
     with http.server.HTTPServer(("127.0.0.1", 0), Callback) as server:
         host = "127.0.0.1:" + str(server.server_port)
@@ -100,7 +100,7 @@ def authorize(endpoint, scopes):
         client = post(
             AUTH + "/register",
             dict(
-                client_name=CLIENT,
+                client_name=client_name or CLIENT,
                 redirect_uris=[callback],
                 grant_types=["authorization_code"],
                 response_types=["code"],

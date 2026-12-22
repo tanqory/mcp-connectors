@@ -66,3 +66,5 @@ python3 tanqory_revise.py draft/site-edited.json draft/site-revised.json --store
 3. เปิดผล JSON จากคำสั่ง diff ของ Store หรือ compare ของ Partners ที่ Open report เพื่อตรวจไฟล์และผลทดสอบที่ต่างกัน
 4. เจ้าของร้านเปิดร่างล่าสุดในแท็บใหม่ได้ด้วย previewLink จาก theme_preview_url ที่ต้องลงชื่อเข้าใช้ ห้ามใส่ลิงก์ชั่วคราวหรือโทเคน ภาพเปรียบเทียบต้องโหลดใหม่หลังแก้แต่ละครั้ง
 5. ตรวจรายการก่อนส่งให้ปลั๊กอิน Store แก้ร่างหรือให้ Partners ตรวจธีมในร้านพัฒนา หน้านี้ไม่เปลี่ยนร้านและไม่ส่งธีมเอง
+
+หากแอปแชตไม่มีปุ่มแก้ไข ให้เปิด [Tanqory Draft Preview](clients/workflows/PREVIEW.md) ในเบราว์เซอร์เพื่อแก้ข้อความและบันทึกร่าง

@@ -10,6 +10,8 @@
 
 [Store workflows](plugins/tanqory-store/README.md#workflows-in-130) cover store plans, merchandise, draft design, site migration, search, campaigns, sales and conversion. [Partners workflows](plugins/tanqory-partners/README.md#workflows-in-130) cover development stores, version comparisons, checks, releases and handoff. [Local helpers](clients/workflows/README.md) include a URL crawler and a local page editor. [Review and save revisions](clients/workflows/README.md#revise-imported-pages) to previously imported hidden pages in a store or an authorized Partners development store. The separate importer uses Store OAuth and asks before saving each change. [Edit a draft or move a site in Thai](WORKFLOWS.th.md).
 
+[Open an AI draft in your browser](clients/workflows/PREVIEW.md) to edit supported text, review the differences and save the draft. Store and Partners development stores use the same local helper with a separate Store authorization.
+
 ## Install from Tanqory
 
 Choose a service first. Store uses one shop. Partners uses a partner organization. Each requires separate consent. These are direct installation options from Tanqory. Search results in each vendor’s catalog may differ.

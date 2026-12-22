@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="__LANG__">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tanqory · Draft preview</title>
+<style>
+  body {margin:0;display:flex;flex-direction:column;height:100dvh;font:14px/1.5 system-ui,sans-serif;color:#12263a}
+  header {display:flex;flex-wrap:wrap;gap:6px 20px;background:#14273c;color:white;padding:12px 18px;overflow-wrap:anywhere}
+  small {align-self:center;color:#dce5ef}
+  iframe {width:100%;border:none;flex:1}
+</style>
+<header><strong>Tanqory · __STORE__</strong><small id="note">__ID__</small><button id="refresh" hidden></button></header>
+<iframe sandbox="allow-scripts" title="Tanqory"></iframe>
+<script>
+"use strict";
+const frame=document.querySelector("iframe"), note=document.querySelector("#note");
+const key=location.hash.slice(1), th="__LANG__"==="th";
+history.replaceState(null,"","/");
+const send=m=>frame.contentWindow.postMessage({jsonrpc:"2.0",...m},"*");
+const refresh=document.querySelector("#refresh");
+const label=note.textContent;
+function retryCapture(){
+  note.textContent=th?"บันทึกร่างแล้ว ภาพยังไม่พร้อม":"Draft saved. The latest image is unavailable.";
+  refresh.hidden=false;
+  frame.inert=true;
+}
+refresh.textContent=th?"ขอภาพใหม่โดยไม่บันทึกซ้ำ":"Refresh images without saving again";
+refresh.onclick=async()=>{
+  if(refresh.disabled)return;
+  refresh.disabled=true;
+  try{
+    note.textContent=th?"กำลังดึงภาพใหม่…":"Refreshing images…";
+    const result=await rpc({name:"recapture"});
+    send({method:"ui/notifications/tool-result",params:result});
+    note.textContent=(th?"อัปเดตภาพร่างแล้ว · ":"Draft images refreshed · ")+label;
+    frame.inert=false;
+    refresh.hidden=true;
+  }catch{retryCapture()}
+  finally{refresh.disabled=false}
+};
+async function rpc(params){
+  const r=await fetch("/call",{method:"POST",headers:{"Content-Type":"application/json","X-Preview":key},body:JSON.stringify(params)});
+  if (!r.ok) throw Error();
+  return r.json();
+}
+window.onmessage=async e=>{
+  if(e.source!==frame.contentWindow||e.origin!=="null"||e.data?.jsonrpc!=="2.0")return;
+  const {id,method,params}=e.data;
+  try{
+    if(method==="ui/initialize")send({id,result:{hostCapabilities:{serverTools:{}},hostContext:{locale:"__LANG__"},protocolVersion:params.protocolVersion}});
+    if(method==="ui/notifications/initialized")send({method:"ui/notifications/tool-result",params:await rpc({name:"initial"})});
+    if(method==="tools/call")send({id,result:await rpc(params)});
+  }catch{
+    if(method==="tools/call"&&params?.name==="theme_preview_screenshot")retryCapture();
+    else note.textContent=th?"คำขอไม่สำเร็จ ตรวจร่างใน Studio ก่อนลองอีกครั้ง":"Request failed. Check the draft in Studio before retrying.";
+    if(id!=null)send({id,error:{code:-32603,message:"Request failed"}});
+  }
+};
+if(key){
+  note.textContent=(th?"ร่างเท่านั้น · ":"Draft only · ")+note.textContent;
+  frame.src="/ui";
+}else note.textContent=th?"ปิดหน้านี้แล้วเปิดใหม่จากคำสั่ง":"Close this tab and relaunch from the terminal.";
+</script>
+</html>
