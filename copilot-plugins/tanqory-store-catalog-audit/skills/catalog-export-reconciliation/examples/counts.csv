@@ -1,0 +1,3 @@
+Handle,Option1 Value,Option2 Value,SKU,Location,On hand (current),On hand (new)
+linen,Blue,S,LT-S,North,11,14
+linen,Blue,M,,South,5,4

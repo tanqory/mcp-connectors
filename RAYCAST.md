@@ -1,6 +1,8 @@
 # Tanqory in Raycast
 
-Raycast supports remote OAuth MCP connections with its AI MCP feature on eligible plans. You can connect Tanqory directly using Raycast’s built-in MCP commands while the [Raycast registry contribution](https://github.com/raycast/extensions/pull/35522) is under review.
+Raycast supports remote OAuth MCP connections with its AI MCP feature on eligible plans. [Model Context Protocol Registry](https://www.raycast.com/raycast/model-context-protocol-registry) lists **Tanqory Store** and **Tanqory Partners** under **Official MCP Servers**. Install that extension, open **Search Servers** and search for `Tanqory` in the Official registry. Select one service at a time. The [registry contribution](https://github.com/raycast/extensions/pull/35522) was merged and published on December 21, 2026. The Raycast Store search is for extensions. The two servers appear inside the registry extension.
+
+## Direct connection
 
 1. Open Raycast and search for **Install MCP Server**, or choose **Install New Server** in **Manage MCP Servers**.
 2. Give the connection a name and choose HTTP for transport. For Store enter `https://mcp.tanqory.com`; for one named store use `https://mcp.tanqory.com/stores/<handle>`. For Partners enter `https://mcp.tanqory.com/partners` as a separate connection.

@@ -1,0 +1,4 @@
+Title,URL handle,SKU,Option1 name,Option1 value,Option2 name,Option2 value,Price,Inventory tracker,Inventory quantity,Product image URL
+"Linen, light",linen,LT-S,Color,Blue,Size,S,29.00,tanqory,8,
+,linen,,,Blue,,M,31.00,tanqory,4,
+,linen,,,,,,,,,https://example.org/visible.jpg
