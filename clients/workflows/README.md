@@ -46,6 +46,8 @@ Revisions keep URLs, media inventory and navigation fixed. Uploaded images are r
 
 In an MCP Apps client with tool access, request a home, cart or search screenshot of an AI draft. Choose **Edit live preview**, change text in a section card, review the diff and approve the draft save. Inspect the refreshed images. **Open full live editor** opens Studio on clients with link support. In Partners use **Development store themes** from the version checks, then select the installed draft in the authorized development store. Use a separate Store grant for its MCP tools.
 
+For a browser outside the chat client, use the separate [Tanqory Draft Preview](PREVIEW.md) helper.
+
 ## Build a Store plan
 
 Replace the illustrative rows in a copy of [products.csv](products.csv) with 1–25 authorized single-variant products. Each row needs an explicit handle, SKU, price and starting quantity.
