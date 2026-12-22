@@ -9,7 +9,7 @@
   small {align-self:center;color:#dce5ef}
   iframe {width:100%;border:none;flex:1}
 </style>
-<header><strong>Tanqory · __STORE__</strong><small id="note">__ID__</small></header>
+<header><strong>Tanqory · __STORE__</strong><small id="note">__ID__</small><button id="refresh" hidden></button></header>
 <iframe sandbox="allow-scripts" title="Tanqory"></iframe>
 <script>
 "use strict";
@@ -17,6 +17,27 @@ const frame=document.querySelector("iframe"), note=document.querySelector("#note
 const key=location.hash.slice(1), th="__LANG__"==="th";
 history.replaceState(null,"","/");
 const send=m=>frame.contentWindow.postMessage({jsonrpc:"2.0",...m},"*");
+const refresh=document.querySelector("#refresh");
+const label=note.textContent;
+function retryCapture(){
+  note.textContent=th?"บันทึกร่างแล้ว ภาพยังไม่พร้อม":"Draft saved. The latest image is unavailable.";
+  refresh.hidden=false;
+  frame.inert=true;
+}
+refresh.textContent=th?"ขอภาพใหม่โดยไม่บันทึกซ้ำ":"Refresh images without saving again";
+refresh.onclick=async()=>{
+  if(refresh.disabled)return;
+  refresh.disabled=true;
+  try{
+    note.textContent=th?"กำลังดึงภาพใหม่…":"Refreshing images…";
+    const result=await rpc({name:"recapture"});
+    send({method:"ui/notifications/tool-result",params:result});
+    note.textContent=(th?"อัปเดตภาพร่างแล้ว · ":"Draft images refreshed · ")+label;
+    frame.inert=false;
+    refresh.hidden=true;
+  }catch{retryCapture()}
+  finally{refresh.disabled=false}
+};
 async function rpc(params){
   const r=await fetch("/call",{method:"POST",headers:{"Content-Type":"application/json","X-Preview":key},body:JSON.stringify(params)});
   if (!r.ok) throw Error();
@@ -30,7 +51,8 @@ window.onmessage=async e=>{
     if(method==="ui/notifications/initialized")send({method:"ui/notifications/tool-result",params:await rpc({name:"initial"})});
     if(method==="tools/call")send({id,result:await rpc(params)});
   }catch{
-    note.textContent=th?"คำขอไม่สำเร็จ ตรวจร่างใน Studio ก่อนลองอีกครั้ง":"Request failed. Check the draft in Studio before retrying.";
+    if(method==="tools/call"&&params?.name==="theme_preview_screenshot")retryCapture();
+    else note.textContent=th?"คำขอไม่สำเร็จ ตรวจร่างใน Studio ก่อนลองอีกครั้ง":"Request failed. Check the draft in Studio before retrying.";
     if(id!=null)send({id,error:{code:-32603,message:"Request failed"}});
   }
 };

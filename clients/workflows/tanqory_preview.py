@@ -147,6 +147,7 @@ class Draft:
             themeId=theme, path=self.path, viewports=["desktop", "mobile"]
         )
         self.validated = self.approved = self.preview = None
+        self.can_refresh = False
         self.original = None
         self.verify()
 
@@ -222,6 +223,8 @@ class Draft:
                 "Save unverified.",
             )
             self.original = content(a["files"][self.file])
+            self.can_refresh = True
+            self.preview = None
         if (
             name == "theme_validate"
             and res.get("ok") is True
@@ -242,6 +245,7 @@ class Draft:
             and any(i.get("type") == "image" for i in out.get("content", []))
         ):
             self.preview = out
+            self.can_refresh = False
         return out
 
     def capture(self):
@@ -322,6 +326,10 @@ def handler(draft, page, handle, key, locale):
                 data = json.loads(self.rfile.read(size))
                 if data == dict(name="initial"):
                     out = draft.preview
+                elif data == dict(name="recapture"):
+                    require(draft.can_refresh, "No saved draft to refresh.")
+                    draft.verify()
+                    out = draft.capture()
                 elif data.get("name") == "theme_preview_screenshot":
                     require(
                         data.get("arguments") == draft.capture_args,

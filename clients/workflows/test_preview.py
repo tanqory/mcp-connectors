@@ -176,6 +176,21 @@ class TestPreview(unittest.TestCase):
                 self.d.capture()
             self.assertIsNone(self.d.preview)
 
+    def test_recover_capture_without_saving_again(self):
+        self.d.capture()
+        self.assertFalse(self.d.can_refresh)
+        self.review()
+        self.d.request("theme_push_draft", self.save)
+        self.assertIsNone(self.d.preview)
+        with patch.object(self.s, "rpc", return_value={"isError": True}):
+            with self.assertRaises(ValueError):
+                self.d.capture()
+        self.assertTrue(self.d.can_refresh)
+        self.d.verify()
+        self.d.capture()
+        self.assertFalse(self.d.can_refresh)
+        self.assertEqual(self.s.saved, 1)
+
     def test_local_host(self):
         self.d.capture()
         with http.server.HTTPServer(
