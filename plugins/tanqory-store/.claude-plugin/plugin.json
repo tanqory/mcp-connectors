@@ -1,8 +1,8 @@
 {
   "name": "tanqory-store",
   "displayName": "Tanqory Store",
-  "version": "1.2.1",
-  "description": "Build a store from a brief, migrate pages, preview theme drafts, and check catalog, SEO, campaigns, sales and conversion with merchant-approved access.",
+  "version": "1.2.2",
+  "description": "Manage one Tanqory store. With approval, publish themes and pages, remove product images, change storefront access, update prices and stock, or send a test order email with a simulated payment.",
   "author": {
     "name": "Tanqory",
     "url": "https://tanqory.com"
