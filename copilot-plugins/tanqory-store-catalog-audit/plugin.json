@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "tanqory-store-catalog-audit",
-  "version": "1.0.0",
-  "description": "Reconcile local Tanqory catalog and inventory snapshots with supplier or migration specifications using a deterministic offline CSV comparison and machine-readable release evidence.",
+  "version": "1.1.0",
+  "description": "Rehearse multi-location inventory imports from native product and stock exports. Resolve variants without SKUs, block stale edits after new orders, and stage per-location change and restore files offline.",
   "author": {
     "name": "Tanqory",
     "url": "https://tanqory.com"
@@ -10,5 +10,12 @@
   "homepage": "https://docs.tanqory.com/connectors/",
   "repository": "https://github.com/tanqory/mcp-connectors",
   "license": "Proprietary",
-  "keywords": ["tanqory", "commerce", "catalog", "csv", "migration", "inventory"]
+  "keywords": [
+    "tanqory",
+    "commerce",
+    "catalog",
+    "csv",
+    "migration",
+    "inventory"
+  ]
 }
