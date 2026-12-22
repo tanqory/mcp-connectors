@@ -20,7 +20,7 @@ from tanqory_site import absolute, build, clean, dump, require, image_ext, FORMA
 
 AUTH = "https://api.tanqory.com/v1/oauth"
 CLIENT = "Tanqory Site Import"
-VERSION = "1.3.0"
+VERSION = "1.3.1"
 
 
 def post(url, data, headers=None, form=False):
@@ -151,7 +151,7 @@ def authorize(endpoint, scopes):
 
 
 class Store:
-    def __init__(self, handle, media):
+    def __init__(self, handle, media, *, revise=False, apply=False):
         require(
             re.fullmatch(r"[a-z0-9][a-z0-9-]{0,62}", handle), "Use one store handle"
         )
@@ -160,6 +160,14 @@ class Store:
         scopes = "read_products read_content write_content" + (
             " write_themes" if media else ""
         )
+        self.allowed = {"get_shop", "admin_read_pages", "create_page"}
+        if media:
+            self.allowed.add("theme_upload_asset")
+        if revise:
+            scopes = "read_content" + (" write_content" if apply else "")
+            self.allowed = {"admin_read_page", "admin_read_pages"}
+            if apply:
+                self.allowed.add("update_page")
         self.headers = {"Authorization": "Bearer " + authorize(self.url, scopes)}
         self.index = 0
         init = self.rpc(
@@ -174,8 +182,7 @@ class Store:
         self.rpc("notifications/initialized", {})
         names = {x["name"] for x in self.rpc("tools/list", {})["tools"]}
         require(
-            {"get_shop", "admin_read_pages", "create_page"} <= names
-            and (not media or "theme_upload_asset" in names),
+            self.allowed <= names,
             "Missing tool or permission. Nothing imported.",
         )
 
@@ -195,8 +202,7 @@ class Store:
 
     def call(self, name, args):
         require(
-            name
-            in ("get_shop", "admin_read_pages", "create_page", "theme_upload_asset"),
+            name in self.allowed,
             "Unexpected tool",
         )
         r = self.rpc("tools/call", dict(name=name, arguments=args))

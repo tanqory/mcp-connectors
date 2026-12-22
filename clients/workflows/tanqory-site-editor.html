@@ -55,6 +55,10 @@
       cursor: pointer;
       font-weight: 550;
     }
+    #revisionList button {display:block;width:100%;text-align:left;margin:6px 0;overflow-wrap:anywhere}
+    #revisionList small {display:block;margin:2px 0 6px}
+    #revisionPanel[open] {padding:10px 0}
+    #revision {width:100%;margin-top:8px}
     button:hover,
     button[aria-pressed="true"] {
       background: #d6eee0;
@@ -221,6 +225,13 @@
         aria-label="Search pages"
         placeholder="Search pages"
       />
+      <details id="revisionPanel">
+        <summary id="revisionCount">No edits yet</summary>
+        <div id="revisionList"></div>
+        <button id="revision" disabled>Save revision</button>
+        <small>Keep your original project and receipt. Compare the downloaded
+        site-revised.json with tanqory_revise.py before saving to your store.</small>
+      </details>
       <div id="pages"></div>
       <details>
         <summary>Import report</summary>
@@ -285,6 +296,34 @@
       future = [],
       dirty = false;
     const original = site.source;
+    // Keep only text references for edited pages. Reopening a saved copy
+    // starts a new comparison, independent of the undo history limit.
+    const baselines = new Map(), revisions = new Map();
+    function remember() {
+      if (!baselines.has(idx)) {
+        const p = site.pages[idx];
+        baselines.set(idx, [p.title, ...p.blocks.map(b => b.text)]);
+      }
+    }
+    function reviewEdits() {
+      const start = baselines.get(idx), p = site.pages[idx];
+      if (start) {
+        const now = [p.title, ...p.blocks.map(b => b.text)];
+        const edits = now.filter((v,i) => v !== start[i]).length;
+        if (edits) revisions.set(idx, edits);
+        else revisions.delete(idx);
+      }
+      $("revisionCount").textContent = revisions.size ?
+        "Review edits (" + revisions.size + ")" : "No edits yet";
+      $("revision").disabled = !revisions.size;
+      $("revisionList").replaceChildren();
+      for (const [n, edits] of revisions) {
+        const dest = site.pages[n];
+        const b = make("button",$("revisionList"),dest.title);
+        make("small",b,"/pages/" + dest.handle + " · " + edits + (edits === 1 ? " change" : " changes"));
+        b.onclick = () => { idx=n; $("search").value=""; draw(); };
+      }
+    }
     function message(text) {
       $("status").textContent = text;
     }
@@ -342,8 +381,10 @@
           return;
         }
         if (value !== prev) {
+          remember();
           record({ page: idx, item, key, prev, value });
           item[key] = value;
+          reviewEdits();
           prev = value;
           if (key === "title") {
             const active = $("pages").querySelector("[aria-pressed=true]");
@@ -372,6 +413,7 @@
       });
     }
     function draw() {
+      reviewEdits();
       list();
       buttons();
       const page = site.pages[idx];
@@ -442,22 +484,25 @@
     $("search").oninput = list;
     $("add").onclick = () => {
       const add = { tag: "p", text: "New text" };
+      remember();
       site.pages[idx].blocks.push(add);
       record({ page: idx, add });
       draw();
       $("screen").lastChild.focus();
     };
-    $("save").onclick = () => {
+    function downloadProject(filename) {
       const link = document.createElement("a");
       link.href = URL.createObjectURL(
         new Blob([JSON.stringify(site, null, 2)], { type: "application/json" }),
       );
-      link.download = "site-edited.json";
+      link.download = filename;
       link.click();
       setTimeout(() => URL.revokeObjectURL(link.href), 2000);
       dirty = false;
-      message("Project download requested");
-    };
+      message("Download requested · " + filename);
+    }
+    $("save").onclick = () => downloadProject("site-edited.json");
+    $("revision").onclick = () => downloadProject("site-revised.json");
     $("file").onchange = async (e) => {
       const f = e.target.files[0];
       if (!f) return;
@@ -482,6 +527,8 @@
           !Array.isArray(copy.navigation)
         )
           throw Error();
+        baselines.clear();
+        revisions.clear();
         site = copy;
         idx = 0;
         changes = [];

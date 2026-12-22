@@ -8,7 +8,7 @@
 
 ## Try a commerce workflow
 
-[Store workflows](plugins/tanqory-store/README.md#workflows-in-130) cover store plans, merchandise, draft design, site migration, search, campaigns, sales and conversion. [Partners workflows](plugins/tanqory-partners/README.md#workflows-in-130) cover development stores, version comparisons, checks, releases and handoff. [Local helpers](clients/workflows/README.md) include a URL crawler and a local page editor. The separate importer uses Store OAuth and asks before saving each change. [Edit a draft or move a site in Thai](WORKFLOWS.th.md).
+[Store workflows](plugins/tanqory-store/README.md#workflows-in-130) cover store plans, merchandise, draft design, site migration, search, campaigns, sales and conversion. [Partners workflows](plugins/tanqory-partners/README.md#workflows-in-130) cover development stores, version comparisons, checks, releases and handoff. [Local helpers](clients/workflows/README.md) include a URL crawler and a local page editor. [Review and save revisions](clients/workflows/README.md#revise-imported-pages) to previously imported hidden pages in a store or an authorized Partners development store. The separate importer uses Store OAuth and asks before saving each change. [Edit a draft or move a site in Thai](WORKFLOWS.th.md).
 
 ## Install from Tanqory
 

@@ -19,7 +19,7 @@ The shared source packages from 1.1.1 onward contain only the Claude Directory l
 
 The [release page](https://github.com/tanqory/mcp-connectors/releases/tag/plugins-v1.3.0) includes checksums and the [optional migration, diff, undo and plan helpers](clients/workflows/README.md). The [standalone Qwen Code extensions](QWEN.md) have a separate version. These archives contain the original package files, including their manifests, skills and license. For a client that installs from a local folder, extract the selected ZIP to a folder and follow its setup steps below. For a client that installs from a repository marketplace, follow that client’s repository instructions. Sign in to Tanqory and review access when you connect.
 
-[Download the optional Python helpers](https://github.com/tanqory/mcp-connectors/releases/download/plugins-v1.3.0/tanqory-workflows-1.3.0.zip) for planning a catalog, moving site content from a URL into hidden pages, comparing drafts, preparing undo inputs and checking version regressions.
+[Download the optional Python helpers](https://github.com/tanqory/mcp-connectors/releases/download/workflows-v1.3.1/tanqory-workflows-1.3.1.zip) for planning a catalog, moving site content from a URL into hidden pages, comparing drafts, preparing undo inputs and checking version regressions.
 
 ## Try a workflow
 

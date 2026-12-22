@@ -4,7 +4,7 @@ Run locally with Python 3.10 or newer. Planning and comparison commands operate 
 
 ## Move site content from a URL
 
-Download the [workflow ZIP](https://github.com/tanqory/mcp-connectors/releases/download/plugins-v1.3.0/tanqory-workflows-1.3.0.zip), extract it and open a terminal inside that folder. Substitute your own authorized public HTTPS site and choose a new directory.
+Download the [workflow ZIP](https://github.com/tanqory/mcp-connectors/releases/download/workflows-v1.3.1/tanqory-workflows-1.3.1.zip), extract it and open a terminal inside that folder. Substitute your own authorized public HTTPS site and choose a new directory.
 
 ```sh
 python3 tanqory_site.py https://example.org/ draft --authorized
@@ -26,6 +26,21 @@ Existing handles block creation. Each created page must be hidden. The importer 
 The final receipt includes menuPlan with proposed add_menu_links inputs grouped by menu and verified page ID. Review skipped URLs and duplicate destinations. Apply approved links through Store only after their pages are ready for public traffic.
 
 Rebuild dynamic widgets, styling, forms and scripts separately. Use a verified catalog export for product and inventory data. Orders, accounts, credentials and payment data are outside this import.
+
+## Revise imported pages
+
+Store and Partners can use the same editor. For a Partners project, select the development store in the correct organization, then authorize that store separately. Keep the exact imported JSON and its receipt. Reopen that JSON in the editor, edit the text and select **Review edits → Save revision**. Put site-revised.json in the project folder. The Store comparison also accepts saved copies from the original editor.
+
+Use your original media option and store handle. Substitute site.json if it was the original import.
+
+```sh
+python3 tanqory_revise.py draft/site-edited.json draft/site-revised.json --store my-shop --text-only
+python3 tanqory_revise.py draft/site-edited.json draft/site-revised.json --store my-shop --text-only --apply
+```
+
+The first command requests read access only. The second checks the complete import receipt and hidden page IDs, compares the changed fields and asks for the store handle and SAVE on each page. It rechecks those fields after approval and verifies the result. The service does not provide an atomic edit lock. Avoid simultaneous edits. If interrupted, repeat with the same inputs to skip matching changes. After success the revised project has its own receipt for the next edit.
+
+Revisions keep URLs, media inventory and navigation fixed. Uploaded images are reused. A published, missing, moved or conflicting page blocks the revision. For a body too long for the read tool to return in full, use the Admin editor. Title-only edits leave the current body in place. The helper cannot publish a page, create a second page or update the live theme.
 
 ## Edit a theme draft
 
