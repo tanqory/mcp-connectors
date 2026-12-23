@@ -9,7 +9,7 @@ Use the Tanqory Store connection only. Check available tools and call `get_shop`
 
 For a change, show the exact target and proposed effect, then follow the tool's confirmation flow. Only confirm that unchanged request with the merchant's approval. Never replay a timed out write. Read its state first. Leave publishing and paid actions for explicit approval.
 
-If the merchant needs a new shop, use `create_store` only when available and explicitly requested. Show the account, store name and proposed address. After creation, use a separate Store connection to the returned store and verify it with `get_shop`. Never run a build in the previous shop. If an existing store was named, skip creation.
+If the merchant needs a new shop, use `create_store` only when available and explicitly requested. Show the account, store name and proposed address. After creation, stop until the merchant selects the new store at Tanqory sign-in. Verify its ID with `get_shop`. Never run a build in the previous shop. If an existing store was named, skip creation.
 
 1. Call `get_store_readiness` and `search_products` before planning. Record the original product IDs and handles. Resolve existing products by ID. Stop on conflicting SKUs or ambiguous matches.
 2. From the brief collect currency, language, destination countries and actual shipping rates, product names, prices, stock and approved photos. Ask for missing commercial facts together. Use the advertised `build_store` schema. Keep plans to 25 products and 10 collections at a time. Give each item a unique handle, a variant with a positive price in the store currency, and confirmed stock. Reference these handles in collections. Give every destination a rate. Keep proposed policy text separate until approved.

@@ -5,7 +5,7 @@ description: Audit a Tanqory storefront or commerce integration against an expec
 
 # Verify a storefront catalog contract
 
-Use the Store connector to compare a bounded set of actual catalog records with the expectations in the application or an approved test fixture. Produce an integration defect report that identifies which mapping or store record needs attention. This workflow is read-only in Tanqory.
+Use Tanqory Store to compare a bounded set of actual catalog records with the expectations in the application or an approved test fixture. Produce an integration defect report that identifies which mapping or store record needs attention. This workflow is read-only in Tanqory.
 
 ## 1. Establish the expected contract
 
@@ -13,7 +13,7 @@ Obtain the selected store, expected currency, product name or known product iden
 
 For a stock check, establish whether the contract concerns the stock available to sell or a different inventory quantity, the target fulfillment location, and the expected amount. Do not infer that all locations fulfill online orders or that an unspecified quantity means zero.
 
-Use a synthetic fixture or an expressly approved store. Request only the necessary read permissions. The [Tanqory tool reference](https://docs.tanqory.com/connectors/tools/) documents scope requirements. Installing the plugin is separate from approving OAuth access.
+Use a synthetic fixture or an expressly approved store. Request only the necessary read permissions. Check the permissions granted at Tanqory sign-in before reading records. Stop if access is missing.
 
 ## 2. Collect evidence in Tanqory
 

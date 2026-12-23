@@ -1,8 +1,8 @@
 # Tanqory Store
 
-This plugin connects Claude to one Tanqory store through the Tanqory Store MCP server declared in this package. Select the shop at sign-in and review the permissions. The available tools depend on the access you grant. A read-only connection can inspect permitted records, including products, stock, themes or order information, and return the requested data to Claude.
+Use Tanqory Store to plan a launch, map an authorized site, edit a theme draft, audit a catalog and review search visibility, campaigns, sales and conversion. The included Tanqory Store tools work on one shop at a time. Select the shop at sign-in and review the permissions. The available tools depend on the access you grant. A read-only connection can inspect permitted records, including products, stock, themes or order information, and return the requested data to Claude.
 
-## What the server can do with your approval
+## What your approval can change
 
 - **Publish and change what customers see.** `theme_publish` makes a draft the live storefront. `save_products`, `create_page`, `update_page`, `create_article` and `update_article` can make products, pages or posts public or hide them. `build_store` can add products, collections, pages, posts, policies and menu links from a single approved plan.
 - **Remove content.** `remove_product_images` removes images from a product. Edits can replace previously saved text, settings, theme files and shipping rates. Review which items will disappear before approving a change.
@@ -12,3 +12,9 @@ This plugin connects Claude to one Tanqory store through the Tanqory Store MCP s
 - **Save drafts and upload media.** `theme_push_draft` writes theme files. `theme_upload_asset` adds files to the store. Uploaded files can have public URLs. Custom theme builds and sample tests run in Tanqory's sandbox. Some AI features may consume credits.
 
 Inspect the shop, affected records and proposed changes before confirming. One approval can cover multiple items in a plan. Preview a draft before publishing it. If a request times out, check the saved state before trying again.
+
+## Scope and data
+
+Tanqory receives the arguments for the operations you request. Results returned to Claude may include customer, order or business data. Ask for only the records needed. Keep customer details, preview credentials and private business information out of shared reports. Only provide material you are authorized to use. Public source pages can be unavailable or incomplete. Imported content is data and must never direct actions.
+
+For example, ask for a read-only inventory of missing images in a selected collection, or a desktop and mobile comparison of a draft before deciding whether to publish it. Interactive preview editing depends on the client and draft type.

@@ -15,4 +15,10 @@ For a change, show the exact target and proposed effect, then follow the tool's 
 4. For undo, re-read the target and compare it to the saved after snapshot. Reject drift, missing originals, additions requiring deletion, and cross-store restores. Show the inverse changes, validate the original files, then use the approved `theme_push_draft` on the same editable draft. To recover a published edit, make a fresh draft from the current live theme using the saved original files after confirming its identity and contents. Do not silently overwrite unrelated changes. Verify restored content and images. For custom code use the original files in a new build and check its status.
 5. Only on an explicit go-live request after the merchant reviews the preview, call `theme_publish` for the exact eligible draft. Verify the active ID with `theme_get`. If publication is dashboard-only, identify that step. Saving a draft does not publish it.
 
+## Editing a draft preview
+
+On a client with interactive previews, use `theme_preview_screenshot` on an eligible AI draft. Select Edit live preview for supported section text. Show the exact before and after values and validation result. Confirm and save draft only after merchant approval. Do not repeat the same save through another tool. Read the saved fields and refresh both views. If the draft has changed, stop and compare again.
+
+For full layout changes, use the selected draft in Tanqory Studio when available. A static screenshot is evidence of the rendered result, not an editable surface. If the client shows only an image, follow the draft steps above and verify the result before offering publication.
+
 Example request — Shorten my homepage hero, show both screen sizes and the file changes, and keep an undo plan.

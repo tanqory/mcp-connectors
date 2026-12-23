@@ -1,16 +1,13 @@
 {
   "name": "tanqory-store",
   "displayName": "Tanqory Store",
-  "version": "1.2.2",
-  "description": "Manage one Tanqory store. With approval, publish themes and pages, remove product images, change storefront access, update prices and stock, or send a test order email with a simulated payment.",
+  "version": "1.3.1",
+  "description": "Audit a Tanqory shop, migrate pages and preview drafts. With approval, publish content, remove product images, change storefront access, prices or stock, and send a test order email with a simulated payment.",
   "author": {
-    "name": "Tanqory",
-    "url": "https://tanqory.com"
+    "name": "Tanqory"
   },
   "homepage": "https://docs.tanqory.com/connectors/",
-  "repository": "https://github.com/tanqory/mcp-connectors",
   "icon": "./.claude-plugin/icon.png",
-  "documentationUrl": "https://docs.tanqory.com/connectors/",
   "supportUrl": "https://tanqory.com/contact",
   "privacyPolicyUrl": "https://tanqory.com/legal/privacy",
   "termsOfServiceUrl": "https://tanqory.com/legal/terms",
