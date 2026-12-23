@@ -1,6 +1,6 @@
 # Tanqory Store
 
-Use Tanqory Store to plan a launch, map an authorized site, edit a theme draft, audit a catalog and review search visibility, campaigns, sales and conversion. The only remote service in this plugin is Tanqory Store. It uses one fixed address and OAuth for one shop at a time. All eight workflows use the same store permissions. This package includes no local programs or hooks. Select the shop at sign-in and review the permissions. The available tools depend on the access you grant. A read-only connection can inspect permitted records, including products, stock, themes or order information, and return the requested data to Claude.
+Use Tanqory Store to plan a launch, map an authorized site, edit a theme draft, audit a catalog and review search visibility, campaigns, sales and conversion. The only bundled remote service is Tanqory Store. It uses one fixed address and OAuth for one shop at a time. Five skills cover eight workflows. Launch includes campaigns, migration includes SEO, and sales analysis includes conversion. Catalog checks and theme editing each have a dedicated skill. This package includes no local programs or hooks. Select the shop at sign-in and review the permissions. The available tools depend on the access you grant. A read-only connection can inspect permitted records, including products, stock, themes or order information, and return the requested data to Claude.
 
 ## Changes that require merchant approval
 
