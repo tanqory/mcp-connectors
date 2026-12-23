@@ -1,5 +1,7 @@
 # เริ่มใช้ Tanqory Store และ Tanqory Partners
 
+[ค้นหา Tanqory ใน Claude หมวด Community](https://claude.ai/plugins/all?filter=community&q=Tanqory) หรือเปิด [Tanqory Store](https://claude.ai/plugins/id/9dca08aa-dfcb-4da5-afda-ce2a82d03bdf%40anthropic-plugin-directory?via=directory) และ [Tanqory Partners](https://claude.ai/plugins/id/538566f8-ab0b-489c-93b2-11edeec4240f%40anthropic-plugin-directory?via=directory) โดยตรง ตรวจว่าแหล่งที่มาคือ `tanqory/mcp-connectors` แล้วเลือก **Add** หากมีปุ่มนี้ หากใช้บัญชีองค์กรแล้วไม่พบ ให้ตรวจสิทธิ์ **Plugins and skills** กับผู้ดูแล
+
 เลือก [วิธีติดตั้งตามแอปที่ใช้](PLUGINS.md) แล้วตรวจชื่อผู้เผยแพร่ Tanqory ในหน้าขอสิทธิ์ Store เชื่อมกับร้านเดียว ส่วน Partners เชื่อมกับองค์กรของผู้พัฒนาธีม หากต้องใช้ทั้งสองบริการ ให้แยกการอนุญาตและตรวจชื่อร้านก่อนเปลี่ยนข้อมูล
 
 ## ตัวอย่างสำหรับเจ้าของร้าน
