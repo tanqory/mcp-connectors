@@ -31,7 +31,14 @@ In a supported MCP Apps host, a Store screenshot can show a size switcher and Pa
 
 ## Claude
 
-Open the published plugin for [Tanqory Store](https://claude.ai/customize/plugins/id/9dca08aa-dfcb-4da5-afda-ce2a82d03bdf%40anthropic-plugin-directory?via=directory) or [Tanqory Partners](https://claude.ai/customize/plugins/id/538566f8-ab0b-489c-93b2-11edeec4240f%40anthropic-plugin-directory?via=directory). Sign in, check the publisher **TANQORY PTE. LTD.**, and use **Add** if available. Workspace policy and catalog visibility can affect access. If the plugin is unavailable, use [Claude Code](#claude-code) or a [custom MCP connection](README.md#choose-a-server) where permitted.
+[Search for Tanqory in Claude Community](https://claude.ai/plugins/all?filter=community&q=Tanqory) while signed in. Under **More you can add**, look for the source `tanqory/mcp-connectors`. Choose the plugin for your account.
+
+| Plugin | Use it for | First read-only check |
+| --- | --- | --- |
+| [Tanqory Store](https://claude.ai/plugins/id/9dca08aa-dfcb-4da5-afda-ce2a82d03bdf%40anthropic-plugin-directory?via=directory) | One merchant store | Ask for the connected store name and three product titles. |
+| [Tanqory Partners](https://claude.ai/plugins/id/538566f8-ab0b-489c-93b2-11edeec4240f%40anthropic-plugin-directory?via=directory) | Development stores and theme reviews | Ask which partner organizations you can access. |
+
+Select **Add** if available and review the requested permissions. A saved custom connector can appear alongside the plugins. The public Marketplace may show different results. If a direct link says **This item isn’t available**, check the active workspace. On a managed account, ask the administrator to check **Plugins and skills** and Community access. Where permitted, [install from Tanqory in Claude Code](#claude-code) or [connect MCP directly](README.md#choose-a-server). The workflow sets in this repository and the Claude Directory can differ.
 
 ## Perplexity Computer
 

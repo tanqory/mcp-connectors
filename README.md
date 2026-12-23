@@ -2,6 +2,8 @@
 
 **Tanqory Store** is a remote MCP server for managing products, orders and themes in one store. **Tanqory Partners** is a separate MCP server for development stores and theme reviews. Tanqory hosts both Model Context Protocol (MCP) servers. This repository provides client configurations and plugins. The server implementation runs on Tanqory’s infrastructure.
 
+**Claude plugins** · [Find Tanqory in Community](https://claude.ai/plugins/all?filter=community&q=Tanqory) · [Open Store](https://claude.ai/plugins/id/9dca08aa-dfcb-4da5-afda-ce2a82d03bdf%40anthropic-plugin-directory?via=directory) · [Open Partners](https://claude.ai/plugins/id/538566f8-ab0b-489c-93b2-11edeec4240f%40anthropic-plugin-directory?via=directory) · [Help with setup](PLUGINS.md#claude)
+
 [Set up Store](#set-up-the-tanqory-store-mcp-server) · [Set up Partners](#set-up-the-tanqory-partners-mcp-server) · [Find a connector](#find-a-connector) · [Choose your client](#client-setup) · [Download plugin bundles](https://github.com/tanqory/mcp-connectors/releases/tag/plugins-v1.1.2)
 
 [ตัวอย่างการใช้งานภาษาไทย](WORKFLOWS.th.md)
@@ -19,7 +21,7 @@ Choose a service first. Store uses one shop. Partners uses a partner organizatio
 | Client | Tanqory Store | Tanqory Partners |
 | --- | --- | --- |
 | OpenAI | [Store plugin for Codex](CODEX.md#install-from-the-tanqory-marketplace) | [Partners plugin for Codex](CODEX.md#install-from-the-tanqory-marketplace) |
-| Claude | [Store in Claude](PLUGINS.md#claude) | [Partners in Claude](PLUGINS.md#claude) |
+| Claude | [Tanqory Store](https://claude.ai/plugins/id/9dca08aa-dfcb-4da5-afda-ce2a82d03bdf%40anthropic-plugin-directory?via=directory) | [Tanqory Partners](https://claude.ai/plugins/id/538566f8-ab0b-489c-93b2-11edeec4240f%40anthropic-plugin-directory?via=directory) |
 | Perplexity Computer | [Import Store](PLUGINS.md#perplexity-computer) | [Import Partners](PLUGINS.md#perplexity-computer) |
 | Google | [Gemini CLI](PLUGINS.md#gemini-cli) or [Antigravity](PLUGINS.md#google-antigravity) | [Gemini CLI](PLUGINS.md#gemini-cli) or [Antigravity](PLUGINS.md#google-antigravity) |
 | Cursor | [Store plugin or MCP](PLUGINS.md#cursor) | [Partners plugin or MCP](PLUGINS.md#cursor) |

@@ -8,7 +8,8 @@ Choose **Store** to work with one shop or **Partners** to work with development 
 
 | Client | Where to start |
 | --- | --- |
-| Claude | Open [Tanqory Store](https://claude.ai/directory/tanqory-store) from TANQORY PTE. LTD. Search for the full name `Tanqory Store` if a saved custom connector appears first. For Partners, use the [custom connector setup](README.md#set-up-the-tanqory-partners-mcp-server). |
+| Claude plugins | [Search Community](https://claude.ai/plugins/all?filter=community&q=Tanqory) or open [Tanqory Store](https://claude.ai/plugins/id/9dca08aa-dfcb-4da5-afda-ce2a82d03bdf%40anthropic-plugin-directory?via=directory) and [Tanqory Partners](https://claude.ai/plugins/id/538566f8-ab0b-489c-93b2-11edeec4240f%40anthropic-plugin-directory?via=directory) directly. Look for `tanqory/mcp-connectors`. [Setup and workspace access](PLUGINS.md#claude). |
+| Claude MCP | [Store connector](https://claude.ai/directory/tanqory-store) by TANQORY PTE. LTD. or [Partners custom connector](README.md#set-up-the-tanqory-partners-mcp-server). |
 | Claude Code | [Install from the Tanqory marketplace](PLUGINS.md#claude-code) and check the server in `/mcp`. |
 | GitHub Copilot app | [Add the Tanqory catalog](PLUGINS.md#github-copilot-app) under Customize and browse for the plugin. |
 | Google Antigravity | [Install the local package](PLUGINS.md#google-antigravity) for your account. |
