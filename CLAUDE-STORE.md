@@ -1,6 +1,13 @@
-# Tanqory Store
+# Tanqory Store for Claude
 
-Use Tanqory Store to plan a launch, map an authorized site, edit a theme draft, audit a catalog and review search visibility, campaigns, sales and conversion. The only bundled remote service is Tanqory Store. It uses one fixed address and OAuth for one shop at a time. Five skills cover eight workflows. Launch includes campaigns, migration includes SEO, and sales analysis includes conversion. Catalog checks and theme editing each have a dedicated skill. This package includes no local programs or hooks. Select the shop at sign-in and review the permissions. The available tools depend on the access you grant. A read-only connection can inspect permitted records, including products, stock, themes or order information, and return the requested data to Claude.
+## Choose the package
+
+- **Claude Directory** lists [Tanqory Store](https://claude.ai/customize/plugins/id/9dca08aa-dfcb-4da5-afda-ce2a82d03bdf%40anthropic-plugin-directory?via=directory). This release branch carries the approved 1.1.2 package. It connects to Tanqory Store and includes one dedicated catalog audit skill. Ask Claude to compare a product’s price and available stock with a supplied example.
+- **Tanqory’s own Claude Code marketplace** offers [the expanded Store package](https://github.com/tanqory/mcp-connectors/blob/main/PLUGINS.md#claude-code). Its eight skills cover catalog checks, store launch, page migration, theme drafts, search metadata, campaigns, sales and conversion. Choose this source for the additional workflows. Avoid enabling duplicate connections for the same shop.
+
+## Sign in and confirm the shop
+
+Choose the shop at Tanqory sign-in and inspect the permissions requested. Begin with a read-only check of the shop name and currency. Only proceed when they match the intended merchant and storefront. Available tools depend on the access you grant. See [Tanqory’s connection guide](https://docs.tanqory.com/connectors/) for setup and help.
 
 ## Changes that require merchant approval
 
