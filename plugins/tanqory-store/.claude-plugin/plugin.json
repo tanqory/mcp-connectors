@@ -1,8 +1,8 @@
 {
   "name": "tanqory-store",
   "displayName": "Tanqory Store",
-  "version": "1.1.3",
-  "description": "Audit a Tanqory catalog. With approval, create a store, publish pages or themes, delete product images, change access, prices, stock, tax or shipping, upload public media and send a test order email with simulated payment. AI features may use credits.",
+  "version": "1.1.4",
+  "description": "Work with products, orders, customers, pages and themes in one Tanqory store with merchant-approved OAuth access. Audit a storefront catalog contract with product, variant, price and inventory checks.",
   "author": {
     "name": "Tanqory",
     "url": "https://tanqory.com"
