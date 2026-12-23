@@ -1,8 +1,8 @@
 # Tanqory Store
 
-Use Tanqory Store to plan a launch, map an authorized site, edit a theme draft, audit a catalog and review search visibility, campaigns, sales and conversion. The only remote service in this plugin is Tanqory Store. It uses one fixed address and OAuth for one shop at a time. No local programs, hooks or additional services are included. Select the shop at sign-in and review the permissions. The available tools depend on the access you grant. A read-only connection can inspect permitted records, including products, stock, themes or order information, and return the requested data to Claude.
+Use Tanqory Store to plan a launch, map an authorized site, edit a theme draft, audit a catalog and review search visibility, campaigns, sales and conversion. The only remote service in this plugin is Tanqory Store. It uses one fixed address and OAuth for one shop at a time. All eight workflows use the same store permissions. This package includes no local programs or hooks. Select the shop at sign-in and review the permissions. The available tools depend on the access you grant. A read-only connection can inspect permitted records, including products, stock, themes or order information, and return the requested data to Claude.
 
-## What your approval can change
+## Changes that require merchant approval
 
 - **Publish and change what customers see.** `theme_publish` makes a draft the live storefront. `save_products`, `create_page`, `update_page`, `create_article` and `update_article` can make products, pages or posts public or hide them. `build_store` can add products, collections, pages, posts, policies and menu links from a single approved plan.
 - **Remove content.** `remove_product_images` removes images from a product. Edits can replace previously saved text, settings, theme files and shipping rates. Review which items will disappear before approving a change.
@@ -11,7 +11,7 @@ Use Tanqory Store to plan a launch, map an authorized site, edit a theme draft, 
 - **Change prices, stock and checkout.** The server can update product prices and inventory, create discounts, set tax defaults and replace shipping rates. Those changes can affect real purchases.
 - **Save drafts and upload media.** `theme_push_draft` writes theme files. `theme_upload_asset` adds files to the store. Uploaded files can have public URLs. Custom theme builds and sample tests run in Tanqory's sandbox. Some AI features may consume credits.
 
-Inspect the shop, affected records and proposed changes before confirming. One approval can cover multiple items in a plan. Preview a draft before publishing it. If a request times out, check the saved state before trying again.
+Confirm the shop, affected records and proposed changes before each write. Analysis of sales, search metadata, conversion and catalog discrepancies is read-only. A campaign plan does not create a discount without separate approval. One approval can cover multiple items in a plan. Preview a draft before publishing it. If a request times out, check the saved state before trying again.
 
 ## Scope and data
 

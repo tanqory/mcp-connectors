@@ -1,28 +1,23 @@
 {
   "name": "tanqory-store",
   "displayName": "Tanqory Store",
-  "version": "1.3.3",
-  "description": "Audit a Tanqory store, plan a migration and edit drafts. With approval, publish pages or themes, delete product images, change access, prices or stock, and send a test order email with simulated payment.",
+  "version": "1.3.4",
+  "description": "Work with products, orders, customers, pages and themes in one Tanqory store with merchant-approved OAuth access. Audit a storefront catalog contract with product, variant, price and inventory checks.",
   "author": {
     "name": "Tanqory",
     "url": "https://tanqory.com"
   },
   "homepage": "https://docs.tanqory.com/connectors/",
+  "repository": "https://github.com/tanqory/mcp-connectors",
   "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://docs.tanqory.com/connectors/",
   "supportUrl": "https://tanqory.com/contact",
   "privacyPolicyUrl": "https://tanqory.com/legal/privacy",
   "termsOfServiceUrl": "https://tanqory.com/legal/terms",
   "keywords": [
     "tanqory",
-    "ecommerce",
-    "storefront",
-    "products",
-    "orders",
-    "inventory",
-    "themes",
-    "seo",
-    "sales",
-    "conversion"
-  ],
-  "license": "Proprietary"
+    "commerce",
+    "mcp",
+    "oauth"
+  ]
 }
