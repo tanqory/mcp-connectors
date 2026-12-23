@@ -17,3 +17,5 @@ For an SEO request, skip all writes. Match the target to `search_products`, `get
 2. Map source paths to destination handles, product associations, licensed assets, alt text and redirects. Compare existing IDs. Resolve collisions and missing permissions before writes. Never infer stock or prices from page copy.
 3. Show the exact content and visibility for merchant confirmation. Use `create_page` for hidden pages with safe semantic content. Preserve original content and visibility before any separately approved `update_page`. Verify each saved ID and maintain a ledger for recovery. Reconcile timeouts against the ledger before resuming.
 4. Use `theme_guide` and `theme_files` for the homepage layout. Stage only approved draft edits. Check desktop, mobile, metadata, navigation and assets. Report gaps and outstanding redirect decisions. Leave publication and access changes for separate approval.
+
+Changing a published page affects visitors immediately. Stage new content as hidden. Never delete product images or change password protection as part of migration. Uploaded files may become public.

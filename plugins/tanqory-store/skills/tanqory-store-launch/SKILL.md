@@ -16,3 +16,5 @@ Check `get_store_readiness` and `search_products`. Resolve conflicting SKUs. Col
 ## Plan a campaign
 
 Skip shop creation and build steps. Check `get_product`, `get_inventory` and `list_discounts` for stock, margin inputs and overlaps. Propose audience, copy, exclusions, dates, time zone, landing page and measurement period. Flag missing costs. Show the exact discount, cap, expiry and exposure to purchases. Check for duplicate codes before and after a separately confirmed `create_discount`. Never send outreach or spend an advertising budget.
+
+An approved build can change product visibility, public pages, menus, policies and rates. Review any effect on real orders before confirming. Keep access changes, payment test mode and test orders separate. Confirm the test recipient before sending an order email. Simulated payments transfer no money.
