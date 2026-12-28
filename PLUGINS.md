@@ -127,7 +127,27 @@ Open a link in desktop VS Code. Review the repository and plugin name before con
 
 ## Claude Code
 
-In a Claude Code session on version 2.1.275 or later, run **one** of these commands.
+### Install directly from Anthropic Directory
+
+Run `/plugin directory` in [Claude Code](https://claude.com/docs/plugins/platform-support) and search for **Tanqory**. In a terminal, use `claude plugin list --available --json` to inspect the available plugin IDs. Both Directory entries were available in a clean Claude Code 2.1.358 profile without adding a marketplace.
+
+For one merchant store, run this command in your terminal.
+
+```sh
+claude plugin install tanqory-store@anthropic-plugin-directory
+```
+
+For a partner organization and development stores, use this command.
+
+```sh
+claude plugin install tanqory-partners@anthropic-plugin-directory
+```
+
+Check `claude plugin list` for the enabled version. Open `/mcp` in Claude Code and complete Tanqory sign-in for each service you need. Installation alone grants no access to store or partner data.
+
+### Install from Tanqory’s marketplace
+
+Use this alternative for the expanded catalog. Choose one source per service to avoid connecting the same account twice. In a Claude Code session on version 2.1.275 or later, run **one** of these commands.
 
 **Store**
 
