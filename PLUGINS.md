@@ -87,6 +87,8 @@ These ZIPs include the Agent Plugins manifest, an MCP configuration, the selecte
 
 ## Mistral Vibe Code
 
+For the web interface, [connect Store or Partners directly in Mistral Studio](MISTRAL.md).
+
 ### Install a plugin with its skill and MCP server
 
 Download [install-vibe.py](https://raw.githubusercontent.com/tanqory/mcp-connectors/main/clients/install-vibe.py), review the script and run one command from the download folder with Python 3.9 or later.
