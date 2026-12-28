@@ -1,7 +1,7 @@
 {
   "name": "tanqory-partners",
   "displayName": "Tanqory Partners",
-  "version": "1.3.3",
+  "version": "1.3.4",
   "description": "Tanqory Partners connects a partner organization to Claude. Compare theme versions and check validation results. With approval, create development stores, install drafts and manage review submissions.",
   "author": {
     "name": "Tanqory",
