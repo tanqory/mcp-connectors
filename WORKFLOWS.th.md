@@ -2,6 +2,13 @@
 
 [ค้นหา Tanqory ใน Claude หมวด Community](https://claude.ai/plugins/all?filter=community&q=Tanqory) หรือเปิด [Tanqory Store](https://claude.ai/plugins/id/9dca08aa-dfcb-4da5-afda-ce2a82d03bdf%40anthropic-plugin-directory?via=directory) และ [Tanqory Partners](https://claude.ai/plugins/id/538566f8-ab0b-489c-93b2-11edeec4240f%40anthropic-plugin-directory?via=directory) โดยตรง ตรวจว่าแหล่งที่มาคือ `tanqory/mcp-connectors` แล้วเลือก **Add** หากมีปุ่มนี้ หากใช้บัญชีองค์กรแล้วไม่พบ ให้ตรวจสิทธิ์ **Plugins and skills** กับผู้ดูแล
 
+ใน Claude Code ใช้ `/plugin directory` แล้วค้นหา **Tanqory** หรือติดตั้งจาก Anthropic Directory ทางเทอร์มินัลได้โดยตรง ทดสอบคำสั่งทั้งสองบน Claude Code 2.1.358 โดยไม่ได้เพิ่มคลังอื่นก่อน
+
+- ร้านค้าใช้ `claude plugin install tanqory-store@anthropic-plugin-directory`
+- องค์กรพาร์ตเนอร์ใช้ `claude plugin install tanqory-partners@anthropic-plugin-directory`
+
+ตรวจรุ่นด้วย `claude plugin list` แล้วเปิด `/mcp` ใน Claude Code เพื่อเชื่อมบัญชี Tanqory แยกตามบริการ เลือกวิธีติดตั้งเพียงวิธีเดียวต่อบริการ
+
 หากค้นหาไม่พบและพื้นที่ทำงานอนุญาต ให้เปิด [Plugins](https://claude.ai/plugins) เลือก **Add → Add marketplace → Add from a repository** ใส่ `tanqory/mcp-connectors` เลือกคลัง ตรวจตัวเลือก **Sync automatically** แล้วกด **Sync** เปิด [From your marketplaces](https://claude.ai/plugins/marketplaces) แล้วกด **Add** เฉพาะบริการที่ต้องการ คลังนี้ดูแลโดย Tanqory และอาจมีทักษะต่างจากรุ่นใน Directory
 
 หากต้องการเฉพาะตัวเชื่อมต่อ MCP ให้เปิด [Tanqory Store](https://claude.ai/directory/tanqory-store) หรือ [Tanqory Partners](https://claude.ai/directory/tanqory-partners) ตรวจว่าระบุผู้เผยแพร่ **TANQORY PTE. LTD.** เลือกวิธีเดียวต่อบัญชีเพื่อไม่ให้เชื่อมซ้ำ

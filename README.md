@@ -4,6 +4,8 @@
 
 **Claude plugins** · [Find Tanqory in Community](https://claude.ai/plugins/all?filter=community&q=Tanqory) · [Open Store](https://claude.ai/plugins/id/9dca08aa-dfcb-4da5-afda-ce2a82d03bdf%40anthropic-plugin-directory?via=directory) · [Open Partners](https://claude.ai/plugins/id/538566f8-ab0b-489c-93b2-11edeec4240f%40anthropic-plugin-directory?via=directory) · [Help with setup](PLUGINS.md#claude)
 
+[Install from Anthropic Directory in Claude Code](PLUGINS.md#install-directly-from-anthropic-directory) · [Add the Tanqory marketplace in Claude](PLUGINS.md#if-search-does-not-show-tanqory)
+
 [Set up Store](#set-up-the-tanqory-store-mcp-server) · [Set up Partners](#set-up-the-tanqory-partners-mcp-server) · [Find a connector](#find-a-connector) · [Choose your client](#client-setup) · [Download plugin bundles](https://github.com/tanqory/mcp-connectors/releases/tag/plugins-v1.1.2)
 
 [ตัวอย่างการใช้งานภาษาไทย](WORKFLOWS.th.md)
