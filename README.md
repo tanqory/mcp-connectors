@@ -75,14 +75,14 @@ Read [connection instructions](https://docs.tanqory.com/connectors/) and the [to
 
 | Directory | Store | Partners |
 | --- | --- | --- |
-| Claude Directory | [Tanqory Store](https://claude.ai/directory/tanqory-store) | Use the Partners URL above as a custom connector |
+| Claude Directory | [Tanqory Store](https://claude.ai/directory/tanqory-store) | [Tanqory Partners](https://claude.ai/directory/tanqory-partners) |
 | Glama | [Store](https://glama.ai/mcp/connectors/com.tanqory.mcp/store) | [Partners](https://glama.ai/mcp/connectors/com.tanqory.mcp/partners) |
 | LobeHub | [Store](https://lobehub.com/mcp/tanqory-mcp-store) | [Partners](https://lobehub.com/mcp/tanqory-mcp-partners) |
 | MCP Harbor | [Store](https://mcpharbor.app/tools/registry-com-tanqory-mcp-store/) | [Partners](https://mcpharbor.app/tools/registry-com-tanqory-mcp-partners/) |
 | mcpHQ | [Store](https://mcphq.org/servers/tanqory-store/) | [Partners](https://mcphq.org/servers/tanqory-partners/) |
 | ClawHub / OpenClaw | [Store](https://clawhub.ai/tanqory/plugins/tanqory-store) | [Partners](https://clawhub.ai/tanqory/plugins/tanqory-partners) |
 
-In Claude, check that **TANQORY PTE. LTD.** is the publisher and review the permissions before connecting. If the listing is not yet visible in your workspace, add the Store URL above as a custom connector where your plan permits it.
+In Claude, check that **TANQORY PTE. LTD.** is the publisher and review the permissions before connecting. If you need skills as well, use the [Claude plugin setup](PLUGINS.md#claude) for the same service. Use one connection per account.
 
 ## Client setup
 
