@@ -4,7 +4,23 @@ Work with products, collections, orders, customers, content and themes in one Ta
 
 Server: https://mcp.tanqory.com
 
-Documentation: https://docs.tanqory.com/connectors/
+## Install in Claude
+
+[Open Tanqory Store in Claude](https://claude.ai/plugins/id/9dca08aa-dfcb-4da5-afda-ce2a82d03bdf%40anthropic-plugin-directory?via=directory) and select **Add**. [Follow the setup guide](https://docs.tanqory.com/connectors/claude-store/) to connect the intended store. For tools alone, use the [Tanqory Store MCP connector](https://claude.ai/directory/tanqory-store) by TANQORY PTE. LTD. Choose one connection for the same account.
+
+In Claude Code 2.1.275 or later, install from Tanqory’s own marketplace with this command instead.
+
+```text
+/plugin install tanqory-store --marketplace tanqory/mcp-connectors
+```
+
+The marketplace edition includes eight Store workflows. The Directory edition includes the catalog audit skill.
+
+[Support](https://tanqory.com/contact) · [Privacy](https://tanqory.com/legal/privacy) · [Terms](https://tanqory.com/legal/terms)
+
+## Check changes before approving
+
+The catalog audit reads data. Other tools available to your account can change live prices, inventory, customer records or store access, publish a theme, remove content or send order emails. Review the store, exact records and customer impact before approving a change. Some operations incur charges or cannot be undone.
 
 ## Connect and use
 

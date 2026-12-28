@@ -2,7 +2,7 @@
 
 ## Choose the package
 
-- **Claude Directory** lists [Tanqory Store](https://claude.ai/customize/plugins/id/9dca08aa-dfcb-4da5-afda-ce2a82d03bdf%40anthropic-plugin-directory?via=directory). This release branch carries the approved 1.1.2 package. It connects to Tanqory Store and includes one dedicated catalog audit skill. Ask Claude to compare a product’s price and available stock with a supplied example.
+- **Claude Directory** lists [Tanqory Store](https://claude.ai/customize/plugins/id/9dca08aa-dfcb-4da5-afda-ce2a82d03bdf%40anthropic-plugin-directory?via=directory). This release branch connects to Tanqory Store and includes one dedicated catalog audit skill. Ask Claude to compare a product’s price and available stock with a supplied example.
 - **Tanqory’s own Claude Code marketplace** offers [the expanded Store package](https://github.com/tanqory/mcp-connectors/blob/main/PLUGINS.md#claude-code). Its eight skills cover catalog checks, store launch, page migration, theme drafts, search metadata, campaigns, sales and conversion. Choose this source for the additional workflows. Avoid enabling duplicate connections for the same shop.
 
 ## Sign in and confirm the shop
