@@ -4,7 +4,19 @@ Inspect development stores, theme versions and validation results for your Tanqo
 
 Server: https://mcp.tanqory.com/partners
 
-Documentation: https://docs.tanqory.com/connectors/tools/
+## Install in Claude
+
+[Open Tanqory Partners in Claude](https://claude.ai/plugins/id/538566f8-ab0b-489c-93b2-11edeec4240f%40anthropic-plugin-directory?via=directory) and select **Add**. [Follow the setup guide](https://docs.tanqory.com/connectors/claude-partners/) to connect the intended partner organization. For tools alone, use the [Tanqory Partners MCP connector](https://claude.ai/directory/tanqory-partners) by TANQORY PTE. LTD. Choose one connection for the same account.
+
+In Claude Code 2.1.275 or later, install from Tanqory’s own marketplace with this command instead.
+
+```text
+/plugin install tanqory-partners --marketplace tanqory/mcp-connectors
+```
+
+Check your organization name and role before selecting a development store or theme version.
+
+[Support](https://tanqory.com/contact) · [Privacy](https://tanqory.com/legal/privacy) · [Terms](https://tanqory.com/legal/terms)
 
 ## Connect and use
 

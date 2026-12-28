@@ -1,6 +1,6 @@
 {
   "name": "tanqory",
-  "description": "Connect Claude Code to one Tanqory store or a partner organization with separate OAuth permissions.",
+  "description": "Tanqory Store for merchant operations and Tanqory Partners for development stores and theme reviews. Connect each account separately in Claude.",
   "owner": {
     "name": "Tanqory"
   },
@@ -8,12 +8,34 @@
     {
       "name": "tanqory-store",
       "source": "./plugins/tanqory-store",
-      "description": "Build a store from a brief, migrate pages, preview theme drafts, and check catalog, SEO, campaigns, sales and conversion with merchant-approved access."
+      "description": "Tanqory Store connects one shop to Claude. Check products, prices, inventory and orders, plan a storefront, migrate pages and preview theme drafts with merchant approval.",
+      "keywords": [
+        "tanqory",
+        "tanqory store",
+        "ecommerce",
+        "products",
+        "catalog",
+        "inventory",
+        "orders",
+        "storefront",
+        "commerce"
+      ]
     },
     {
       "name": "tanqory-partners",
       "source": "./plugins/tanqory-partners",
-      "description": "Prepare development stores, compare theme versions, inspect validation findings and manage review submissions with organization approval."
+      "description": "Tanqory Partners connects a partner organization to Claude. Compare theme versions, inspect validation results and manage development stores and review submissions with approval.",
+      "keywords": [
+        "tanqory",
+        "tanqory partners",
+        "ecommerce",
+        "development stores",
+        "themes",
+        "theme review",
+        "validation",
+        "version comparison",
+        "partner"
+      ]
     }
   ]
 }

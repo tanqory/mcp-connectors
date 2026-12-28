@@ -1,23 +1,23 @@
 {
   "name": "tanqory-partners",
   "displayName": "Tanqory Partners",
-  "version": "1.3.0",
-  "description": "Prepare development stores, compare theme versions, inspect validation findings and manage review submissions with organization approval.",
+  "version": "1.3.1",
+  "description": "Tanqory Partners connects a partner organization to Claude. Compare theme versions, inspect validation results and manage development stores and review submissions with approval.",
   "author": {
     "name": "Tanqory",
     "url": "https://tanqory.com"
   },
-  "homepage": "https://docs.tanqory.com/connectors/tools/",
+  "homepage": "https://docs.tanqory.com/connectors/claude-partners/",
   "repository": "https://github.com/tanqory/mcp-connectors",
-  "icon": "./.claude-plugin/icon.png",
-  "documentationUrl": "https://docs.tanqory.com/connectors/tools/",
-  "supportUrl": "https://tanqory.com/contact",
-  "privacyPolicyUrl": "https://tanqory.com/legal/privacy",
-  "termsOfServiceUrl": "https://tanqory.com/legal/terms",
   "keywords": [
     "tanqory",
-    "commerce",
-    "mcp",
-    "oauth"
+    "tanqory partners",
+    "ecommerce",
+    "development stores",
+    "themes",
+    "theme review",
+    "validation",
+    "version comparison",
+    "partner"
   ]
 }

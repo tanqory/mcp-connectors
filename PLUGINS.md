@@ -38,7 +38,19 @@ In a supported MCP Apps host, a Store screenshot can show a size switcher and Pa
 | [Tanqory Store](https://claude.ai/plugins/id/9dca08aa-dfcb-4da5-afda-ce2a82d03bdf%40anthropic-plugin-directory?via=directory) | One merchant store | Ask for the connected store name and three product titles. |
 | [Tanqory Partners](https://claude.ai/plugins/id/538566f8-ab0b-489c-93b2-11edeec4240f%40anthropic-plugin-directory?via=directory) | Development stores and theme reviews | Ask which partner organizations you can access. |
 
-Select **Add** if available and review the requested permissions. A saved custom connector can appear alongside the plugins. The public Marketplace may show different results. If a direct link says **This item isn’t available**, check the active workspace. On a managed account, ask the administrator to check **Plugins and skills** and Community access. Where permitted, [install from Tanqory in Claude Code](#claude-code) or [connect MCP directly](README.md#choose-a-server). The workflow sets in this repository and the Claude Directory can differ.
+Select **Add** if available and review the permissions. A custom connector is a connection you added manually. If you only need tools, open the MCP listings for [Tanqory Store](https://claude.ai/directory/tanqory-store) and [Tanqory Partners](https://claude.ai/directory/tanqory-partners) by TANQORY PTE. LTD.
+
+### If search does not show Tanqory
+
+The [Claude Directory](https://claude.ai/directory?q=Tanqory) and the public Marketplace can return different results. If a direct link says **This item isn’t available**, check your workspace. An organization owner controls access to the directory and additional plugin sources.
+
+Where permitted, sync [Tanqory’s public repository](https://github.com/tanqory/mcp-connectors) directly in Claude. This adds a separate source maintained by Tanqory. Its workflows can differ from the Directory edition.
+
+1. Open [Plugins](https://claude.ai/plugins) and choose **Add** → **Add marketplace** → **Add from a repository**.
+2. Enter `tanqory/mcp-connectors`, select the repository, review **Sync automatically** and choose **Sync**.
+3. Open [From your marketplaces](https://claude.ai/plugins/marketplaces). Select **Add** for **Tanqory Store** or **Tanqory Partners**. Skip this step for a service you already connected.
+
+See [Claude’s guide to plugin sources](https://claude.com/docs/plugins/overview) or [install in Claude Code](#claude-code).
 
 ## Perplexity Computer
 

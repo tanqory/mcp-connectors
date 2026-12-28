@@ -1,23 +1,23 @@
 {
   "name": "tanqory-store",
   "displayName": "Tanqory Store",
-  "version": "1.3.0",
-  "description": "Build a store from a brief, migrate pages, preview theme drafts, and check catalog, SEO, campaigns, sales and conversion with merchant-approved access.",
+  "version": "1.3.1",
+  "description": "Tanqory Store connects one shop to Claude. Check products, prices, inventory and orders, plan a storefront, migrate pages and preview theme drafts with merchant approval.",
   "author": {
     "name": "Tanqory",
     "url": "https://tanqory.com"
   },
-  "homepage": "https://docs.tanqory.com/connectors/",
+  "homepage": "https://docs.tanqory.com/connectors/claude-store/",
   "repository": "https://github.com/tanqory/mcp-connectors",
-  "icon": "./.claude-plugin/icon.png",
-  "documentationUrl": "https://docs.tanqory.com/connectors/",
-  "supportUrl": "https://tanqory.com/contact",
-  "privacyPolicyUrl": "https://tanqory.com/legal/privacy",
-  "termsOfServiceUrl": "https://tanqory.com/legal/terms",
   "keywords": [
     "tanqory",
-    "commerce",
-    "mcp",
-    "oauth"
+    "tanqory store",
+    "ecommerce",
+    "products",
+    "catalog",
+    "inventory",
+    "orders",
+    "storefront",
+    "commerce"
   ]
 }
