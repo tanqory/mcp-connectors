@@ -1,7 +1,7 @@
 {
   "name": "tanqory-store",
   "displayName": "Tanqory Store",
-  "version": "1.1.5",
+  "version": "1.1.6",
   "description": "Tanqory Store connects one shop to Claude. Audit products, prices and inventory, check orders and review storefront data with the permissions you approve.",
   "author": {
     "name": "Tanqory",

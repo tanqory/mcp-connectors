@@ -13,7 +13,7 @@ Obtain the selected store, expected currency, product name or known product iden
 
 For a stock check, establish whether the contract concerns the stock available to sell or a different inventory quantity, the target fulfillment location, and the expected amount. Do not infer that all locations fulfill online orders or that an unspecified quantity means zero.
 
-Use a synthetic fixture or an expressly approved store. Request only the necessary read permissions. The [Tanqory tool reference](https://docs.tanqory.com/connectors/tools/) documents scope requirements. Installing the plugin is separate from approving OAuth access.
+Use a synthetic fixture or an expressly approved store. Request only the necessary read permissions. The Tanqory tool reference documents scope requirements. Installing the plugin is separate from approving OAuth access.
 
 ## 2. Collect evidence in Tanqory
 
