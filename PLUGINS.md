@@ -106,9 +106,11 @@ For manual installation, extract a [portable ZIP](#portable-downloads) into a ne
 Skip this step if you installed the plugin for the same server. Run either or both commands in a terminal. For manual configuration, merge just the required entries from [the Vibe configuration](clients/vibe.config.toml) into your existing `config.toml`.
 
 ```sh
-vibe mcp add tanqory-store --url https://mcp.tanqory.com --no-login
-vibe mcp add tanqory-partners --url https://mcp.tanqory.com/partners --no-login
+vibe mcp add tanqory-store --url https://mcp.tanqory.com --scope read_products --scope read_inventory --scope read_themes --no-login
+vibe mcp add tanqory-partners --url https://mcp.tanqory.com/partners --scope partners --no-login
 ```
+
+The commands above set explicit OAuth scopes for MCP-only connections. Store requests read access to products, inventory and themes. Partners requests the dedicated `partners` scope, which also supports approved changes within your role. The portable plugin uses client defaults. If the consent page asks for more than you need, cancel and use the scoped MCP configuration in a separate profile.
 
 ### Connect and check access
 
