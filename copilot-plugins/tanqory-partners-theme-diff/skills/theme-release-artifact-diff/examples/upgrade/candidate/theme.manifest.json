@@ -1,0 +1,69 @@
+{
+  "$schema": "https://tanqory.com/schemas/theme-manifest/v1",
+  "theme": {
+    "name": "@tanqory-theme/sample",
+    "version": "2.0.0"
+  },
+  "contract": {
+    "version": "1.0.0",
+    "contentVersion": 2
+  },
+  "sections": [
+    {
+      "name": "header",
+      "role": "layout",
+      "area": "header",
+      "attributes": {
+        "message": {
+          "type": "text"
+        }
+      }
+    },
+    {
+      "name": "feature",
+      "role": "section",
+      "attributes": {
+        "item": {
+          "type": "product"
+        }
+      },
+      "allowedBlocks": [
+        "price"
+      ],
+      "providesContext": []
+    },
+    {
+      "name": "price",
+      "role": "block",
+      "placement": {
+        "parents": [
+          "feature"
+        ]
+      },
+      "requiresContext": [
+        "product"
+      ],
+      "attributes": {
+        "size": {
+          "type": "select",
+          "options": [
+            {
+              "value": "sm"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "settingsSchema": [
+    {
+      "group": "Brand",
+      "items": [
+        {
+          "key": "logo",
+          "type": "image"
+        }
+      ]
+    }
+  ]
+}

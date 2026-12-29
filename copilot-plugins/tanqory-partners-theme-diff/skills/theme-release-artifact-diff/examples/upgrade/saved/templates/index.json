@@ -1,0 +1,25 @@
+{
+  "contentVersion": 2,
+  "groups": {
+    "header": "header"
+  },
+  "sections": [
+    {
+      "type": "feature",
+      "id": "spotlight",
+      "blocks": [
+        {
+          "type": "price",
+          "id": "amount",
+          "settings": {
+            "size": "lg"
+          }
+        },
+        {
+          "type": "app:sample/rating",
+          "id": "stars"
+        }
+      ]
+    }
+  ]
+}

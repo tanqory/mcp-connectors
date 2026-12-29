@@ -189,7 +189,7 @@ Choose `copilot plugin install tanqory-store@tanqory` or `copilot plugin install
 Two additional Copilot plugins run entirely on developer-supplied local files with Python 3.10 or newer. Install them alongside a connector or use them without a Tanqory session.
 
 - [Store Catalog Audit](copilot-plugins/tanqory-store-catalog-audit/README.md) rehearses multi-location inventory changes from raw product and stock exports. It blocks stale counts and stages per-location change and restore files locally. Install with `copilot plugin install tanqory-store-catalog-audit@tanqory`.
-- [Partners Theme Diff](copilot-plugins/tanqory-partners-theme-diff/README.md) compares local theme directories or ZIPs by file hashes before upload. Install with `copilot plugin install tanqory-partners-theme-diff@tanqory`.
+- [Partners Theme Diff](copilot-plugins/tanqory-partners-theme-diff/README.md) rehearses a theme upgrade on saved Tanqory pages, tracing app slots, context and retired settings to affected templates and proposing per-file moves. Install with `copilot plugin install tanqory-partners-theme-diff@tanqory`.
 
 ## Codex CLI
 
