@@ -1,6 +1,6 @@
 {
   "name": "tanqory-partners",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "description": "Prepare development stores, compare theme versions, inspect validation findings and manage review submissions with organization approval.",
   "author": {
     "name": "Tanqory",
@@ -14,5 +14,7 @@
     "mcp",
     "oauth"
   ],
-  "displayName": "Tanqory Partners"
+  "displayName": "Tanqory Partners",
+  "license": "Proprietary",
+  "logo": "assets/logo.png"
 }
