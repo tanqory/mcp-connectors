@@ -2,6 +2,8 @@
 """Compare two normalized catalog and inventory CSVs without network access."""
 
 import argparse
+from collections import defaultdict
+from urllib.parse import quote
 import csv
 import json
 import re
@@ -55,6 +57,8 @@ def load_snapshot(path):
                 "currency": row["currency"],
                 "available": int(row["available"]),
             }
+    if not records:
+        raise ValueError("Catalog contains no data rows")
     return records
 
 
@@ -64,6 +68,47 @@ def key_record(key):
 
 def json_value(value):
     return str(value) if isinstance(value, Decimal) else value
+
+
+def product_routes(records):
+    routes = defaultdict(set)
+    handles = {}
+    for (sku, _location), row in records.items():
+        handle = row["product_handle"]
+        if handle in {".", ".."} or "/" in handle or chr(92) in handle:
+            raise ValueError("A handle must be one path segment")
+        if handles.setdefault(sku, handle) != handle:
+            raise ValueError("One SKU maps to multiple handles within a snapshot")
+        routes["/products/" + quote(handle, safe="")].add(sku)
+    return routes
+
+
+def lineage(before, after):
+    """Classify product splits and merges independently of warehouse changes."""
+    left, right = product_routes(before), product_routes(after)
+    by_sku = {sku: path for path, group in right.items() for sku in group}
+    paths = {old: sorted({by_sku[s] for s in skus if s in by_sku}) for old, skus in left.items()}
+    reverse = defaultdict(set)
+    for old, targets in paths.items():
+        for target in targets:
+            reverse[target].add(old)
+    changes = []
+    for old, targets in sorted(paths.items()):
+        missing = left[old] - by_sku.keys()
+        codes = []
+        if missing:
+            codes.append("retired_skus")
+        if len(targets) > 1:
+            codes.append("split")
+        if any(len(reverse[path]) > 1 for path in targets):
+            codes.append("merge")
+        if old in right and left[old].isdisjoint(right[old]):
+            codes.append("reused_path")
+        if targets and old not in targets:
+            codes.append("moved")
+        if codes:
+            changes.append(dict(source=old, targets=targets, retired=len(missing), flags=codes))
+    return changes
 
 
 def compare(expected, observed):
@@ -90,6 +135,7 @@ def compare(expected, observed):
             "unexpected": len(unexpected),
             "changed": len(changes),
         },
+        "product_lineage": lineage(expected, observed),
         "missing": missing,
         "unexpected": unexpected,
         "changed": changes,
