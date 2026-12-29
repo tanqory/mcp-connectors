@@ -5,8 +5,8 @@
     "email": "support@tanqory.com"
   },
   "metadata": {
-    "description": "Connect GitHub Copilot to a Tanqory store or partner organization, or use offline catalog reconciliation and theme upgrade rehearsal skills.",
-    "version": "1.1.4"
+    "description": "Connect GitHub Copilot to a Tanqory store or partner organization, or use offline site migration, catalog and theme upgrade checks.",
+    "version": "1.1.5"
   },
   "plugins": [
     {
@@ -23,8 +23,8 @@
     },
     {
       "name": "tanqory-store-catalog-audit",
-      "description": "Rehearse multi-location inventory imports from native product and stock exports. Resolve variants without SKUs, block stale edits after new orders, and stage per-location change and restore files offline.",
-      "version": "1.1.0",
+      "description": "Test a website migration in CI using two HTML builds and redirect rules. Catch wrong destinations, lost anchors, stale aliases and product splits. Generate JUnit reports and reviewed redirect candidates offline.",
+      "version": "1.2.0",
       "source": "./copilot-plugins/tanqory-store-catalog-audit"
     },
     {

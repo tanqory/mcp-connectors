@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "tanqory-store-catalog-audit",
-  "version": "1.1.0",
-  "description": "Rehearse multi-location inventory imports from native product and stock exports. Resolve variants without SKUs, block stale edits after new orders, and stage per-location change and restore files offline.",
+  "version": "1.2.0",
+  "description": "Test a website migration in CI using two HTML builds and redirect rules. Catch wrong destinations, lost anchors, stale aliases and product splits. Generate JUnit reports and reviewed redirect candidates offline.",
   "author": {
     "name": "Tanqory",
     "url": "https://tanqory.com"
@@ -12,10 +12,11 @@
   "license": "Proprietary",
   "keywords": [
     "tanqory",
-    "commerce",
+    "site-migration",
+    "redirects",
+    "static-sites",
+    "junit",
     "catalog",
-    "csv",
-    "migration",
-    "inventory"
+    "ci"
   ]
 }
