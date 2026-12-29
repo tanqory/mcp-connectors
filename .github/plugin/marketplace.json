@@ -5,7 +5,7 @@
     "email": "support@tanqory.com"
   },
   "metadata": {
-    "description": "Connect GitHub Copilot to a Tanqory store or partner organization, or use offline catalog reconciliation and theme artifact comparison skills.",
+    "description": "Connect GitHub Copilot to a Tanqory store or partner organization, or use offline catalog reconciliation and theme upgrade rehearsal skills.",
     "version": "1.1.4"
   },
   "plugins": [
@@ -29,8 +29,8 @@
     },
     {
       "name": "tanqory-partners-theme-diff",
-      "description": "Compare local theme release artifacts by file content and validate package paths before review.",
-      "version": "1.0.0",
+      "description": "Rehearse Tanqory theme upgrades against saved pages. Trace lost app slots, product context and retired settings through shared groups and overrides, and plan per-file JSON Patch moves offline.",
+      "version": "1.1.0",
       "source": "./copilot-plugins/tanqory-partners-theme-diff"
     }
   ]

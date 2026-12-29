@@ -1,0 +1,13 @@
+{
+  "type": "header",
+  "name": "Header",
+  "sections": [
+    {
+      "type": "header",
+      "id": "top",
+      "settings": {
+        "notice": "Sample announcement"
+      }
+    }
+  ]
+}

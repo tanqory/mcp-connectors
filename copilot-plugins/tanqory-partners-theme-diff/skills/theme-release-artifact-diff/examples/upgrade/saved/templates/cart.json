@@ -1,0 +1,14 @@
+{
+  "contentVersion": 2,
+  "groups": {
+    "header": {
+      "override": [
+        {
+          "type": "header",
+          "id": "compact"
+        }
+      ]
+    }
+  },
+  "sections": []
+}
