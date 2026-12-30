@@ -8,7 +8,7 @@ Choose **Store** to work with one shop or **Partners** to work with development 
 
 | Client | Where to start |
 | --- | --- |
-| Claude plugins | [Search Community](https://claude.ai/plugins/all?filter=community&q=Tanqory) or open [Tanqory Store](https://claude.ai/plugins/id/9dca08aa-dfcb-4da5-afda-ce2a82d03bdf%40anthropic-plugin-directory?via=directory) and [Tanqory Partners](https://claude.ai/plugins/id/538566f8-ab0b-489c-93b2-11edeec4240f%40anthropic-plugin-directory?via=directory) directly. Look for `tanqory/mcp-connectors`. [Setup and workspace access](PLUGINS.md#claude). |
+| Claude plugins | [Search Claude Marketplace](https://claude.com/marketplace/plugins?q=Tanqory) or open [Tanqory Store](https://claude.com/marketplace/plugins/tanqory-store) and [Tanqory Partners](https://claude.com/marketplace/plugins/tanqory-partners) directly. Check for **Made by Tanqory** and the **Verified** badge. [Setup and workspace access](PLUGINS.md#claude). |
 | Claude MCP | [Tanqory Store](https://claude.ai/directory/tanqory-store) and [Tanqory Partners](https://claude.ai/directory/tanqory-partners) by TANQORY PTE. LTD. Choose one connection for each account. |
 | Claude Code | [Install from the Tanqory marketplace](PLUGINS.md#claude-code) and check the server in `/mcp`. |
 | GitHub Copilot app | [Add the Tanqory catalog](PLUGINS.md#github-copilot-app) under Customize and browse for the plugin. |

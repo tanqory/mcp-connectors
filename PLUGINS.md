@@ -31,14 +31,14 @@ In a supported MCP Apps host, a Store screenshot can show a size switcher and Pa
 
 ## Claude
 
-[Search for Tanqory in Claude Community](https://claude.ai/plugins/all?filter=community&q=Tanqory) while signed in. Under **More you can add**, look for the source `tanqory/mcp-connectors`. Choose the plugin for your account.
+[Search Claude Marketplace for Tanqory](https://claude.com/marketplace/plugins?q=Tanqory). Choose the plugin for your account and check for **Made by Tanqory** and the **Verified** badge.
 
 | Plugin | Use it for | First read-only check |
 | --- | --- | --- |
-| [Tanqory Store](https://claude.ai/plugins/id/9dca08aa-dfcb-4da5-afda-ce2a82d03bdf%40anthropic-plugin-directory?via=directory) | One merchant store | Ask for the connected store name and three product titles. |
-| [Tanqory Partners](https://claude.ai/plugins/id/538566f8-ab0b-489c-93b2-11edeec4240f%40anthropic-plugin-directory?via=directory) | Development stores and theme reviews | Ask which partner organizations you can access. |
+| [Tanqory Store](https://claude.com/marketplace/plugins/tanqory-store) | One merchant store | Ask for the connected store name and three product titles. |
+| [Tanqory Partners](https://claude.com/marketplace/plugins/tanqory-partners) | Development stores and theme reviews | Ask which partner organizations you can access. |
 
-Select **Add** if available and review the permissions. A custom connector is a connection you added manually. If you only need tools, open the MCP listings for [Tanqory Store](https://claude.ai/directory/tanqory-store) and [Tanqory Partners](https://claude.ai/directory/tanqory-partners) by TANQORY PTE. LTD.
+Select **Add to Claude**, sign in and review the permissions for the selected service. A custom connector is a connection you added manually. If you only need tools, open the MCP listings for [Tanqory Store](https://claude.ai/directory/tanqory-store) and [Tanqory Partners](https://claude.ai/directory/tanqory-partners) by TANQORY PTE. LTD.
 
 ### If search does not show Tanqory
 

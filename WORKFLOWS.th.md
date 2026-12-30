@@ -1,6 +1,6 @@
 # เริ่มใช้ Tanqory Store และ Tanqory Partners
 
-[ค้นหา Tanqory ใน Claude หมวด Community](https://claude.ai/plugins/all?filter=community&q=Tanqory) หรือเปิด [Tanqory Store](https://claude.ai/plugins/id/9dca08aa-dfcb-4da5-afda-ce2a82d03bdf%40anthropic-plugin-directory?via=directory) และ [Tanqory Partners](https://claude.ai/plugins/id/538566f8-ab0b-489c-93b2-11edeec4240f%40anthropic-plugin-directory?via=directory) โดยตรง ตรวจว่าแหล่งที่มาคือ `tanqory/mcp-connectors` แล้วเลือก **Add** หากมีปุ่มนี้ หากใช้บัญชีองค์กรแล้วไม่พบ ให้ตรวจสิทธิ์ **Plugins and skills** กับผู้ดูแล
+[ค้นหา Tanqory ใน Claude Marketplace](https://claude.com/marketplace/plugins?q=Tanqory) หรือเปิด [Tanqory Store](https://claude.com/marketplace/plugins/tanqory-store) และ [Tanqory Partners](https://claude.com/marketplace/plugins/tanqory-partners) โดยตรง ตรวจชื่อผู้เผยแพร่ **Tanqory** และป้าย **Verified** แล้วเลือก **Add to Claude** และเข้าสู่ระบบ Claude หากใช้บัญชีองค์กรแล้วไม่พบ ให้ตรวจสิทธิ์ **Plugins and skills** กับผู้ดูแล
 
 ใน Claude Code ใช้ `/plugin directory` แล้วค้นหา **Tanqory** หรือติดตั้งจาก Anthropic Directory ทางเทอร์มินัลได้โดยตรง ทดสอบคำสั่งทั้งสองบน Claude Code 2.1.358 โดยไม่ได้เพิ่มคลังอื่นก่อน
 
