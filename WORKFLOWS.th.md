@@ -1,5 +1,9 @@
 # เริ่มใช้ Tanqory Store และ Tanqory Partners
 
+**ดาวน์โหลดชุดปลั๊กอิน 1.3.1** · [Store สำหรับร้านค้า](https://github.com/tanqory/mcp-connectors/releases/download/plugins-v1.3.1/tanqory-store-plugin-1.3.1.zip) · [Partners สำหรับร้านพัฒนาและธีม](https://github.com/tanqory/mcp-connectors/releases/download/plugins-v1.3.1/tanqory-partners-plugin-1.3.1.zip) · [ตรวจสอบไฟล์ด้วย SHA-256](https://github.com/tanqory/mcp-connectors/releases/download/plugins-v1.3.1/SHA256SUMS.txt)
+
+หากแอปรองรับการติดตั้งจากโฟลเดอร์ ให้แตกไฟล์แยกตามบริการและเก็บโฟลเดอร์ที่ซ่อนไว้ด้วย สำหรับแอปที่รับไฟล์ ZIP แบบพกพา ใช้[ชุดพกพา 1.3.0](PLUGINS.md#portable-downloads)
+
 [ค้นหา Tanqory ใน Claude Marketplace](https://claude.com/marketplace/plugins?q=Tanqory) หรือเปิด [Tanqory Store](https://claude.com/marketplace/plugins/tanqory-store) และ [Tanqory Partners](https://claude.com/marketplace/plugins/tanqory-partners) โดยตรง ตรวจชื่อผู้เผยแพร่ **Tanqory** และป้าย **Verified** แล้วเลือก **Add to Claude** และเข้าสู่ระบบ Claude หากใช้บัญชีองค์กรแล้วไม่พบ ให้ตรวจสิทธิ์ **Plugins and skills** กับผู้ดูแล
 
 ใน Claude Code ใช้ `/plugin directory` แล้วค้นหา **Tanqory** หรือติดตั้งจาก Anthropic Directory ทางเทอร์มินัลได้โดยตรง ทดสอบคำสั่งทั้งสองบน Claude Code 2.1.358 โดยไม่ได้เพิ่มคลังอื่นก่อน

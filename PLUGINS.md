@@ -2,7 +2,7 @@
 
 Choose **Store** for one shop or **Partners** for development stores and theme reviews. Use one setup method per connector in each client. Skip the plugin if you have already added the same MCP URL manually.
 
-Version 1.3.0 includes [eight Store workflows](plugins/tanqory-store/README.md#workflows-in-130) and [five Partners workflows](plugins/tanqory-partners/README.md#workflows-in-130). Each uses the permissions already granted for its service. Examples of read-only starting points include the following.
+The two plugins include [eight Store workflows](plugins/tanqory-store/README.md#workflows-in-130) and [five Partners workflows](plugins/tanqory-partners/README.md#workflows-in-130). Each uses the permissions already granted for its service. Examples of read-only starting points include the following.
 
 
 - **Store — Catalog contract audit:** compare a developer's expected product and variant IDs, SKUs, prices, currency and availability with the selected store. Ask the plugin to audit an approved test fixture and report mismatches with evidence. [Workflow](plugins/tanqory-store/skills/tanqory-catalog-contract/SKILL.md) · [Synthetic example](plugins/tanqory-store/skills/tanqory-catalog-contract/references/contract-example.md)
@@ -10,14 +10,18 @@ Version 1.3.0 includes [eight Store workflows](plugins/tanqory-store/README.md#w
 
 These two audits are read-only. Other workflows can propose changes which require approval. Review the requested OAuth scopes and select the intended store or partner organization. The examples contain synthetic data and can be used to examine the expected report before signing in.
 
-The shared source packages from 1.1.1 onward contain only the Claude Directory listing icon to comply with the directory's security scan. The separate [composer branding asset](branding/composer-icon.png) is available for provider-specific upload packages. The [Partners LobeHub manifest](lobehub-partners.plugin.json) is maintained separately from the shared plugin source. Starting with 1.1.2, Claude Code and Cursor use the standard root MCP configuration without an explicit manifest path.
+The full bundles include the Claude Directory icon and the Cursor logo. The [composer icon](branding/composer-icon.png) and [Partners LobeHub manifest](lobehub-partners.plugin.json) are also available separately.
 
 ## Download the plugin bundles
 
-- [Tanqory Store 1.3.0 ZIP](https://github.com/tanqory/mcp-connectors/releases/download/plugins-v1.3.0/tanqory-store-plugin-1.3.0.zip)
-- [Tanqory Partners 1.3.0 ZIP](https://github.com/tanqory/mcp-connectors/releases/download/plugins-v1.3.0/tanqory-partners-plugin-1.3.0.zip)
+| Choose your service | Full bundle 1.3.1 | Verified listing on Claude Marketplace |
+| --- | --- | --- |
+| Manage a single store | [Tanqory Store ZIP](https://github.com/tanqory/mcp-connectors/releases/download/plugins-v1.3.1/tanqory-store-plugin-1.3.1.zip) | [Add Store](https://claude.com/marketplace/plugins/tanqory-store) |
+| Work with development stores and themes | [Tanqory Partners ZIP](https://github.com/tanqory/mcp-connectors/releases/download/plugins-v1.3.1/tanqory-partners-plugin-1.3.1.zip) | [Add Partners](https://claude.com/marketplace/plugins/tanqory-partners) |
 
-The [release page](https://github.com/tanqory/mcp-connectors/releases/tag/plugins-v1.3.0) includes checksums and the [optional migration, diff, undo and plan helpers](clients/workflows/README.md). The [standalone Qwen Code extensions](QWEN.md) have a separate version. These archives contain the original package files, including their manifests, skills and license. For a client that installs from a local folder, extract the selected ZIP to a folder and follow its setup steps below. For a client that installs from a repository marketplace, follow that client’s repository instructions. Sign in to Tanqory and review access when you connect.
+For a client that accepts a local plugin folder, extract one ZIP per service. Keep the hidden configuration folders. Review the store or organization and the permissions requested when you sign in. For clients that take a portable ZIP, use the [portable downloads](#portable-downloads).
+
+[Check the SHA-256 digests](https://github.com/tanqory/mcp-connectors/releases/download/plugins-v1.3.1/SHA256SUMS.txt) or see the [release notes](https://github.com/tanqory/mcp-connectors/releases/tag/plugins-v1.3.1). The Claude and Cursor manifests are at 1.3.1. The portable and Antigravity manifests remain at 1.3.0. The [Qwen Code extensions](QWEN.md) have their own version.
 
 [Download the optional Python helpers](https://github.com/tanqory/mcp-connectors/releases/download/workflows-v1.3.1/tanqory-workflows-1.3.1.zip) for planning a catalog, moving site content from a URL into hidden pages, comparing drafts, preparing undo inputs and checking version regressions.
 
