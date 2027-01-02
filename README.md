@@ -6,7 +6,7 @@
 
 [Install from Anthropic Directory in Claude Code](PLUGINS.md#install-directly-from-anthropic-directory) · [Add the Tanqory marketplace in Claude](PLUGINS.md#if-search-does-not-show-tanqory)
 
-[Set up Store](#set-up-the-tanqory-store-mcp-server) · [Set up Partners](#set-up-the-tanqory-partners-mcp-server) · [Find a connector](#find-a-connector) · [Choose your client](#client-setup) · [Download plugin bundles](https://github.com/tanqory/mcp-connectors/releases/tag/plugins-v1.1.2)
+[Set up Store](#set-up-the-tanqory-store-mcp-server) · [Set up Partners](#set-up-the-tanqory-partners-mcp-server) · [Find a connector](#find-a-connector) · [Choose your client](#client-setup) · [Download plugin bundles](https://github.com/tanqory/mcp-connectors/releases/tag/plugins-v1.3.1)
 
 [ตัวอย่างการใช้งานภาษาไทย](WORKFLOWS.th.md)
 
